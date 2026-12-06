@@ -80,13 +80,18 @@ Technologies and tools I work with, explore, or use in my projects.
 ## `04` — GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Daronely&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daronely&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+  <a href="https://github.com/Daronely">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Daronely&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/Daronely">
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daronely&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  </a>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://nirzak-streak-stats.vercel.app/?user=Daronely&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" />
+  <img width="75%" src="https://streak-stats.demolab.com?user=Daronely&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
+
 
 ## `05` — What I'm Building Toward
 
