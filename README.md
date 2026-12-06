@@ -1,121 +1,76 @@
-# Daronely — Developer & Independent Builder
+<div align="center">
+
+<a href="https://github.com/Daronely"><img src="./assets/banner.svg" width="100%" alt="iTz-AmiR — Daronely. Software developer and independent builder. Backend, systems, Linux, open source. Building in public at jx3.ir" /></a>
+
+<br/>
+
+<a href="https://github.com/Daronely"><img src="./assets/btn-github.svg" height="48" alt="GitHub — Daronely" /></a>&nbsp;
+<a href="https://jx3.ir"><img src="./assets/btn-website.svg" height="48" alt="Website — jx3.ir" /></a>&nbsp;
+<a href="mailto:daronely.dev@gmail.com"><img src="./assets/btn-email.svg" height="48" alt="E-mail — daronely.dev@gmail.com" /></a>&nbsp;
+<a href="https://instagram.com/dar._.onely"><img src="./assets/btn-instagram.svg" height="48" alt="Instagram — dar._.onely" /></a>
+
+</div>
+
+<br/>
+
+<a href="https://jx3.ir"><img src="./assets/bounty.svg" width="100%" alt="Status — building the Jarvix ecosystem on jx3.ir. Open for collaboration. Contact: daronely.dev@gmail.com" /></a>
+
+<br/>
+
+<img src="./assets/title-projects.svg" width="100%" alt="Section — Projects" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+software+with+purpose.;Exploring+systems+under+the+hood.;Turning+ideas+into+real+products." alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Daronely">
-    <img src="https://img.shields.io/badge/GitHub-Daronely-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://jx3.ir">
-    <img src="https://img.shields.io/badge/Website-jx3.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/dar._.onely">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
-
----
-
-## `01` — About Me
-
-I'm an independent software developer interested in building meaningful software and understanding the engineering behind it.
-
-I care about more than making things work. I enjoy exploring how systems operate internally, designing thoughtful architectures, and turning ideas into practical, maintainable products.
-
-My approach to software development is built around three principles:
-
-- **Engineering over shortcuts** — understanding problems before choosing solutions.
-- **Simplicity over unnecessary complexity** — building systems that are easier to maintain and evolve.
-- **Products over isolated code** — thinking beyond individual repositories and focusing on real-world value.
-
-I'm particularly interested in backend engineering, system architecture, Linux, infrastructure, and open-source software.
-
-## `02` — Areas of Interest
-
-| Domain | Focus |
-|---|---|
-| Backend Engineering | APIs, application architecture, server-side development |
-| Systems Engineering | Operating systems, networking, low-level concepts |
-| Infrastructure | Linux, web servers, deployment, system administration |
-| Databases | Data modeling, SQL, storage and optimization |
-| Software Architecture | Maintainability, scalability, clean design |
-| Open Source | Building tools, sharing knowledge, collaborating |
-
-## `03` — Technology Stack
-
-Technologies and tools I work with, explore, or use in my projects.
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,php,js,cs,cpp,java,html,css" />
-</p>
-
-**Frameworks & Platforms**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=django,flask,laravel,dotnet,bootstrap" />
-</p>
-
-**Databases & Infrastructure**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,apache,linux,bash" />
-</p>
-
-**Development Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,visualstudio" />
-</p>
-
-**Currently Exploring**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=go,rust" />
-</p>
-
-## `04` — GitHub Analytics
-
-<p align="center">
-  <a href="https://github.com/Daronely">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Daronely&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/Daronely">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daronely&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
-  </a>
+  <a href="https://github.com/Daronely/metora-tempmail"><img src="./assets/project-01.svg" width="49%" alt="Metora TempMail — disposable email service with real send and receive, attachments and auto-reset. Persian-first UI, runs on plain cPanel hosting. PHP and SQLite. 51 stars" /></a>
+  <a href="https://github.com/Daronely/JarBrowser"><img src="./assets/project-02.svg" width="49%" alt="JarBrowser — one exe, one browser. Rust launcher that clones itself into isolated browsers with their own cookies, sessions and passwords. 7 stars" /></a>
 </p>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Daronely&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</p>
-
-
-## `05` — What I'm Building Toward
-
-I want to build software that solves real problems, grows beyond its initial scope, and creates lasting value.
-
-My long-term interests include:
-
-- Developing useful open-source tools and developer-focused products.
-- Exploring scalable backend and distributed systems.
-- Building reliable infrastructure and software ecosystems.
-- Turning independent projects into sustainable products.
-
-I believe the best way to learn engineering is to build, experiment, break things, understand why, and improve.
-
-## `06` — Connect
-
-I'm always interested in meaningful technical discussions, open-source collaboration, and connecting with people who care about building good software.
-
-<p align="center">
-  <a href="https://github.com/Daronely">GitHub</a> ·
-  <a href="https://jx3.ir">Personal Website</a> ·
-  <a href="https://instagram.com/dar._.onely">Instagram</a>
+  <a href="https://github.com/Daronely/JarOS"><img src="./assets/project-03.svg" width="49%" alt="JarOS — a tiny x86-64 operating system in an open jar. Custom UEFI and BIOS bootloader, bare-metal kernel, live shell. No GRUB, no Linux" /></a>
+  <a href="https://github.com/Daronely/linuxora-ultimate-edition"><img src="./assets/project-04.svg" width="49%" alt="Linuxora Ultimate Edition — Linux command encyclopedia. 212 commands, 377 real examples, 21 concept guides. Zero dependencies" /></a>
 </p>
 
 <p align="center">
-  <sub>Designed with curiosity. Built with purpose.</sub>
+  <a href="https://github.com/Daronely/resux"><img src="./assets/project-05.svg" width="49%" alt="Resux — free Persian and English resume builder with vector PDF export, online portfolio and ATS-friendly templates" /></a>
+  <a href="https://github.com/Daronely/Mpin"><img src="./assets/project-06.svg" width="49%" alt="Mpin — interactive community mapping and polling platform. Ask the world, watch it appear. PHP, MySQL, Leaflet" /></a>
 </p>
+
+<br/>
+
+<img src="./assets/title-stack.svg" width="100%" alt="Section — Stack" />
+
+<p align="center">
+  <img src="./assets/radar.svg" width="100%" alt="Stack radar — core: Python, PHP, Django, Flask, Laravel, C, MySQL, SQLite, Bash, Linux. Exploring: Rust, Go, OSDev" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,php,js,ts,c,html,css" alt="Python, PHP, JavaScript, TypeScript, C, HTML, CSS" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=django,flask,laravel,dotnet,bootstrap" alt="Django, Flask, Laravel, .NET, Bootstrap" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=linux,bash,apache,mysql,sqlite" alt="Linux, Bash, Apache, MySQL, SQLite" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,visualstudio" alt="Git, GitHub, GitLab, VS Code, Visual Studio" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=rust,go" alt="Currently exploring: Rust and Go" />
+</p>
+
+<br/>
+
+<img src="./assets/title-signal.svg" width="100%" alt="Section — Signal" />
+
+<p align="center">
+  <img src="./assets/signal.svg" width="100%" alt="Contribution signal — 168 contributions in the last 365 days, current streak 6 days, longest streak 6 days, busiest day 21 contributions on Dec 2, 2026" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Daronely&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=0D1117&amp;title_color=F59E0B&amp;text_color=C9D1D9&amp;icon_color=F59E0B&amp;border_color=30363D" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daronely&amp;layout=compact&amp;langs_count=8&amp;bg_color=0D1117&amp;title_color=F59E0B&amp;text_color=C9D1D9&amp;border_color=30363D" alt="Top languages" />
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Stay curious, build in public. See you in the commit history" />
+</p>
+
+<!-- assets/signal.svg is regenerated by tools/build_assets.py -->
