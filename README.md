@@ -1,27 +1,116 @@
-# 💫 About Me:
-🚀 About Me<br><br>I’m a software developer who focuses on how things work, not just that they work.<br>I enjoy building real, practical solutions with clean architecture and scalable thinking.<br><br>🧠 I care deeply about:<br><br>writing clean, maintainable code<br><br>understanding systems under the hood<br><br>turning ideas into reliable products<br><br>⚙️ My interests lean toward backend development, system-level tools, and projects that grow beyond “just a repo”.<br><br>📈 I’m constantly learning, refining my skills, and raising my standards with every project.<br><br>🤝 Open to opportunities with strong teams and reputable companies that value quality, engineering culture, and long-term growth.
+# Daronely — Developer & Independent Builder
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+software+with+purpose.;Exploring+systems+under+the+hood.;Turning+ideas+into+real+products." alt="Typing SVG" />
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dar._.onely) 
-
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Daronely&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Daronely&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Daronely&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Daronely&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Daronely&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://github.com/Daronely">
+    <img src="https://img.shields.io/badge/GitHub-Daronely-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://jx3.ir">
+    <img src="https://img.shields.io/badge/Website-jx3.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/dar._.onely">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Daronely&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## `01` — About Me
+
+I'm an independent software developer interested in building meaningful software and understanding the engineering behind it.
+
+I care about more than making things work. I enjoy exploring how systems operate internally, designing thoughtful architectures, and turning ideas into practical, maintainable products.
+
+My approach to software development is built around three principles:
+
+- **Engineering over shortcuts** — understanding problems before choosing solutions.
+- **Simplicity over unnecessary complexity** — building systems that are easier to maintain and evolve.
+- **Products over isolated code** — thinking beyond individual repositories and focusing on real-world value.
+
+I'm particularly interested in backend engineering, system architecture, Linux, infrastructure, and open-source software.
+
+## `02` — Areas of Interest
+
+| Domain | Focus |
+|---|---|
+| Backend Engineering | APIs, application architecture, server-side development |
+| Systems Engineering | Operating systems, networking, low-level concepts |
+| Infrastructure | Linux, web servers, deployment, system administration |
+| Databases | Data modeling, SQL, storage and optimization |
+| Software Architecture | Maintainability, scalability, clean design |
+| Open Source | Building tools, sharing knowledge, collaborating |
+
+## `03` — Technology Stack
+
+Technologies and tools I work with, explore, or use in my projects.
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,php,js,cs,cpp,java,html,css" />
+</p>
+
+**Frameworks & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=django,flask,laravel,dotnet,bootstrap" />
+</p>
+
+**Databases & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,apache,linux,bash" />
+</p>
+
+**Development Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,visualstudio" />
+</p>
+
+**Currently Exploring**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,rust" />
+</p>
+
+## `04` — GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Daronely&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&include_all_commits=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daronely&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://nirzak-streak-stats.vercel.app/?user=Daronely&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" />
+</p>
+
+## `05` — What I'm Building Toward
+
+I want to build software that solves real problems, grows beyond its initial scope, and creates lasting value.
+
+My long-term interests include:
+
+- Developing useful open-source tools and developer-focused products.
+- Exploring scalable backend and distributed systems.
+- Building reliable infrastructure and software ecosystems.
+- Turning independent projects into sustainable products.
+
+I believe the best way to learn engineering is to build, experiment, break things, understand why, and improve.
+
+## `06` — Connect
+
+I'm always interested in meaningful technical discussions, open-source collaboration, and connecting with people who care about building good software.
+
+<p align="center">
+  <a href="https://github.com/Daronely">GitHub</a> ·
+  <a href="https://jx3.ir">Personal Website</a> ·
+  <a href="https://instagram.com/dar._.onely">Instagram</a>
+</p>
+
+<p align="center">
+  <sub>Designed with curiosity. Built with purpose.</sub>
+</p>
