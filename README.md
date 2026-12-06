@@ -7,7 +7,7 @@
 <a href="https://github.com/Daronely"><img src="./assets/btn-github.svg" height="48" alt="GitHub — Daronely" /></a>&nbsp;
 <a href="https://jx3.ir"><img src="./assets/btn-website.svg" height="48" alt="Website — jx3.ir" /></a>&nbsp;
 <a href="mailto:daronely.dev@gmail.com"><img src="./assets/btn-email.svg" height="48" alt="E-mail — daronely.dev@gmail.com" /></a>&nbsp;
-<a href="https://instagram.com/dar._.onely"><img src="./assets/btn-instagram.svg" height="48" alt="Instagram — dar._.onely" /></a>
+<a href="https://instagram.com/daronelydev"><img src="./assets/btn-instagram.svg" height="48" alt="Instagram — daronelydev" /></a>
 
 </div>
 
