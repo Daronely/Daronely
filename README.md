@@ -62,10 +62,6 @@
   <img src="./assets/signal.svg" width="100%" alt="Contribution signal — 168 contributions in the last 365 days, current streak 6 days, longest streak 6 days, busiest day 21 contributions on Dec 2, 2026" />
 </p>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Daronely&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=0D1117&amp;title_color=F59E0B&amp;text_color=C9D1D9&amp;icon_color=F59E0B&amp;border_color=30363D" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daronely&amp;layout=compact&amp;langs_count=8&amp;bg_color=0D1117&amp;title_color=F59E0B&amp;text_color=C9D1D9&amp;border_color=30363D" alt="Top languages" />
-</p>
 
 <br/>
 
