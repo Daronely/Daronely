@@ -68,10 +68,12 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**18 pull requests merged** into **15 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**20 pull requests merged** into **16 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `wheelgap/wheelgap` | [#958: narrow a PyTorch index line's unknown rows to the names the ind…](https://github.com/wheelgap/wheelgap/pull/990) | 2026-12-07 |
+| `canblmz1/prefix-safe-json` | [docs: document four stream diagnostics as a first contribution](https://github.com/canblmz1/prefix-safe-json/pull/171) | 2026-12-07 |
 | `rcgiri-physics/physverify` | [Reference: viscous Burgers travelling wave (#185)](https://github.com/rcgiri-physics/physverify/pull/199) | 2026-12-07 |
 | `wheelgap/tracker` | [Python 3.15 page: link each waiting package's upstream 3.15 issue](https://github.com/wheelgap/tracker/pull/337) | 2026-12-07 |
 | `wheelgap/wheelgap` | [Read exclude-newer timestamps the way uv reads them](https://github.com/wheelgap/wheelgap/pull/980) | 2026-12-07 |
