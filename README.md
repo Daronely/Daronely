@@ -68,10 +68,11 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**17 pull requests merged** into **14 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**18 pull requests merged** into **15 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `rcgiri-physics/physverify` | [Reference: viscous Burgers travelling wave (#185)](https://github.com/rcgiri-physics/physverify/pull/199) | 2026-12-07 |
 | `wheelgap/tracker` | [Python 3.15 page: link each waiting package's upstream 3.15 issue](https://github.com/wheelgap/tracker/pull/337) | 2026-12-07 |
 | `wheelgap/wheelgap` | [Read exclude-newer timestamps the way uv reads them](https://github.com/wheelgap/wheelgap/pull/980) | 2026-12-07 |
 | `VirusHacks/parkinson-disease` | [fix(inference): resolve the LLM config in main(), not at import time](https://github.com/VirusHacks/parkinson-disease/pull/296) | 2026-12-07 |
