@@ -68,10 +68,11 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**16 pull requests merged** into **13 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**17 pull requests merged** into **14 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `wheelgap/tracker` | [Python 3.15 page: link each waiting package's upstream 3.15 issue](https://github.com/wheelgap/tracker/pull/337) | 2026-12-07 |
 | `wheelgap/wheelgap` | [Read exclude-newer timestamps the way uv reads them](https://github.com/wheelgap/wheelgap/pull/980) | 2026-12-07 |
 | `VirusHacks/parkinson-disease` | [fix(inference): resolve the LLM config in main(), not at import time](https://github.com/VirusHacks/parkinson-disease/pull/296) | 2026-12-07 |
 | `hiddify/hiddify-app` | [fix(settings): align the kill switch icon and text with the other rows](https://github.com/hiddify/hiddify-app/pull/2814) | 2026-12-07 |
