@@ -68,10 +68,11 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**13 pull requests merged** into **10 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**14 pull requests merged** into **11 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `hiddify/hiddify-app` | [fix(settings): align the kill switch icon and text with the other rows](https://github.com/hiddify/hiddify-app/pull/2814) | 2026-12-07 |
 | `brekkylab/backlot` | [hubspot: reads asked for associations carry an ids-and-types member](https://github.com/brekkylab/backlot/pull/1780) | 2026-12-07 |
 | `nikhilb2/simple-invoicing-free-gst-billing-software` | [fix(frontend): refuse an all-zero HSN/SAC code at the field, not afte…](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1526) | 2026-12-07 |
 | `nikhilb2/simple-invoicing-free-gst-billing-software` | [fix(frontend): start the ledger Create invoice window at the customer…](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1529) | 2026-12-07 |
