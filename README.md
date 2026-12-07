@@ -68,10 +68,12 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**10 pull requests merged** into **8 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**12 pull requests merged** into **9 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `nikhilb2/simple-invoicing-free-gst-billing-software` | [fix(frontend): refuse an all-zero HSN/SAC code at the field, not afte…](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1526) | 2026-12-07 |
+| `nikhilb2/simple-invoicing-free-gst-billing-software` | [fix(frontend): start the ledger Create invoice window at the customer…](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1529) | 2026-12-07 |
 | `shuxiachai/academic-commercialization-agent` | [Make the New analysis shortcut close an open phone menu](https://github.com/shuxiachai/academic-commercialization-agent/pull/809) | 2026-12-07 |
 | `omen-mali/RPI4-Wi-Fi-Spectrum-Analyzer` | [Fix the pedantic variadic-macro and unused DFS table warnings](https://github.com/omen-mali/RPI4-Wi-Fi-Spectrum-Analyzer/pull/24) | 2026-12-07 |
 | `mrinaalr/CaseLinker` | [Read sentencing stats assertions on one connection](https://github.com/mrinaalr/CaseLinker/pull/151) | 2026-12-06 |
