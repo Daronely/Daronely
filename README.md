@@ -68,10 +68,11 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**34 pull requests merged** into **25 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**35 pull requests merged** into **25 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `rcgiri-physics/physverify` | [feat(pvbench): add missing pressure term in momentum flux seeded bug …](https://github.com/rcgiri-physics/physverify/pull/202) | 2026-12-08 |
 | `vshulcz/deja-vu` | [fix(delete): refuse a blank --sessions-from value like forget does (#…](https://github.com/vshulcz/deja-vu/pull/6412) | 2026-12-08 |
 | `vshulcz/deja-vu` | [fix(completion): complete a file path after deja stats --html and --c…](https://github.com/vshulcz/deja-vu/pull/6409) | 2026-12-08 |
 | `vshulcz/deja-vu` | [fix(cli): name a mistyped rules subcommand as a subcommand (#6394)](https://github.com/vshulcz/deja-vu/pull/6406) | 2026-12-08 |
