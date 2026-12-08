@@ -68,10 +68,12 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**31 pull requests merged** into **24 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**33 pull requests merged** into **25 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `vshulcz/deja-vu` | [fix(completion): complete a file path after deja stats --html and --c…](https://github.com/vshulcz/deja-vu/pull/6409) | 2026-12-08 |
+| `vshulcz/deja-vu` | [fix(cli): name a mistyped rules subcommand as a subcommand (#6394)](https://github.com/vshulcz/deja-vu/pull/6406) | 2026-12-08 |
 | `baipix/baipix` | [Add npm run verify: every CI check except E2E, in one command](https://github.com/baipix/baipix/pull/961) | 2026-12-08 |
 | `baipix/baipix` | [Autosave: one workspace save at a time](https://github.com/baipix/baipix/pull/960) | 2026-12-08 |
 | `aws/jsii-compiler` | [fix(docs): keep a lone @ that starts no tag in the text](https://github.com/aws/jsii-compiler/pull/3454) | 2026-12-08 |
