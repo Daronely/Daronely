@@ -68,10 +68,12 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**21 pull requests merged** into **17 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**23 pull requests merged** into **18 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `NikKurkov/sitewatcher` | [fix: parse TLS notAfter independently of the host locale](https://github.com/NikKurkov/sitewatcher/pull/41) | 2026-12-07 |
+| `wheelgap/wheelgap` | [--dockerfile-inputs: refuse old-setuptools and plugin requires for pi…](https://github.com/wheelgap/wheelgap/pull/993) | 2026-12-07 |
 | `NycolazSec/tcpcat` | [feat(ai): add Japanese (ja) translation](https://github.com/NycolazSec/tcpcat/pull/162) | 2026-12-07 |
 | `wheelgap/wheelgap` | [#958: narrow a PyTorch index line's unknown rows to the names the ind…](https://github.com/wheelgap/wheelgap/pull/990) | 2026-12-07 |
 | `canblmz1/prefix-safe-json` | [docs: document four stream diagnostics as a first contribution](https://github.com/canblmz1/prefix-safe-json/pull/171) | 2026-12-07 |
