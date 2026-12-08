@@ -85,10 +85,11 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**41 pull requests merged** into **26 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**42 pull requests merged** into **26 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `wheelgap/wheelgap` | [docs(agents): a GitHub Copilot coding agent section](https://github.com/wheelgap/wheelgap/pull/1002) | 2026-12-08 |
 | `vshulcz/deja-vu` | [fix(completion): scope deja sync completions to each sub-action (#6402)](https://github.com/vshulcz/deja-vu/pull/6410) | 2026-12-08 |
 | `mxsm/rocketmq-rust` | [[ISSUE #13880]📝Document the RocketMQ home lookup order in ControllerC…](https://github.com/mxsm/rocketmq-rust/pull/13901) | 2026-12-08 |
 | `vshulcz/deja-vu` | [fix(completion): offer --json and --seed on bare deja bench (#6400)](https://github.com/vshulcz/deja-vu/pull/6408) | 2026-12-08 |
