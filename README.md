@@ -68,10 +68,13 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**26 pull requests merged** into **21 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**29 pull requests merged** into **23 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `aws/jsii-compiler` | [fix(docs): keep a lone @ that starts no tag in the text](https://github.com/aws/jsii-compiler/pull/3454) | 2026-12-08 |
+| `loophalt/loophalt` | [fix(html): escape control characters in finding snippets, as JUnit al…](https://github.com/loophalt/loophalt/pull/804) | 2026-12-08 |
+| `farena-ai/noetrel` | [Keep gallery card columns wide enough for two long tags](https://github.com/farena-ai/noetrel/pull/30) | 2026-12-08 |
 | `aws/jsii-compiler` | [fix: report an unresolved implements type as JSII3004 instead of JSII…](https://github.com/aws/jsii-compiler/pull/3451) | 2026-12-08 |
 | `Under-Research-Labs/SNAGLINE` | [fix(security_audit): detect audit log tail truncation via a manifest …](https://github.com/Under-Research-Labs/SNAGLINE/pull/961) | 2026-12-08 |
 | `Code-Society-Lab/matrixpy` | [feat(room): add set_name and set_topic](https://github.com/Code-Society-Lab/matrixpy/pull/147) | 2026-12-08 |
