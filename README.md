@@ -68,10 +68,13 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**37 pull requests merged** into **25 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**40 pull requests merged** into **26 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `mxsm/rocketmq-rust` | [[ISSUE #13880]📝Document the RocketMQ home lookup order in ControllerC…](https://github.com/mxsm/rocketmq-rust/pull/13901) | 2026-12-08 |
+| `vshulcz/deja-vu` | [fix(completion): offer --json and --seed on bare deja bench (#6400)](https://github.com/vshulcz/deja-vu/pull/6408) | 2026-12-08 |
+| `vshulcz/deja-vu` | [fix(cli): name a mistyped repo subcommand as a subcommand (#6395)](https://github.com/vshulcz/deja-vu/pull/6407) | 2026-12-08 |
 | `rcgiri-physics/physverify` | [feat(pvbench): add a missing-length seeded bug to the pendulum mass m…](https://github.com/rcgiri-physics/physverify/pull/205) | 2026-12-08 |
 | `rcgiri-physics/physverify` | [Benchmark: an insulated-wall seeded bug for the 1D heat solver (#159)](https://github.com/rcgiri-physics/physverify/pull/204) | 2026-12-08 |
 | `rcgiri-physics/physverify` | [feat(pvbench): add missing pressure term in momentum flux seeded bug …](https://github.com/rcgiri-physics/physverify/pull/202) | 2026-12-08 |
