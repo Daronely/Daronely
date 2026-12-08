@@ -68,10 +68,13 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**23 pull requests merged** into **18 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**26 pull requests merged** into **21 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `aws/jsii-compiler` | [fix: report an unresolved implements type as JSII3004 instead of JSII…](https://github.com/aws/jsii-compiler/pull/3451) | 2026-12-08 |
+| `Under-Research-Labs/SNAGLINE` | [fix(security_audit): detect audit log tail truncation via a manifest …](https://github.com/Under-Research-Labs/SNAGLINE/pull/961) | 2026-12-08 |
+| `Code-Society-Lab/matrixpy` | [feat(room): add set_name and set_topic](https://github.com/Code-Society-Lab/matrixpy/pull/147) | 2026-12-08 |
 | `NikKurkov/sitewatcher` | [fix: parse TLS notAfter independently of the host locale](https://github.com/NikKurkov/sitewatcher/pull/41) | 2026-12-07 |
 | `wheelgap/wheelgap` | [--dockerfile-inputs: refuse old-setuptools and plugin requires for pi…](https://github.com/wheelgap/wheelgap/pull/993) | 2026-12-07 |
 | `NycolazSec/tcpcat` | [feat(ai): add Japanese (ja) translation](https://github.com/NycolazSec/tcpcat/pull/162) | 2026-12-07 |
