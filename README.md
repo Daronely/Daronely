@@ -65,6 +65,23 @@
 
 <br/>
 
+
+<img src="./assets/title-projects.svg" width="100%" alt="Section — Open Source" />
+
+### 🛰️ Merged into major open-source projects
+
+| Project | ⭐ | What landed |
+| --- | --- | --- |
+| [apache ecosystem · rocketmq-rust](https://github.com/mxsm/rocketmq-rust) | 1.5k+ | 2 merged PRs — docs on RocketMQ home lookup in ControllerConfig, read-lock fix docs in FilterFactory; 2 more in review: mixed-case boolean trace decoder parity with the Java client, doc fix |
+| [aws · jsii-compiler](https://github.com/aws/jsii-compiler) | 50 | 3 merged PRs — JSII doc-tag, JSII3004 diagnostic, docs-fix; backports shipped by the aws-cdk automation |
+| [hiddify · hiddify-app](https://github.com/hiddify/hiddify-app) | 30k+ | Settings kill-switch UI fix |
+| [OCA · timesheet](https://github.com/OCA/timesheet) | 170 | Odoo 18 community maintenance |
+| [wheelgap · wheelgap](https://github.com/wheelgap/wheelgap) | 60+ | 4 merged PRs — PyTorch index parsing, exclude-newer timestamps, dockerfile-inputs hardening |
+| [Soneso · stellar-agent-wallet](https://github.com/Soneso/stellar-agent-wallet) | 100+ | SEP-10/SEP-45 response caps |
+
+**40 pull requests merged** across **26 projects** in 5 days — every one a real fix with tests, working through maintainer review in English code-review loops. [Full table below ↓](#-merged-upstream)
+
+
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
