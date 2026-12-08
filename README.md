@@ -68,10 +68,12 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**29 pull requests merged** into **23 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**31 pull requests merged** into **24 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `baipix/baipix` | [Add npm run verify: every CI check except E2E, in one command](https://github.com/baipix/baipix/pull/961) | 2026-12-08 |
+| `baipix/baipix` | [Autosave: one workspace save at a time](https://github.com/baipix/baipix/pull/960) | 2026-12-08 |
 | `aws/jsii-compiler` | [fix(docs): keep a lone @ that starts no tag in the text](https://github.com/aws/jsii-compiler/pull/3454) | 2026-12-08 |
 | `loophalt/loophalt` | [fix(html): escape control characters in finding snippets, as JUnit al…](https://github.com/loophalt/loophalt/pull/804) | 2026-12-08 |
 | `farena-ai/noetrel` | [Keep gallery card columns wide enough for two long tags](https://github.com/farena-ai/noetrel/pull/30) | 2026-12-08 |
