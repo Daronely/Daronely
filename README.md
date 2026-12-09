@@ -67,34 +67,35 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**45 pull requests merged** into **29 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**44 pull requests merged** into **27 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `rcgiri-physics/physverify` | [Kepler seeded bug: swapped force components](https://github.com/rcgiri-physics/physverify/pull/208) | 2026-12-09 |
 | `Podiom/Podiom` | [test(config): cover profileNodeEqual's reject paths](https://github.com/Podiom/Podiom/pull/465) | 2026-12-09 |
 | `wheelgap/wheelgap` | [docs(agents): a GitHub Copilot coding agent section](https://github.com/wheelgap/wheelgap/pull/1002) | 2026-12-08 |
 | `vshulcz/deja-vu` | [fix(completion): scope deja sync completions to each sub-action (#6402)](https://github.com/vshulcz/deja-vu/pull/6410) | 2026-12-08 |
-| `mxsm/rocketmq-rust` | [[ISSUE #13880]📝Document the RocketMQ home lookup order in ControllerConfig](https://github.com/mxsm/rocketmq-rust/pull/13901) | 2026-12-08 |
+| `mxsm/rocketmq-rust` | [[ISSUE #13880]📝Document the RocketMQ home lookup order in ControllerC…](https://github.com/mxsm/rocketmq-rust/pull/13901) | 2026-12-08 |
 | `vshulcz/deja-vu` | [fix(completion): offer --json and --seed on bare deja bench (#6400)](https://github.com/vshulcz/deja-vu/pull/6408) | 2026-12-08 |
 | `vshulcz/deja-vu` | [fix(cli): name a mistyped repo subcommand as a subcommand (#6395)](https://github.com/vshulcz/deja-vu/pull/6407) | 2026-12-08 |
-| `rcgiri-physics/physverify` | [feat(pvbench): add a missing-length seeded bug to the pendulum mass matrix](https://github.com/rcgiri-physics/physverify/pull/205) | 2026-12-08 |
 | `rcgiri-physics/physverify` | [Benchmark: an insulated-wall seeded bug for the 1D heat solver (#159)](https://github.com/rcgiri-physics/physverify/pull/204) | 2026-12-08 |
-| `rcgiri-physics/physverify` | [feat(pvbench): add missing pressure term in momentum flux seeded bug to Sod](https://github.com/rcgiri-physics/physverify/pull/202) | 2026-12-08 |
-| `vshulcz/deja-vu` | [fix(delete): refuse a blank --sessions-from value like forget does (#6397)](https://github.com/vshulcz/deja-vu/pull/6412) | 2026-12-08 |
-| `vshulcz/deja-vu` | [fix(completion): complete a file path after deja stats --html and --card (#6401)](https://github.com/vshulcz/deja-vu/pull/6409) | 2026-12-08 |
+| `rcgiri-physics/physverify` | [feat(pvbench): add a missing-length seeded bug to the pendulum mass m…](https://github.com/rcgiri-physics/physverify/pull/205) | 2026-12-08 |
+| `rcgiri-physics/physverify` | [feat(pvbench): add missing pressure term in momentum flux seeded bug …](https://github.com/rcgiri-physics/physverify/pull/202) | 2026-12-08 |
+| `vshulcz/deja-vu` | [fix(delete): refuse a blank --sessions-from value like forget does (#…](https://github.com/vshulcz/deja-vu/pull/6412) | 2026-12-08 |
+| `vshulcz/deja-vu` | [fix(completion): complete a file path after deja stats --html and --c…](https://github.com/vshulcz/deja-vu/pull/6409) | 2026-12-08 |
 | `vshulcz/deja-vu` | [fix(cli): name a mistyped rules subcommand as a subcommand (#6394)](https://github.com/vshulcz/deja-vu/pull/6406) | 2026-12-08 |
 | `baipix/baipix` | [Add npm run verify: every CI check except E2E, in one command](https://github.com/baipix/baipix/pull/961) | 2026-12-08 |
 | `baipix/baipix` | [Autosave: one workspace save at a time](https://github.com/baipix/baipix/pull/960) | 2026-12-08 |
 | `aws/jsii-compiler` | [fix(docs): keep a lone @ that starts no tag in the text](https://github.com/aws/jsii-compiler/pull/3454) | 2026-12-08 |
-| `loophalt/loophalt` | [fix(html): escape control characters in finding snippets, as JUnit already does](https://github.com/loophalt/loophalt/pull/804) | 2026-12-08 |
+| `loophalt/loophalt` | [fix(html): escape control characters in finding snippets, as JUnit al…](https://github.com/loophalt/loophalt/pull/804) | 2026-12-08 |
 | `farena-ai/noetrel` | [Keep gallery card columns wide enough for two long tags](https://github.com/farena-ai/noetrel/pull/30) | 2026-12-08 |
-| `aws/jsii-compiler` | [fix: report an unresolved implements type as JSII3004 instead of JSII9997](https://github.com/aws/jsii-compiler/pull/3451) | 2026-12-08 |
-| `Under-Research-Labs/SNAGLINE` | [fix(security_audit): detect audit log tail truncation via a manifest witness (#780)](https://github.com/Under-Research-Labs/SNAGLINE/pull/961) | 2026-12-08 |
+| `aws/jsii-compiler` | [fix: report an unresolved implements type as JSII3004 instead of JSII…](https://github.com/aws/jsii-compiler/pull/3451) | 2026-12-08 |
+| `Under-Research-Labs/SNAGLINE` | [fix(security_audit): detect audit log tail truncation via a manifest …](https://github.com/Under-Research-Labs/SNAGLINE/pull/961) | 2026-12-08 |
 | `Code-Society-Lab/matrixpy` | [feat(room): add set_name and set_topic](https://github.com/Code-Society-Lab/matrixpy/pull/147) | 2026-12-08 |
 | `NikKurkov/sitewatcher` | [fix: parse TLS notAfter independently of the host locale](https://github.com/NikKurkov/sitewatcher/pull/41) | 2026-12-07 |
-| `wheelgap/wheelgap` | [--dockerfile-inputs: refuse old-setuptools and plugin requires for pip install . (#988)](https://github.com/wheelgap/wheelgap/pull/993) | 2026-12-07 |
+| `wheelgap/wheelgap` | [--dockerfile-inputs: refuse old-setuptools and plugin requires for pi…](https://github.com/wheelgap/wheelgap/pull/993) | 2026-12-07 |
 | `NycolazSec/tcpcat` | [feat(ai): add Japanese (ja) translation](https://github.com/NycolazSec/tcpcat/pull/162) | 2026-12-07 |
-| `wheelgap/wheelgap` | [#958: narrow a PyTorch index line's unknown rows to the names the index serves](https://github.com/wheelgap/wheelgap/pull/990) | 2026-12-07 |
+| `wheelgap/wheelgap` | [#958: narrow a PyTorch index line's unknown rows to the names the ind…](https://github.com/wheelgap/wheelgap/pull/990) | 2026-12-07 |
 | `canblmz1/prefix-safe-json` | [docs: document four stream diagnostics as a first contribution](https://github.com/canblmz1/prefix-safe-json/pull/171) | 2026-12-07 |
 | `rcgiri-physics/physverify` | [Reference: viscous Burgers travelling wave (#185)](https://github.com/rcgiri-physics/physverify/pull/199) | 2026-12-07 |
 | `wheelgap/tracker` | [Python 3.15 page: link each waiting package's upstream 3.15 issue](https://github.com/wheelgap/tracker/pull/337) | 2026-12-07 |
@@ -102,20 +103,18 @@
 | `VirusHacks/parkinson-disease` | [fix(inference): resolve the LLM config in main(), not at import time](https://github.com/VirusHacks/parkinson-disease/pull/296) | 2026-12-07 |
 | `hiddify/hiddify-app` | [fix(settings): align the kill switch icon and text with the other rows](https://github.com/hiddify/hiddify-app/pull/2814) | 2026-12-07 |
 | `brekkylab/backlot` | [hubspot: reads asked for associations carry an ids-and-types member](https://github.com/brekkylab/backlot/pull/1780) | 2026-12-07 |
-| `nikhilb2/simple-invoicing-free-gst-billing-software` | [fix(frontend): refuse an all-zero HSN/SAC code at the field, not after saving](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1526) | 2026-12-07 |
-| `nikhilb2/simple-invoicing-free-gst-billing-software` | [fix(frontend): start the ledger Create invoice window at the customer's last place of supply](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1529) | 2026-12-07 |
+| `nikhilb2/simple-invoicing-free-gst-billing-software` | [fix(frontend): refuse an all-zero HSN/SAC code at the field, not afte…](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1526) | 2026-12-07 |
+| `nikhilb2/simple-invoicing-free-gst-billing-software` | [fix(frontend): start the ledger Create invoice window at the customer…](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1529) | 2026-12-07 |
 | `shuxiachai/academic-commercialization-agent` | [Make the New analysis shortcut close an open phone menu](https://github.com/shuxiachai/academic-commercialization-agent/pull/809) | 2026-12-07 |
 | `omen-mali/RPI4-Wi-Fi-Spectrum-Analyzer` | [Fix the pedantic variadic-macro and unused DFS table warnings](https://github.com/omen-mali/RPI4-Wi-Fi-Spectrum-Analyzer/pull/24) | 2026-12-07 |
 | `mrinaalr/CaseLinker` | [Read sentencing stats assertions on one connection](https://github.com/mrinaalr/CaseLinker/pull/151) | 2026-12-06 |
-| `karemdm/continuous-learning` | [Import boxes: read a YOLO-seg polygon as the box around it, and stop the dead end (#825)](https://github.com/karemdm/continuous-learning/pull/840) | 2026-12-06 |
+| `karemdm/continuous-learning` | [Import boxes: read a YOLO-seg polygon as the box around it, and stop …](https://github.com/karemdm/continuous-learning/pull/840) | 2026-12-06 |
 | `karemdm/continuous-learning` | [Export: also export the boxes kept to measure (#692)](https://github.com/karemdm/continuous-learning/pull/839) | 2026-12-06 |
 | `Soneso/stellar-agent-wallet` | [Cap SEP-10 and SEP-45 answers at 64 KiB](https://github.com/Soneso/stellar-agent-wallet/pull/1055) | 2026-12-06 |
-| `monchorox/mcp-trace` | [feat(replay): add --timeout &lt;ms&gt; flag](https://github.com/monchorox/mcp-trace/pull/5) | 2026-12-06 |
+| `monchorox/mcp-trace` | [feat(replay): add --timeout <ms> flag](https://github.com/monchorox/mcp-trace/pull/5) | 2026-12-06 |
 | `reillywalter/win-dev-doctor` | [feat(check): add bottom (btm) availability check (#260)](https://github.com/reillywalter/win-dev-doctor/pull/269) | 2026-12-06 |
 | `reillywalter/win-dev-doctor` | [feat(check): add xh availability check (#262)](https://github.com/reillywalter/win-dev-doctor/pull/268) | 2026-12-06 |
-| `Daronely/yolo-achievement` | [YOLO: merge without any review](https://github.com/Daronely/yolo-achievement/pull/1) | 2026-12-06 |
 | `Rateur/sumi` | [fix: the volume's percentage follows the island's language](https://github.com/Rateur/sumi/pull/131) | 2026-12-06 |
-| `Daronely/JarOS` | [Open-jam-jar logo, simpler READMEs with paper links, RTL fix, install guidance](https://github.com/Daronely/JarOS/pull/1) | 2026-12-02 |
 
 <sub>Generated by [jar-bug-hunter](https://github.com/Daronely/jar-bug-hunter).</sub>
 <!-- jar-honors:end -->
