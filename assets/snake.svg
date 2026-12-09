@@ -1,0 +1,481 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 192" width="1000" height="192" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs>
+<linearGradient id="honey-h" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#F59E0B"/>
+<stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<desc>Contribution snake — technique from https://github.com/Platane/snk, jar theme by jar lab</desc>
+<style>:root{--cb:#30363D;--cs:#FDE68A;--ce:#161B22;--c0:#161B22;--c1:#78350F;--c2:#B45309;--c3:#D97706;--c4:#F59E0B;}
+.c{shape-rendering:geometricPrecision;fill:var(--ce);stroke-width:1px;stroke:var(--cb);animation:none 11130ms linear infinite;width:13px;height:13px}
+.s{shape-rendering:geometricPrecision;fill:var(--cs);animation:none 11130ms linear infinite}
+@keyframes c0{86.48%{fill:var(--c3)}86.5%,100%{fill:var(--ce)}}
+.c.c0{fill:var(--c3);animation-name:c0}
+@keyframes c1{0.8%{fill:var(--c1)}0.82%,100%{fill:var(--ce)}}
+.c.c1{fill:var(--c1);animation-name:c1}
+@keyframes c2{56.21%{fill:var(--c1)}56.23%,100%{fill:var(--ce)}}
+.c.c2{fill:var(--c1);animation-name:c2}
+@keyframes c3{58.1%{fill:var(--c1)}58.12%,100%{fill:var(--ce)}}
+.c.c3{fill:var(--c1);animation-name:c3}
+@keyframes c4{58.37%{fill:var(--c2)}58.39%,100%{fill:var(--ce)}}
+.c.c4{fill:var(--c2);animation-name:c4}
+@keyframes c5{26.21%{fill:var(--c2)}26.23%,100%{fill:var(--ce)}}
+.c.c5{fill:var(--c2);animation-name:c5}
+@keyframes c6{83.5%{fill:var(--c1)}83.52%,100%{fill:var(--ce)}}
+.c.c6{fill:var(--c1);animation-name:c6}
+@keyframes c7{5.94%{fill:var(--c1)}5.96%,100%{fill:var(--ce)}}
+.c.c7{fill:var(--c1);animation-name:c7}
+@keyframes c8{21.07%{fill:var(--c1)}21.09%,100%{fill:var(--ce)}}
+.c.c8{fill:var(--c1);animation-name:c8}
+@keyframes c9{66.75%{fill:var(--c1)}66.77%,100%{fill:var(--ce)}}
+.c.c9{fill:var(--c1);animation-name:c9}
+@keyframes c10{76.21%{fill:var(--c1)}76.23%,100%{fill:var(--ce)}}
+.c.c10{fill:var(--c1);animation-name:c10}
+@keyframes c11{16.75%{fill:var(--c1)}16.77%,100%{fill:var(--ce)}}
+.c.c11{fill:var(--c1);animation-name:c11}
+@keyframes c12{12.69%{fill:var(--c1)}12.71%,100%{fill:var(--ce)}}
+.c.c12{fill:var(--c1);animation-name:c12}
+@keyframes c13{41.34%{fill:var(--c1)}41.36%,100%{fill:var(--ce)}}
+.c.c13{fill:var(--c1);animation-name:c13}
+@keyframes c14{13.23%{fill:var(--c1)}13.25%,100%{fill:var(--ce)}}
+.c.c14{fill:var(--c1);animation-name:c14}
+@keyframes c15{15.13%{fill:var(--c3)}15.15%,100%{fill:var(--ce)}}
+.c.c15{fill:var(--c3);animation-name:c15}
+@keyframes c16{41.88%{fill:var(--c1)}41.9%,100%{fill:var(--ce)}}
+.c.c16{fill:var(--c1);animation-name:c16}
+@keyframes c17{99.18%{fill:var(--c1)}99.2%,100%{fill:var(--ce)}}
+.c.c17{fill:var(--c1);animation-name:c17}
+@keyframes c18{13.5%{fill:var(--c3)}13.52%,100%{fill:var(--ce)}}
+.c.c18{fill:var(--c3);animation-name:c18}
+@keyframes c19{42.42%{fill:var(--c3)}42.44%,100%{fill:var(--ce)}}
+.c.c19{fill:var(--c3);animation-name:c19}
+@keyframes c20{43.23%{fill:var(--c4)}43.25%,100%{fill:var(--ce)}}
+.c.c20{fill:var(--c4);animation-name:c20}
+@keyframes c21{71.07%{fill:var(--c1)}71.09%,100%{fill:var(--ce)}}
+.c.c21{fill:var(--c1);animation-name:c21}
+@keyframes c22{71.88%{fill:var(--c3)}71.9%,100%{fill:var(--ce)}}
+.c.c22{fill:var(--c3);animation-name:c22}
+@keyframes c23{99.72%{fill:var(--c3)}99.74%,100%{fill:var(--ce)}}
+.c.c23{fill:var(--c3);animation-name:c23}
+@keyframes c24{14.04%{fill:var(--c4)}14.06%,100%{fill:var(--ce)}}
+.c.c24{fill:var(--c4);animation-name:c24}
+@keyframes c25{14.31%{fill:var(--c4)}14.33%,100%{fill:var(--ce)}}
+.c.c25{fill:var(--c4);animation-name:c25}
+@keyframes c26{42.69%{fill:var(--c4)}42.71%,100%{fill:var(--ce)}}
+.c.c26{fill:var(--c4);animation-name:c26}
+@keyframes c27{42.96%{fill:var(--c1)}42.98%,100%{fill:var(--ce)}}
+.c.c27{fill:var(--c1);animation-name:c27}
+@keyframes s0{0%{transform:translate(0px,0px)}14.05%{transform:translate(884px,0px)}14.32%{transform:translate(884px,17px)}28.38%{transform:translate(0px,17px)}28.65%{transform:translate(0px,34px)}42.7%{transform:translate(884px,34px)}42.97%{transform:translate(884px,51px)}57.03%{transform:translate(0px,51px)}57.3%{transform:translate(0px,68px)}71.35%{transform:translate(884px,68px)}71.62%{transform:translate(884px,85px)}85.68%{transform:translate(0px,85px)}85.95%{transform:translate(0px,102px)}100%{transform:translate(884px,102px)}}
+.s.s0{fill:#FFF8E7;transform:translate(0px,0px);animation-name:s0}
+@keyframes s1{0%{transform:translate(0px,0px)}0.27%{transform:translate(0px,0px)}14.32%{transform:translate(884px,0px)}14.59%{transform:translate(884px,17px)}28.65%{transform:translate(0px,17px)}28.92%{transform:translate(0px,34px)}42.97%{transform:translate(884px,34px)}43.24%{transform:translate(884px,51px)}57.3%{transform:translate(0px,51px)}57.57%{transform:translate(0px,68px)}71.62%{transform:translate(884px,68px)}71.89%{transform:translate(884px,85px)}85.95%{transform:translate(0px,85px)}86.22%{transform:translate(0px,102px)}100%{transform:translate(867px,102px)}}
+.s.s1{transform:translate(0px,0px);animation-name:s1}
+@keyframes s2{0%{transform:translate(0px,0px)}0.54%{transform:translate(0px,0px)}14.59%{transform:translate(884px,0px)}14.86%{transform:translate(884px,17px)}28.92%{transform:translate(0px,17px)}29.19%{transform:translate(0px,34px)}43.24%{transform:translate(884px,34px)}43.51%{transform:translate(884px,51px)}57.57%{transform:translate(0px,51px)}57.84%{transform:translate(0px,68px)}71.89%{transform:translate(884px,68px)}72.16%{transform:translate(884px,85px)}86.22%{transform:translate(0px,85px)}86.49%{transform:translate(0px,102px)}100%{transform:translate(850px,102px)}}
+.s.s2{transform:translate(0px,0px);animation-name:s2}
+@keyframes s3{0%{transform:translate(0px,0px)}0.81%{transform:translate(0px,0px)}14.86%{transform:translate(884px,0px)}15.14%{transform:translate(884px,17px)}29.19%{transform:translate(0px,17px)}29.46%{transform:translate(0px,34px)}43.51%{transform:translate(884px,34px)}43.78%{transform:translate(884px,51px)}57.84%{transform:translate(0px,51px)}58.11%{transform:translate(0px,68px)}72.16%{transform:translate(884px,68px)}72.43%{transform:translate(884px,85px)}86.49%{transform:translate(0px,85px)}86.76%{transform:translate(0px,102px)}100%{transform:translate(833px,102px)}}
+.s.s3{transform:translate(0px,0px);animation-name:s3}
+@keyframes s4{0%{transform:translate(0px,0px)}1.08%{transform:translate(0px,0px)}15.14%{transform:translate(884px,0px)}15.41%{transform:translate(884px,17px)}29.46%{transform:translate(0px,17px)}29.73%{transform:translate(0px,34px)}43.78%{transform:translate(884px,34px)}44.05%{transform:translate(884px,51px)}58.11%{transform:translate(0px,51px)}58.38%{transform:translate(0px,68px)}72.43%{transform:translate(884px,68px)}72.7%{transform:translate(884px,85px)}86.76%{transform:translate(0px,85px)}87.03%{transform:translate(0px,102px)}100%{transform:translate(816px,102px)}}
+.s.s4{transform:translate(0px,0px);animation-name:s4}
+@keyframes s5{0%{transform:translate(0px,0px)}1.35%{transform:translate(0px,0px)}15.41%{transform:translate(884px,0px)}15.68%{transform:translate(884px,17px)}29.73%{transform:translate(0px,17px)}30%{transform:translate(0px,34px)}44.05%{transform:translate(884px,34px)}44.32%{transform:translate(884px,51px)}58.38%{transform:translate(0px,51px)}58.65%{transform:translate(0px,68px)}72.7%{transform:translate(884px,68px)}72.97%{transform:translate(884px,85px)}87.03%{transform:translate(0px,85px)}87.3%{transform:translate(0px,102px)}100%{transform:translate(799px,102px)}}
+.s.s5{transform:translate(0px,0px);animation-name:s5}
+@keyframes s6{0%{transform:translate(0px,0px)}1.62%{transform:translate(0px,0px)}15.68%{transform:translate(884px,0px)}15.95%{transform:translate(884px,17px)}30%{transform:translate(0px,17px)}30.27%{transform:translate(0px,34px)}44.32%{transform:translate(884px,34px)}44.59%{transform:translate(884px,51px)}58.65%{transform:translate(0px,51px)}58.92%{transform:translate(0px,68px)}72.97%{transform:translate(884px,68px)}73.24%{transform:translate(884px,85px)}87.3%{transform:translate(0px,85px)}87.57%{transform:translate(0px,102px)}100%{transform:translate(782px,102px)}}
+.s.s6{transform:translate(0px,0px);animation-name:s6}
+@keyframes s7{0%{transform:translate(0px,0px)}1.89%{transform:translate(0px,0px)}15.95%{transform:translate(884px,0px)}16.22%{transform:translate(884px,17px)}30.27%{transform:translate(0px,17px)}30.54%{transform:translate(0px,34px)}44.59%{transform:translate(884px,34px)}44.86%{transform:translate(884px,51px)}58.92%{transform:translate(0px,51px)}59.19%{transform:translate(0px,68px)}73.24%{transform:translate(884px,68px)}73.51%{transform:translate(884px,85px)}87.57%{transform:translate(0px,85px)}87.84%{transform:translate(0px,102px)}100%{transform:translate(765px,102px)}}
+.s.s7{transform:translate(0px,0px);animation-name:s7}
+@keyframes s8{0%{transform:translate(0px,0px)}2.16%{transform:translate(0px,0px)}16.22%{transform:translate(884px,0px)}16.49%{transform:translate(884px,17px)}30.54%{transform:translate(0px,17px)}30.81%{transform:translate(0px,34px)}44.86%{transform:translate(884px,34px)}45.14%{transform:translate(884px,51px)}59.19%{transform:translate(0px,51px)}59.46%{transform:translate(0px,68px)}73.51%{transform:translate(884px,68px)}73.78%{transform:translate(884px,85px)}87.84%{transform:translate(0px,85px)}88.11%{transform:translate(0px,102px)}100%{transform:translate(748px,102px)}}
+.s.s8{transform:translate(0px,0px);animation-name:s8}
+@keyframes s9{0%{transform:translate(0px,0px)}2.43%{transform:translate(0px,0px)}16.49%{transform:translate(884px,0px)}16.76%{transform:translate(884px,17px)}30.81%{transform:translate(0px,17px)}31.08%{transform:translate(0px,34px)}45.14%{transform:translate(884px,34px)}45.41%{transform:translate(884px,51px)}59.46%{transform:translate(0px,51px)}59.73%{transform:translate(0px,68px)}73.78%{transform:translate(884px,68px)}74.05%{transform:translate(884px,85px)}88.11%{transform:translate(0px,85px)}88.38%{transform:translate(0px,102px)}100%{transform:translate(731px,102px)}}
+.s.s9{transform:translate(0px,0px);animation-name:s9}</style>
+<rect x="1" y="1" width="998" height="190" rx="18" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+<text x="30" y="38" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="13" fill="#F59E0B" font-weight="600">$</text>
+<text x="42" y="38" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="13" fill="#8B949E">snake --author=Daronely --eat-everything</text>
+<circle cx="852" cy="33" r="4" fill="#3FB950"/>
+<circle cx="852" cy="33" r="4" fill="#3FB950" opacity="0.5">
+<animate attributeName="r" values="4;7.5;4" dur="2.2s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0.5;0;0.5" dur="2.2s" repeatCount="indefinite"/>
+</circle>
+<text x="864" y="38" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="12" fill="#3FB950">nom nom nom</text>
+<rect x="14" y="180" width="972" height="5" rx="2.5" fill="url(#honey-h)"/>
+<g transform="translate(32,52)">
+<rect class="c" x="2.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="2.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="2.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="2.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="2.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="2.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="2.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="19.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="19.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="19.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="19.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="19.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="19.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="19.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="36.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="36.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="36.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="36.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="36.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="36.0" y="87.0" rx="3" ry="3"/>
+<rect class="c c0" x="36.0" y="104.0" rx="3" ry="3"/>
+<rect class="c c1" x="53.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="53.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="53.0" y="36.0" rx="3" ry="3"/>
+<rect class="c c2" x="53.0" y="53.0" rx="3" ry="3"/>
+<rect class="c c3" x="53.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="53.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="53.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="70.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="70.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="70.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="70.0" y="53.0" rx="3" ry="3"/>
+<rect class="c c4" x="70.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="70.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="70.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="87.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="87.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="87.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="87.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="87.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="87.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="87.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="104.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="104.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="104.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="104.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="104.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="104.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="104.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="121.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="121.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="121.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="121.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="121.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="121.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="121.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="138.0" y="2.0" rx="3" ry="3"/>
+<rect class="c c5" x="138.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="138.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="138.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="138.0" y="70.0" rx="3" ry="3"/>
+<rect class="c c6" x="138.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="138.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="155.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="155.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="155.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="155.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="155.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="155.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="155.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="172.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="172.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="172.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="172.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="172.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="172.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="172.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="189.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="189.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="189.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="189.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="189.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="189.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="189.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="206.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="206.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="206.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="206.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="206.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="206.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="206.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="223.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="223.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="223.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="223.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="223.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="223.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="223.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="240.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="240.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="240.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="240.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="240.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="240.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="240.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="257.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="257.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="257.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="257.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="257.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="257.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="257.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="274.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="274.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="274.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="274.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="274.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="274.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="274.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="291.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="291.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="291.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="291.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="291.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="291.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="291.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="308.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="308.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="308.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="308.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="308.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="308.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="308.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="325.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="325.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="325.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="325.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="325.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="325.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="325.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="342.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="342.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="342.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="342.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="342.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="342.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="342.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="359.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="359.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="359.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="359.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="359.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="359.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="359.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="376.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="376.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="376.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="376.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="376.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="376.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="376.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="393.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="393.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="393.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="393.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="393.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="393.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="393.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="410.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="410.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="410.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="410.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="410.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="410.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="410.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="427.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="427.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="427.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="427.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="427.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="427.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="427.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="444.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="444.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="444.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="444.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="444.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="444.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="444.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="461.0" y="2.0" rx="3" ry="3"/>
+<rect class="c c7" x="461.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="461.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="461.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="461.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="461.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="461.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="478.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="478.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="478.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="478.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="478.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="478.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="478.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="495.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="495.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="495.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="495.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="495.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="495.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="495.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="512.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="512.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="512.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="512.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="512.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="512.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="512.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="529.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="529.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="529.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="529.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="529.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="529.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="529.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="546.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="546.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="546.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="546.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="546.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="546.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="546.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="563.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="563.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="563.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="563.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="563.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="563.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="563.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="580.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="580.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="580.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="580.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="580.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="580.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="580.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="597.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="597.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="597.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="597.0" y="53.0" rx="3" ry="3"/>
+<rect class="c c9" x="597.0" y="70.0" rx="3" ry="3"/>
+<rect class="c c10" x="597.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="597.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="614.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="614.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="614.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="614.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="614.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="614.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="614.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="631.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="631.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="631.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="631.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="631.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="631.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="631.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="648.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="648.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="648.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="648.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="648.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="648.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="648.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="665.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="665.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="665.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="665.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="665.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="665.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="665.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="682.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="682.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="682.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="682.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="682.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="682.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="682.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="699.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="699.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="699.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="699.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="699.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="699.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="699.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="716.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="716.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="716.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="716.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="716.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="716.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="716.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="733.0" y="2.0" rx="3" ry="3"/>
+<rect class="c c11" x="733.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="733.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="733.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="733.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="733.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="733.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="750.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="750.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="750.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="750.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="750.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="750.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="750.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="767.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="767.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="767.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="767.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="767.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="767.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="767.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="784.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="784.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="784.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="784.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="784.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="784.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="784.0" y="104.0" rx="3" ry="3"/>
+<rect class="c c12" x="801.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="801.0" y="19.0" rx="3" ry="3"/>
+<rect class="c c13" x="801.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="801.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="801.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="801.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="801.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="818.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="818.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="818.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="818.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="818.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="818.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="818.0" y="104.0" rx="3" ry="3"/>
+<rect class="c c14" x="835.0" y="2.0" rx="3" ry="3"/>
+<rect class="c c15" x="835.0" y="19.0" rx="3" ry="3"/>
+<rect class="c c16" x="835.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="835.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="835.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="835.0" y="87.0" rx="3" ry="3"/>
+<rect class="c c17" x="835.0" y="104.0" rx="3" ry="3"/>
+<rect class="c c18" x="852.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="852.0" y="19.0" rx="3" ry="3"/>
+<rect class="c" x="852.0" y="36.0" rx="3" ry="3"/>
+<rect class="c" x="852.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="852.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="852.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="852.0" y="104.0" rx="3" ry="3"/>
+<rect class="c" x="869.0" y="2.0" rx="3" ry="3"/>
+<rect class="c" x="869.0" y="19.0" rx="3" ry="3"/>
+<rect class="c c19" x="869.0" y="36.0" rx="3" ry="3"/>
+<rect class="c c20" x="869.0" y="53.0" rx="3" ry="3"/>
+<rect class="c c21" x="869.0" y="70.0" rx="3" ry="3"/>
+<rect class="c c22" x="869.0" y="87.0" rx="3" ry="3"/>
+<rect class="c c23" x="869.0" y="104.0" rx="3" ry="3"/>
+<rect class="c c24" x="886.0" y="2.0" rx="3" ry="3"/>
+<rect class="c c25" x="886.0" y="19.0" rx="3" ry="3"/>
+<rect class="c c26" x="886.0" y="36.0" rx="3" ry="3"/>
+<rect class="c c27" x="886.0" y="53.0" rx="3" ry="3"/>
+<rect class="c" x="886.0" y="70.0" rx="3" ry="3"/>
+<rect class="c" x="886.0" y="87.0" rx="3" ry="3"/>
+<rect class="c" x="886.0" y="104.0" rx="3" ry="3"/>
+<rect class="s s0" x="0.8" y="0.8" width="15.3" height="15.3" rx="4.5" ry="4.5"/>
+<rect class="s s1" x="1.9" y="1.9" width="13.2" height="13.2" rx="4.0" ry="4.0"/>
+<rect class="s s2" x="2.7" y="2.7" width="11.6" height="11.6" rx="3.6" ry="3.6"/>
+<rect class="s s3" x="3.1" y="3.1" width="10.7" height="10.7" rx="3.3" ry="3.3"/>
+<rect class="s s4" x="3.3" y="3.3" width="10.4" height="10.4" rx="3.2" ry="3.2"/>
+<rect class="s s5" x="3.3" y="3.3" width="10.4" height="10.4" rx="3.2" ry="3.2"/>
+<rect class="s s6" x="3.3" y="3.3" width="10.4" height="10.4" rx="3.2" ry="3.2"/>
+<rect class="s s7" x="3.3" y="3.3" width="10.4" height="10.4" rx="3.2" ry="3.2"/>
+<rect class="s s8" x="3.3" y="3.3" width="10.4" height="10.4" rx="3.2" ry="3.2"/>
+<rect class="s s9" x="3.3" y="3.3" width="10.4" height="10.4" rx="3.2" ry="3.2"/>
+</g>
+</svg>
