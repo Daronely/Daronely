@@ -67,10 +67,12 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**44 pull requests merged** into **27 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**46 pull requests merged** into **28 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `JSONbored/metagraphed` | [feat(registry): add SN132 kitani subnet-api surface](https://github.com/JSONbored/metagraphed/pull/13753) | 2026-12-10 |
+| `vshulcz/deja-vu` | [fix(sync): refuse unknown flags in sync ack and sync forget (#6399)](https://github.com/vshulcz/deja-vu/pull/6413) | 2026-12-09 |
 | `rcgiri-physics/physverify` | [Kepler seeded bug: swapped force components](https://github.com/rcgiri-physics/physverify/pull/208) | 2026-12-09 |
 | `Podiom/Podiom` | [test(config): cover profileNodeEqual's reject paths](https://github.com/Podiom/Podiom/pull/465) | 2026-12-09 |
 | `wheelgap/wheelgap` | [docs(agents): a GitHub Copilot coding agent section](https://github.com/wheelgap/wheelgap/pull/1002) | 2026-12-08 |
