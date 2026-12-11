@@ -67,10 +67,13 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**46 pull requests merged** into **28 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**49 pull requests merged** into **31 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `newoxanamerym/GoVex` | [fix(server): harden DOM morphing edge cases (keyed lists, focus, sele…](https://github.com/newoxanamerym/GoVex/pull/89) | 2026-12-11 |
+| `pacocartones/free-llm-api-hub` | [data(upstage): add the official model catalogue URL](https://github.com/pacocartones/free-llm-api-hub/pull/1359) | 2026-12-11 |
+| `hannahro15/Musical-Match-Saga` | [Stop buttons staying raised after a tap on touch screens](https://github.com/hannahro15/Musical-Match-Saga/pull/436) | 2026-12-10 |
 | `JSONbored/metagraphed` | [feat(registry): add SN132 kitani subnet-api surface](https://github.com/JSONbored/metagraphed/pull/13753) | 2026-12-10 |
 | `vshulcz/deja-vu` | [fix(sync): refuse unknown flags in sync ack and sync forget (#6399)](https://github.com/vshulcz/deja-vu/pull/6413) | 2026-12-09 |
 | `rcgiri-physics/physverify` | [Kepler seeded bug: swapped force components](https://github.com/rcgiri-physics/physverify/pull/208) | 2026-12-09 |
