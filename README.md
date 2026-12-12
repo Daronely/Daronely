@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&pause=1400&color=F59E0B&background=00000000&center=true&vCenter=true&width=760&lines=45+pull+requests+merged+into+29+open-source+projects;AWS+%E2%80%A2+Hiddify+%E2%80%A2+Apache+RocketMQ+%E2%80%A2+PrivateBin;building+the+Jarvix+ecosystem+%E2%86%92+jx3.ir" alt="typing" width="760" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&pause=1400&color=F59E0B&background=00000000&center=true&vCenter=true&width=760&lines=52+pull+requests+merged+into+32+open-source+projects;AWS+%E2%80%A2+Hiddify+%E2%80%A2+Apache+RocketMQ+%E2%80%A2+PrivateBin;building+the+Jarvix+ecosystem+%E2%86%92+jx3.ir" alt="typing" width="760" />
 
 <br/>
 
