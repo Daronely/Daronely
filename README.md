@@ -67,10 +67,11 @@
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**52 pull requests merged** into **32 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**53 pull requests merged** into **33 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `hanzoai/engine` | [fix(features): forward cutile to hanzo-server, hanzo-bench and hanzo-…](https://github.com/hanzoai/engine/pull/234) | 2026-12-12 |
 | `canblmz1/prefix-safe-json` | [docs: document the coordinator ordering diagnostics in DIAGNOSTICS.md](https://github.com/canblmz1/prefix-safe-json/pull/207) | 2026-12-12 |
 | `baipix/baipix` | [Count the drawing's unique tiles when the grid is on](https://github.com/baipix/baipix/pull/963) | 2026-12-11 |
 | `teng-lin/patina-iptv` | [Add a Trailer button to movie details pages (#733)](https://github.com/teng-lin/patina-iptv/pull/835) | 2026-12-11 |
