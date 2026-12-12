@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-tools/build_snake.py — snk-style contribution snake, jar/honey theme.
+tools/build_snake.py — snk-style contribution snake, jar/teal theme.
 
 Generates assets/snake.svg: an animated snake sweeping the contribution
 grid and eating every dot, rendered with pure CSS keyframes (no scripts),
@@ -22,8 +22,8 @@ OUT_DIR = os.environ.get("OUT_DIR", "assets")
 # ------------------------------------------------------------------ palette
 BG = "#0D1117"; BORDER = "#30363D"
 TEXT = "#E6EDF3"; MUTED = "#8B949E"
-AMBER = "#F59E0B"; AMBER_P = "#FDE68A"; GREEN = "#3FB950"
-RAMP = ["#161B22", "#78350F", "#B45309", "#D97706", "#F59E0B"]
+TEAL = "#14B8A6"; TEAL_P = "#5EEAD4"; GREEN = "#3FB950"
+RAMP = ["#161B22", "#0F3D3A", "#115E59", "#0D9488", "#2DD4BF"]
 SANS = "Segoe UI, Arial, Helvetica, sans-serif"
 MONO = "ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace"
 
@@ -109,7 +109,7 @@ def build_snake_svg():
 
     # ---- root vars + base classes
     css.append(
-        f":root{{--cb:{BORDER};--cs:{AMBER_P};--ce:{RAMP[0]};"
+        f":root{{--cb:{BORDER};--cs:{TEAL_P};--ce:{RAMP[0]};"
         + "".join(f"--c{i}:{RAMP[i]};" for i in range(5))
         + "}")
     css.append(
@@ -148,7 +148,8 @@ def build_snake_svg():
         r = min(4.5, 4 * s / SIZE_DOT)
         off = (SIZE_CELL - s) / 2
 
-        positions = [pathax(0, k - i)] for k in range(P)]
+        # segment i trails the head by i steps, clamped at the start of the path
+        positions = [path[max(0, min(P - 1, k - i))] for k in range(P)]
         keyframes = drop_collinear(positions)
 
         name = f"s{i}"
@@ -157,7 +158,7 @@ def build_snake_svg():
             for j, p in keyframes)
         css.append(f"@keyframes {name}{{{kf}}}")
 
-        head_extra = "fill:#FFF8E7;" if i == 0 else ""
+        head_extra = "fill:#F0FDFA;" if i == 0 else ""
         css.append(
             f".s.{name}{{{head_extra}transform:translate({positions[0][0]*SIZE_CELL}px,"
             f"{positions[0][1]*SIZE_CELL}px);animation-name:{name}}}")
@@ -168,7 +169,7 @@ def build_snake_svg():
     # ---- panel chrome
     p = []
     p.append(f'<rect x="1" y="1" width="{PANEL_W-2}" height="{PANEL_H-2}" rx="18" fill="{BG}" stroke="{BORDER}" stroke-width="1.5"/>')
-    p.append(f'<text x="30" y="38" font-family="{MONO}" font-size="13" fill="{AMBER}" font-weight="600">$</text>')
+    p.append(f'<text x="30" y="38" font-family="{MONO}" font-size="13" fill="{TEAL}" font-weight="600">$</text>')
     p.append(f'<text x="42" y="38" font-family="{MONO}" font-size="13" fill="{MUTED}">snake --author={USER} --eat-everything</text>')
     p.append(f'<circle cx="852" cy="33" r="4" fill="{GREEN}"/>')
     p.append(f'<circle cx="852" cy="33" r="4" fill="{GREEN}" opacity="0.5">'
@@ -176,10 +177,10 @@ def build_snake_svg():
              '<animate attributeName="opacity" values="0.5;0;0.5" dur="2.2s" repeatCount="indefinite"/></circle>')
     p.append(f'<text x="864" y="38" font-family="{MONO}" font-size="12" fill="{GREEN}">nom nom nom</text>')
 
-    defs = ('<defs><linearGradient id="honey-h" x1="0" y1="0" x2="1" y2="0">'
-            f'<stop offset="0" stop-color="{AMBER}"/><stop offset="1" stop-color="{AMBER}" stop-opacity="0"/>'
+    defs = ('<defs><linearGradient id="teal-h" x1="0" y1="0" x2="1" y2="0">'
+            f'<stop offset="0" stop-color="{TEAL}"/><stop offset="1" stop-color="{TEAL}" stop-opacity="0"/>'
             '</linearGradient></defs>')
-    p.append(f'<rect x="14" y="{PANEL_H-12}" width="{PANEL_W-28}" height="5" rx="2.5" fill="url(#honey-h)"/>')
+    p.append(f'<rect x="14" y="{PANEL_H-12}" width="{PANEL_W-28}" height="5" rx="2.5" fill="url(#teal-h)"/>')
 
     svg = (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {PANEL_W} {PANEL_H}" '

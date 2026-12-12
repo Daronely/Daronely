@@ -22,8 +22,8 @@ OUT_DIR = os.environ.get("OUT_DIR", "assets")
 # ------------------------------------------------------------------ palette
 BG = "#0D1117"; PANEL = "#161B22"; BORDER = "#30363D"
 TEXT = "#E6EDF3"; MUTED = "#8B949E"; FAINT = "#6E7681"
-AMBER = "#F59E0B"; AMBER_P = "#FDE68A"; GREEN = "#3FB950"
-RAMP = ["#161B22", "#78350F", "#B45309", "#D97706", "#F59E0B"]
+TEAL = "#14B8A6"; TEAL_P = "#5EEAD4"; GREEN = "#3FB950"
+RAMP = ["#161B22", "#0F3D3A", "#115E59", "#0D9488", "#2DD4BF"]
 SANS = "Segoe UI, Arial, Helvetica, sans-serif"
 MONO = "ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace"
 
@@ -104,7 +104,7 @@ def build_signal(days, stats):
     p = []
     p.append(rrect(1, 1, W - 2, H - 2, 18, BG, BORDER, 1.5))
     # header
-    p.append(text(30, 41, "$", 13, AMBER, family=MONO, weight="600"))
+    p.append(text(30, 41, "$", 13, TEAL, family=MONO, weight="600"))
     p.append(text(42, 41, f"git log --since=1.year --author={USER}", 13, MUTED, family=MONO))
     p.append(circle(858, 36, 4, fill=GREEN))
     p.append(f'<circle cx="858" cy="36" r="4" fill="{GREEN}" opacity="0.5">'
@@ -134,11 +134,11 @@ def build_signal(days, stats):
         if d["date"] == best["date"]:
             bx, by = x0 + c * pitch, y0 + r * pitch
             p.append(f'<rect x="{bx - 3}" y="{by - 3}" width="{cell + 6}" height="{cell + 6}" rx="5" '
-                     f'fill="none" stroke="{AMBER_P}" stroke-width="1.6">'
+                     f'fill="none" stroke="{TEAL_P}" stroke-width="1.6">'
                      '<animate attributeName="opacity" values="1;0.15;1" dur="2.2s" repeatCount="indefinite"/></rect>')
     # scan sweep (hidden if SMIL unsupported)
     p.append(f'<g opacity="0">'
-             f'<rect x="{x0}" y="{y0 - 4}" width="14" height="{7 * pitch - 1}" rx="4" fill="{AMBER_P}">'
+             f'<rect x="{x0}" y="{y0 - 4}" width="14" height="{7 * pitch - 1}" rx="4" fill="{TEAL_P}">'
              f'<animate attributeName="opacity" values="0;0.10;0" dur="1.6s" begin="0.4s" repeatCount="2"/>'
              f'<animateTransform attributeName="transform" type="translate" '
              f'from="0 0" to="{(ncols - 1) * pitch} 0" dur="1.6s" begin="0.4s" repeatCount="2"/></rect></g>')
@@ -151,21 +151,21 @@ def build_signal(days, stats):
     def stat(x, label, value, sub, icon):
         b = [rrect(x, 248, 222, 128, 12, PANEL, BORDER, 1.5)]
         b.append(icon(x + 24, 272))
-        b.append(text(x + 56, 286, label, 11, AMBER, family=MONO, ls="2"))
+        b.append(text(x + 56, 286, label, 11, TEAL, family=MONO, ls="2"))
         b.append(text(x + 24, 336, value, 34, TEXT, weight="800"))
         b.append(text(x + 24, 360, sub, 12, MUTED, family=MONO))
         return "".join(b)
 
     def ico_pulse(x, y):
-        return (f'<g fill="none" stroke="{AMBER}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
+        return (f'<g fill="none" stroke="{TEAL}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
                 f'<path d="M{x} {y + 11} h4 l3 -8 3 14 3 -8 h4"/></g>')
 
     def ico_bolt(x, y):
         return (f'<path d="M{x + 12} {y} L{x + 3} {y + 12} h6 L{x + 8} {y + 21} '
-                f'L{x + 18} {y + 9} h-6 L{x + 15} {y} Z" fill="{AMBER}"/>')
+                f'L{x + 18} {y + 9} h-6 L{x + 15} {y} Z" fill="{TEAL}"/>')
 
     def ico_trophy(x, y):
-        return (f'<g fill="none" stroke="{AMBER}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
+        return (f'<g fill="none" stroke="{TEAL}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
                 f'<path d="M{x + 5} {y + 3} h10 v5 a5 5 0 0 1 -10 0 z"/>'
                 f'<path d="M{x + 5} {y + 5} h-4 a4 4 0 0 0 4 5 M{x + 15} {y + 5} h4 a4 4 0 0 1 -4 5"/>'
                 f'<path d="M{x + 10} {y + 13} v3 M{x + 7} {y + 19} h6 M{x + 8} {y + 16} h4"/></g>')
@@ -173,8 +173,8 @@ def build_signal(days, stats):
     def ico_bars(x, y):
         return (f'<g stroke-linecap="round">'
                 f'<path d="M{x + 3} {y + 19} v-6" stroke="{MUTED}" stroke-width="3"/>'
-                f'<path d="M{x + 10} {y + 19} v-11" stroke="{AMBER}" stroke-width="3"/>'
-                f'<path d="M{x + 17} {y + 19} v-17" stroke="{AMBER_P}" stroke-width="3"/></g>')
+                f'<path d="M{x + 10} {y + 19} v-11" stroke="{TEAL}" stroke-width="3"/>'
+                f'<path d="M{x + 17} {y + 19} v-17" stroke="{TEAL_P}" stroke-width="3"/></g>')
 
     best_dt = datetime.date.fromisoformat(best["date"]).strftime("%b %d, %Y").replace(" 0", " ")
     cards = [
@@ -185,10 +185,50 @@ def build_signal(days, stats):
     ]
     for x, label, value, sub, icon in cards:
         p.append(stat(x, label, value, sub, icon))
-    p.append(rrect(14, H - 12, W - 28, 5, 2.5, "url(#honey-h)"))
+    p.append(rrect(14, H - 12, W - 28, 5, 2.5, "url(#teal-h)"))
 
-    defs = ('<defs><linearGradient id="honey-h" x1="0" y1="0" x2="1" y2="0">'
-            f'<stop offset="0" stop-color="{AMBER}"/><stop offset="1" stop-color="{AMBER}" stop-opacity="0"/>'
+    defs = ('<defs><linearGradient id="teal-h" x1="0" y1="0" x2="1" y2="0">'
+            f'<stop offset="0" stop-color="{TEAL}"/><stop offset="1" stop-color="{TEAL}" stop-opacity="0"/>'
+            '</linearGradient></defs>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
+            f'font-family="{SANS}">{defs}{"".join(p)}</svg>')
+
+# ------------------------------------------------------------------ activity.svg
+def build_activity(days):
+    """Weekly contribution bars — a self-hosted replacement for the public
+    activity-graph services, which are rate-limited and go down."""
+    first = datetime.date.fromisoformat(days[0]["date"])
+    weeks: dict[int, int] = {}
+    for d in days:
+        col = (datetime.date.fromisoformat(d["date"]) - first).days // 7
+        weeks[col] = weeks.get(col, 0) + d["count"]
+    cols = sorted(weeks)
+    peak = max(weeks.values()) or 1
+
+    W, H = 1000, 300
+    x0, y0, bw, pitch = 58, 78, 11, 16
+    base = 232
+    p = [rrect(1, 1, W - 2, H - 2, 18, BG, BORDER, 1.5)]
+    p.append(text(30, 41, "$", 13, TEAL, family=MONO, weight="600"))
+    p.append(text(42, 41, f"git log --graph --since=1.year --author={USER}", 13, MUTED, family=MONO))
+    p.append(text(970, 41, f"peak {peak}/week", 12, FAINT, family=MONO, anchor="end"))
+
+    prev_month = None
+    for c in cols:
+        dt = first + datetime.timedelta(days=c * 7)
+        if dt.month != prev_month:
+            p.append(text(x0 + c * pitch, 70, dt.strftime("%b"), 10, FAINT, family=MONO))
+            prev_month = dt.month
+
+    for c in cols:
+        n = weeks[c]
+        h = max(2, round((base - y0) * n / peak))
+        level = 0 if n == 0 else min(4, 1 + int(4 * n / peak))
+        p.append(rrect(x0 + c * pitch, base - h, bw, h, 3, RAMP[level]))
+
+    p.append(rrect(14, H - 12, W - 28, 5, 2.5, "url(#teal-h)"))
+    defs = ('<defs><linearGradient id="teal-h" x1="0" y1="0" x2="1" y2="0">'
+            f'<stop offset="0" stop-color="{TEAL}"/><stop offset="1" stop-color="{TEAL}" stop-opacity="0"/>'
             '</linearGradient></defs>')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
             f'font-family="{SANS}">{defs}{"".join(p)}</svg>')
@@ -200,12 +240,13 @@ def main():
     stats = compute_stats(days)
     print(f"days: {len(days)}  total: {stats['total']}  cur: {stats['cur']}  "
           f"longest: {stats['longest']}  best: {stats['best']}")
-    svg = build_signal(days, stats)
     os.makedirs(OUT_DIR, exist_ok=True)
-    out = os.path.join(OUT_DIR, "signal.svg")
-    with open(out, "w", encoding="utf-8") as f:
-        f.write(svg)
-    print(f"wrote {out} ({len(svg)} bytes)")
+    for name, svg in (("signal.svg", build_signal(days, stats)),
+                      ("activity.svg", build_activity(days))):
+        out = os.path.join(OUT_DIR, name)
+        with open(out, "w", encoding="utf-8") as f:
+            f.write(svg)
+        print(f"wrote {out} ({len(svg)} bytes)")
 
 if __name__ == "__main__":
     main()

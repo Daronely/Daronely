@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&pause=1400&color=F59E0B&background=00000000&center=true&vCenter=true&width=760&lines=52+pull+requests+merged+into+32+open-source+projects;AWS+%E2%80%A2+Hiddify+%E2%80%A2+Apache+RocketMQ+%E2%80%A2+PrivateBin;building+the+Jarvix+ecosystem+%E2%86%92+jx3.ir" alt="typing" width="760" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1400&color=14B8A6&background=00000000&center=true&vCenter=true&width=760&lines=53+pull+requests+merged+into+33+open-source+projects;AWS+%E2%80%A2+Hiddify+%E2%80%A2+Apache+RocketMQ+%E2%80%A2+psf%2Fblack;building+the+Jarvix+ecosystem+%E2%86%92+jx3.ir" alt="typing" width="760" />
 
 <br/>
 
@@ -16,7 +16,7 @@
 <br/><br/>
 
 [![Telegram](https://img.shields.io/badge/Telegram-@daronelydev-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/daronelydev)
-[![Resume](https://img.shields.io/badge/Resume-daronely.jx3.ir-F59E0B?style=flat-square)](https://daronely.jx3.ir/)
+[![Resume](https://img.shields.io/badge/Resume-daronely.jx3.ir-14B8A6?style=flat-square)](https://daronely.jx3.ir/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--0533--6666-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-0533-6666)
 
 </div>
@@ -37,10 +37,10 @@
 
 <div align="center">
 
-![merged](https://img.shields.io/badge/merged_pull_requests-45-F59E0B?style=for-the-badge&logo=github&logoColor=white)
-![projects](https://img.shields.io/badge/open_source_projects-29-F59E0B?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
-![review](https://img.shields.io/badge/in_review_right_now-27-8B949E?style=for-the-badge&logo=githubactions&logoColor=white)
-![reach](https://img.shields.io/badge/stars_on_the_projects_I_fixed-40k%2B-F59E0B?style=for-the-badge&logo=github&logoColor=white)
+![merged](https://img.shields.io/badge/merged_pull_requests-53-14B8A6?style=for-the-badge&logo=github&logoColor=white)
+![projects](https://img.shields.io/badge/open_source_projects-33-14B8A6?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
+![review](https://img.shields.io/badge/in_review_right_now-23-8B949E?style=for-the-badge&logo=githubactions&logoColor=white)
+![reach](https://img.shields.io/badge/stars_on_the_projects_I_fixed-40k%2B-14B8A6?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
@@ -49,18 +49,30 @@
 | # | Upstream | What landed | Status | Reach |
 | --- | --- | --- | --- | --- |
 | 01 | [![AWS](https://img.shields.io/badge/AWS-jsii--compiler-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)](https://github.com/aws/jsii-compiler) | The compiler behind **AWS CDK**. [#3451](https://github.com/aws/jsii-compiler/pull/3451) turns an unresolvable `implements` type into a proper **JSII3004** diagnostic instead of an internal `JSII9997` crash; [#3454](https://github.com/aws/jsii-compiler/pull/3454) fixes JSDoc parsing when a lone `@` starts no tag. Both flagged for backport to the **v5.9** maintenance branch. | `2 PRs` | 50★ |
-| 02 | [![Hiddify](https://img.shields.io/badge/Hiddify-hiddify--app-2AA889?style=flat-square&logo=flutter&logoColor=white)](https://github.com/hiddify/hiddify-app) | [#2814](https://github.com/hiddify/hiddify-app/pull/2814) — settings kill-switch row: icon and label realigned with every other row (Flutter), in the multi-platform proxy client used by millions. | `1 PR` | 34.9k★ |
+| 02 | [![Hiddify](https://img.shields.io/badge/Hiddify-hiddify--app-2AA889?style=flat-square&logo=flutter&logoColor=white)](https://github.com/hiddify/hiddify-app) | [#2814](https://github.com/hiddify/hiddify-app/pull/2814) — settings kill-switch row: icon and label realigned with every other row (Flutter), in the multi-platform proxy client used by millions. | `1 PR` | 35k★ |
 | 03 | [![Apache RocketMQ](https://img.shields.io/badge/Apache_RocketMQ-rocketmq--rust-DE5627?style=flat-square&logo=rust&logoColor=white)](https://github.com/mxsm/rocketmq-rust) | [#13901](https://github.com/mxsm/rocketmq-rust/pull/13901) — documented the full `ROCKETMQ_HOME` resolution order in the controller config of the Rust rewrite of Apache RocketMQ. | `1 PR` | 1.5k★ |
-| 04 | [![deja-vu](https://img.shields.io/badge/deja--vu-8B5CF6?style=flat-square&logo=go&logoColor=white)](https://github.com/vshulcz/deja-vu) | Six merged fixes in the CLI of the local memory layer for coding agents: shell completion, argument validation and mistyped-subcommand errors. | `6 PRs` | 1.8k★ |
-| 05 | [![Stellar](https://img.shields.io/badge/Stellar-stellar--agent--wallet-7B2FF7?style=flat-square&logo=stellar&logoColor=white)](https://github.com/Soneso/stellar-agent-wallet) | [#1055](https://github.com/Soneso/stellar-agent-wallet/pull/1055) — **security hardening**: SEP-10 / SEP-45 challenge answers capped at 64 KiB, so a hostile server can no longer grow client memory without bound. | `security` | 9★ |
+| 04 | [![deja-vu](https://img.shields.io/badge/deja--vu-8B5CF6?style=flat-square&logo=go&logoColor=white)](https://github.com/vshulcz/deja-vu) | Seven merged fixes in the CLI of the local memory layer for coding agents: shell completion, argument validation and mistyped-subcommand errors. | `7 PRs` | 1.8k★ |
+| 05 | [![academic-agent](https://img.shields.io/badge/academic--agent-academic--commercialization--agent-64748B?style=flat-square&logo=openai&logoColor=white)](https://github.com/shuxiachai/academic-commercialization-agent) | [#809](https://github.com/shuxiachai/academic-commercialization-agent/pull/809) — the *New analysis* shortcut now closes an open phone menu. | `1 PR` | 835★ |
 | 06 | [![backlot](https://img.shields.io/badge/backlot-0EA5E9?style=flat-square&logo=python&logoColor=white)](https://github.com/brekkylab/backlot) | [#1780](https://github.com/brekkylab/backlot/pull/1780) — HubSpot association reads now carry the `ids-and-types` member the API expects. | `1 PR` | 225★ |
-| 07 | [![academic-agent](https://img.shields.io/badge/academic--agent-academic--commercialization--agent-64748B?style=flat-square&logo=openai&logoColor=white)](https://github.com/shuxiachai/academic-commercialization-agent) | [#809](https://github.com/shuxiachai/academic-commercialization-agent/pull/809) — the *New analysis* shortcut now closes an open phone menu. | `1 PR` | 847★ |
-| 08 | [![PrivateBin](https://img.shields.io/badge/PrivateBin-000000?style=flat-square&logo=php&logoColor=white)](https://github.com/PrivateBin/PrivateBin/pull/2169) | [#2169](https://github.com/PrivateBin/PrivateBin/pull/2169) — URLs containing colons (ports, userinfo, magnet URNs) are now linked correctly. | `in review` | 8.8k★ |
-| 09 | [![icalendar](https://img.shields.io/badge/icalendar-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/PyCalendar/icalendar/pull/2237) | [#2237](https://github.com/PyCalendar/icalendar/pull/2237) — typing added to `vRecur` values. | `in review` | 1.2k★ |
-| 10 | [![UNICEF](https://img.shields.io/badge/UNICEF-adt--studio-1CABE2?style=flat-square&logo=unicef&logoColor=white)](https://github.com/unicef/adt-studio/pull/1320) | [#1320](https://github.com/unicef/adt-studio/pull/1320) — the CI staging sweep now runs hourly over closed PRs instead of on every `pull_request` event. | `in review` | 87★ |
+| 07 | [![free-llm-api-hub](https://img.shields.io/badge/free--llm--api--hub-14B8A6?style=flat-square&logo=javascript&logoColor=white)](https://github.com/pacocartones/free-llm-api-hub) | [#1359](https://github.com/pacocartones/free-llm-api-hub/pull/1359) — the Upstage entry now points at the official model catalogue. | `1 PR` | 167★ |
+| 08 | [![Stellar](https://img.shields.io/badge/Stellar-stellar--agent--wallet-7B2FF7?style=flat-square&logo=stellar&logoColor=white)](https://github.com/Soneso/stellar-agent-wallet) | [#1055](https://github.com/Soneso/stellar-agent-wallet/pull/1055) — **security hardening**: SEP-10 / SEP-45 challenge answers capped at 64 KiB, so a hostile server can no longer grow client memory without bound. | `security` | 9★ |
+| 09 | [![loophalt](https://img.shields.io/badge/loophalt-0F766E?style=flat-square&logo=python&logoColor=white)](https://github.com/loophalt/loophalt) | [#804](https://github.com/loophalt/loophalt/pull/804) — control characters in scanner finding snippets are escaped, exactly as the JUnit output already did. | `1 PR` | 53★ |
+| 10 | [![baipix](https://img.shields.io/badge/baipix-14B8A6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/baipix/baipix) | Three merged fixes in the browser pixel-art editor: the grid counts the drawing's unique tiles, autosave takes one workspace save at a time, and `npm run verify` runs every CI check except E2E. | `3 PRs` | 23★ |
+
+### ⏳ In review right now
+
+| Upstream | Pull request | Status | Reach |
+| --- | --- | --- | --- |
+| [![psf/black](https://img.shields.io/badge/psf%2Fblack-000000?style=flat-square&logo=python&logoColor=white)](https://github.com/psf/black) | [#5861](https://github.com/psf/black/pull/5861) — `--line-ranges` no longer emits invalid code when a `fmt: off/on` pair hides an `else` clause. | `in review` | 42.3k★ |
+| [![jax](https://img.shields.io/badge/jax--ml%2Fjax-3B82F6?style=flat-square&logo=python&logoColor=white)](https://github.com/jax-ml/jax) | [#43333](https://github.com/jax-ml/jax/pull/43333) — BCOO `reduce_sum` when indices are broadcast along a reduced batch dimension. | `waiting on CLA` | 36.8k★ |
+| [![trufflehog](https://img.shields.io/badge/trufflehog-1F2937?style=flat-square&logo=go&logoColor=white)](https://github.com/trufflesecurity/trufflehog) | [#5677](https://github.com/trufflesecurity/trufflehog/pull/5677) — Discord webhook detection now covers `discordapp.com`, canary/ptb hosts, versioned API paths and underscore tokens. | `waiting on CLA` | 30k★ |
+| [![PrivateBin](https://img.shields.io/badge/PrivateBin-000000?style=flat-square&logo=php&logoColor=white)](https://github.com/PrivateBin/PrivateBin) | [#2169](https://github.com/PrivateBin/PrivateBin/pull/2169) — URLs containing colons (ports, userinfo, magnet URNs) are now linked correctly. | `in review` | 8.8k★ |
+| [![icalendar](https://img.shields.io/badge/icalendar-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/PyCalendar/icalendar) | [#2237](https://github.com/PyCalendar/icalendar/pull/2237) — typing added to `vRecur` values. | `in review` | 1.2k★ |
+| [![UNICEF](https://img.shields.io/badge/UNICEF-adt--studio-1CABE2?style=flat-square&logo=unicef&logoColor=white)](https://github.com/unicef/adt-studio) | [#1320](https://github.com/unicef/adt-studio/pull/1320) — the CI staging sweep now runs hourly over closed PRs instead of on every `pull_request` event. | `in review` | 87★ |
+
 
 <details>
-<summary><b>📋 All 45 merged pull requests — the full receipts</b></summary>
+<summary><b>📋 All 53 merged pull requests — the full receipts</b></summary>
 
 <br/>
 
@@ -172,27 +184,27 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Daronely&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=F59E0B&text_color=E6EDF3&icon_color=F59E0B&border_color=30363D" width="49%" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daronely&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=F59E0B&text_color=E6EDF3&icon_color=F59E0B&border_color=30363D" width="49%" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Daronely&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=14B8A6&text_color=E6EDF3&icon_color=14B8A6&border_color=30363D" width="49%" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daronely&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=14B8A6&text_color=E6EDF3&icon_color=14B8A6&border_color=30363D" width="49%" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Daronely&hide_border=true&background=0D1117&border=30363D&stroke=30363D&ring=F59E0B&fire=F59E0B&currStreakNum=E6EDF3&sideNums=8B949E&currStreakLabel=F59E0B&sideLabels=8B949E&dates=8B949E" width="68%" alt="Streak stats" />
+  <img src="https://streak-stats.demolab.com?user=Daronely&hide_border=true&background=0D1117&border=30363D&stroke=30363D&ring=14B8A6&fire=14B8A6&currStreakNum=E6EDF3&sideNums=8B949E&currStreakLabel=14B8A6&sideLabels=8B949E&dates=8B949E" width="68%" alt="Streak stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Daronely&bg_color=0D1117&color=8B949E&line=F59E0B&point=FDE68A&area_color=F59E0B&area=true&title_color=E6EDF3&hide_border=true&custom_title=Contribution+Activity" width="100%" alt="Contribution activity graph" />
+  <img src="./assets/activity.svg" width="100%" alt="Contribution activity — weekly bars over the last year" />
 </p>
 
 <p align="center">
-  <img src="./assets/snake.svg" width="100%" alt="A honey-coloured snake sweeping the whole contribution year and eating every dot — animated, jar theme" />
+  <img src="./assets/snake.svg" width="100%" alt="A teal snake sweeping the whole contribution year and eating every dot — animated, jar theme" />
 </p>
 
 <br/>
 
 <div align="center">
 
-<img src="https://komarev.com/iphp?username=Daronely&label=PROFILE+VIEWS&color=F59E0B&style=for-the-badge" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Daronely&label=PROFILE+VIEWS&color=14B8A6&style=for-the-badge" alt="Profile views" />
 
 </div>
 
@@ -200,4 +212,4 @@
 
 <img src="./assets/footer.svg" width="100%" alt="Stay curious, build in public. See you in the commit history" />
 
-<!-- assets/signal.svg is regenerated by tools/build_assets.py · assets/snake.svg by tools/build_snake.py -->
+<!-- assets/signal.svg and assets/activity.svg are regenerated by tools/build_assets.py · assets/snake.svg by tools/build_snake.py -->
