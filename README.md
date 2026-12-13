@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1400&color=14B8A6&background=00000000&center=true&vCenter=true&width=760&lines=53+pull+requests+merged+into+33+open-source+projects;AWS+%E2%80%A2+Hiddify+%E2%80%A2+Apache+RocketMQ+%E2%80%A2+psf%2Fblack;building+the+Jarvix+ecosystem+%E2%86%92+jx3.ir" alt="typing" width="760" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1400&color=14B8A6&background=00000000&center=true&vCenter=true&width=760&lines=55+pull+requests+merged+into+34+open-source+projects;AWS+%E2%80%A2+Hiddify+%E2%80%A2+Apache+RocketMQ+%E2%80%A2+psf%2Fblack;building+the+Jarvix+ecosystem+%E2%86%92+jx3.ir" alt="typing" width="760" />
 
 <br/>
 
@@ -37,8 +37,8 @@
 
 <div align="center">
 
-![merged](https://img.shields.io/badge/merged_pull_requests-53-14B8A6?style=for-the-badge&logo=github&logoColor=white)
-![projects](https://img.shields.io/badge/open_source_projects-33-14B8A6?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
+![merged](https://img.shields.io/badge/merged_pull_requests-55-14B8A6?style=for-the-badge&logo=github&logoColor=white)
+![projects](https://img.shields.io/badge/open_source_projects-34-14B8A6?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
 ![review](https://img.shields.io/badge/in_review_right_now-23-8B949E?style=for-the-badge&logo=githubactions&logoColor=white)
 ![reach](https://img.shields.io/badge/stars_on_the_projects_I_fixed-40k%2B-14B8A6?style=for-the-badge&logo=github&logoColor=white)
 
@@ -72,17 +72,19 @@
 
 
 <details>
-<summary><b>📋 All 53 merged pull requests — the full receipts</b></summary>
+<summary><b>📋 All 55 merged pull requests — the full receipts</b></summary>
 
 <br/>
 
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**53 pull requests merged** into **33 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**55 pull requests merged** into **34 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `Rateur/sumi` | [docs: the seven files missing from the code layout](https://github.com/Rateur/sumi/pull/164) | 2026-12-13 |
+| `MeshLive/meshlive-android` | [Persian (fa) translation: the full string set (555 strings, 3 plurals)](https://github.com/MeshLive/meshlive-android/pull/18) | 2026-12-12 |
 | `hanzoai/engine` | [fix(features): forward cutile to hanzo-server, hanzo-bench and hanzo-…](https://github.com/hanzoai/engine/pull/234) | 2026-12-12 |
 | `canblmz1/prefix-safe-json` | [docs: document the coordinator ordering diagnostics in DIAGNOSTICS.md](https://github.com/canblmz1/prefix-safe-json/pull/207) | 2026-12-12 |
 | `baipix/baipix` | [Count the drawing's unique tiles when the grid is on](https://github.com/baipix/baipix/pull/963) | 2026-12-11 |
