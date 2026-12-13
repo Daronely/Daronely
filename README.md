@@ -1,89 +1,65 @@
-<div align="center">
+<p align="center"><img src="./assets/desk.svg" alt="Daronely · Amirali Ghoddousi (iTz-AmiR) · A sleeping cat on a terminal at sunset in Tehran" width="100%" /></p>
 
-<a href="https://github.com/Daronely"><img src="./assets/banner.svg" width="100%" alt="Daronely — Amirali Ghoddousi. Software developer and independent builder: backend, systems, Linux, open source. Building in public at jx3.ir" /></a>
+<p align="center" dir="ltr">
+  <strong>English</strong> &nbsp; · &nbsp;
+  <a href="https://github.com/Daronely/Daronely/blob/main/README.fa.md" dir="rtl">فارسی</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Daronely/Daronely/blob/main/README.ru.md" dir="ltr">Русский</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Daronely/Daronely/blob/main/README.zh-CN.md" dir="ltr">简体中文</a>
+</p>
 
-<br/>
+<p>I’m <b>Amirali Ghoddousi</b>, a self-taught developer from Iran. I write backends, work in Linux and build tools for Persian speakers. I wrote JarOS to boot a computer from scratch and FJRoom so two friends could talk just by opening a link.</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1400&color=14B8A6&background=00000000&center=true&vCenter=true&width=760&lines=55+pull+requests+merged+into+34+open-source+projects;AWS+%E2%80%A2+Hiddify+%E2%80%A2+Apache+RocketMQ+%E2%80%A2+psf%2Fblack;building+the+Jarvix+ecosystem+%E2%86%92+jx3.ir" alt="typing" width="760" />
+<p align="center"><a href="https://jx3.ir">Jarvix</a> &nbsp; · &nbsp; <a href="https://daronely.jx3.ir/">Résumé</a> &nbsp; · &nbsp; <a href="mailto:daronelysupport@gmail.com">Email me</a> &nbsp; · &nbsp; <a href="https://t.me/daronelydev">Telegram</a></p>
 
-<br/>
+## Selected projects
 
-<a href="https://github.com/Daronely"><img src="./assets/btn-github.svg" height="48" alt="GitHub — Daronely" /></a>&nbsp;
-<a href="https://jx3.ir"><img src="./assets/btn-website.svg" height="48" alt="Website — jx3.ir" /></a>&nbsp;
-<a href="mailto:daronelysupport@gmail.com"><img src="./assets/btn-email.svg" height="48" alt="E-mail — daronelysupport@gmail.com" /></a>&nbsp;
-<a href="https://instagram.com/daronelydev"><img src="./assets/btn-instagram.svg" height="48" alt="Instagram — daronelydev" /></a>
+<p align="center" dir="ltr">
+  <a href="https://github.com/Daronely/FJRoom"><img src="./assets/fjroom.svg" alt="FJRoom" width="32%" /></a>
+  <a href="https://github.com/Daronely/JarOS"><img src="./assets/jaros.svg" alt="JarOS" width="32%" /></a>
+  <a href="https://github.com/Daronely/JarLens"><img src="./assets/jarlens.svg" alt="JarLens" width="32%" /></a>
+</p>
 
-<br/><br/>
-
-[![Telegram](https://img.shields.io/badge/Telegram-@daronelydev-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/daronelydev)
-[![Resume](https://img.shields.io/badge/Resume-daronely.jx3.ir-14B8A6?style=flat-square)](https://daronely.jx3.ir/)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--0533--6666-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-0533-6666)
-
-</div>
-
-<br/>
-
-<a href="https://jx3.ir"><img src="./assets/bounty.svg" width="100%" alt="Status — building the Jarvix ecosystem on jx3.ir. Open for collaboration. Contact: daronelysupport@gmail.com" /></a>
-
-<br/>
-
-> **Amirali Ghoddousi** — *Daronely*. A self-taught developer from Iran who lives between a Linux terminal, a backend codebase and other people's issue trackers. I build my own products (the [Jarvix ecosystem](https://jx3.ir)) **and** ship reviewed fixes upstream — including two merged pull requests inside **AWS**'s own repositories.
->
-> *ساخته‌شده در ایران، مرج‌شده در آمازون.* — built in Iran, merged at Amazon.
-
-<br/>
-
-<img src="./assets/title-merged.svg" width="100%" alt="Section — Merged upstream" />
-
-<div align="center">
-
-![merged](https://img.shields.io/badge/merged_pull_requests-55-14B8A6?style=for-the-badge&logo=github&logoColor=white)
-![projects](https://img.shields.io/badge/open_source_projects-34-14B8A6?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
-![review](https://img.shields.io/badge/in_review_right_now-23-8B949E?style=for-the-badge&logo=githubactions&logoColor=white)
-![reach](https://img.shields.io/badge/stars_on_the_projects_I_fixed-40k%2B-14B8A6?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
-### 🛰️ Landed in the giants — ranked by weight
-
-| # | Upstream | What landed | Status | Reach |
-| --- | --- | --- | --- | --- |
-| 01 | [![AWS](https://img.shields.io/badge/AWS-jsii--compiler-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)](https://github.com/aws/jsii-compiler) | The compiler behind **AWS CDK**. [#3451](https://github.com/aws/jsii-compiler/pull/3451) turns an unresolvable `implements` type into a proper **JSII3004** diagnostic instead of an internal `JSII9997` crash; [#3454](https://github.com/aws/jsii-compiler/pull/3454) fixes JSDoc parsing when a lone `@` starts no tag. Both flagged for backport to the **v5.9** maintenance branch. | `2 PRs` | 50★ |
-| 02 | [![Hiddify](https://img.shields.io/badge/Hiddify-hiddify--app-2AA889?style=flat-square&logo=flutter&logoColor=white)](https://github.com/hiddify/hiddify-app) | [#2814](https://github.com/hiddify/hiddify-app/pull/2814) — settings kill-switch row: icon and label realigned with every other row (Flutter), in the multi-platform proxy client used by millions. | `1 PR` | 35k★ |
-| 03 | [![Apache RocketMQ](https://img.shields.io/badge/Apache_RocketMQ-rocketmq--rust-DE5627?style=flat-square&logo=rust&logoColor=white)](https://github.com/mxsm/rocketmq-rust) | [#13901](https://github.com/mxsm/rocketmq-rust/pull/13901) — documented the full `ROCKETMQ_HOME` resolution order in the controller config of the Rust rewrite of Apache RocketMQ. | `1 PR` | 1.5k★ |
-| 04 | [![deja-vu](https://img.shields.io/badge/deja--vu-8B5CF6?style=flat-square&logo=go&logoColor=white)](https://github.com/vshulcz/deja-vu) | Seven merged fixes in the CLI of the local memory layer for coding agents: shell completion, argument validation and mistyped-subcommand errors. | `7 PRs` | 1.8k★ |
-| 05 | [![academic-agent](https://img.shields.io/badge/academic--agent-academic--commercialization--agent-64748B?style=flat-square&logo=openai&logoColor=white)](https://github.com/shuxiachai/academic-commercialization-agent) | [#809](https://github.com/shuxiachai/academic-commercialization-agent/pull/809) — the *New analysis* shortcut now closes an open phone menu. | `1 PR` | 835★ |
-| 06 | [![backlot](https://img.shields.io/badge/backlot-0EA5E9?style=flat-square&logo=python&logoColor=white)](https://github.com/brekkylab/backlot) | [#1780](https://github.com/brekkylab/backlot/pull/1780) — HubSpot association reads now carry the `ids-and-types` member the API expects. | `1 PR` | 225★ |
-| 07 | [![free-llm-api-hub](https://img.shields.io/badge/free--llm--api--hub-14B8A6?style=flat-square&logo=javascript&logoColor=white)](https://github.com/pacocartones/free-llm-api-hub) | [#1359](https://github.com/pacocartones/free-llm-api-hub/pull/1359) — the Upstage entry now points at the official model catalogue. | `1 PR` | 167★ |
-| 08 | [![Stellar](https://img.shields.io/badge/Stellar-stellar--agent--wallet-7B2FF7?style=flat-square&logo=stellar&logoColor=white)](https://github.com/Soneso/stellar-agent-wallet) | [#1055](https://github.com/Soneso/stellar-agent-wallet/pull/1055) — **security hardening**: SEP-10 / SEP-45 challenge answers capped at 64 KiB, so a hostile server can no longer grow client memory without bound. | `security` | 9★ |
-| 09 | [![loophalt](https://img.shields.io/badge/loophalt-0F766E?style=flat-square&logo=python&logoColor=white)](https://github.com/loophalt/loophalt) | [#804](https://github.com/loophalt/loophalt/pull/804) — control characters in scanner finding snippets are escaped, exactly as the JUnit output already did. | `1 PR` | 53★ |
-| 10 | [![baipix](https://img.shields.io/badge/baipix-14B8A6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/baipix/baipix) | Three merged fixes in the browser pixel-art editor: the grid counts the drawing's unique tiles, autosave takes one workspace save at a time, and `npm run verify` runs every CI check except E2E. | `3 PRs` | 23★ |
-
-### ⏳ In review right now
-
-| Upstream | Pull request | Status | Reach |
-| --- | --- | --- | --- |
-| [![psf/black](https://img.shields.io/badge/psf%2Fblack-000000?style=flat-square&logo=python&logoColor=white)](https://github.com/psf/black) | [#5861](https://github.com/psf/black/pull/5861) — `--line-ranges` no longer emits invalid code when a `fmt: off/on` pair hides an `else` clause. | `in review` | 42.3k★ |
-| [![jax](https://img.shields.io/badge/jax--ml%2Fjax-3B82F6?style=flat-square&logo=python&logoColor=white)](https://github.com/jax-ml/jax) | [#43333](https://github.com/jax-ml/jax/pull/43333) — BCOO `reduce_sum` when indices are broadcast along a reduced batch dimension. | `waiting on CLA` | 36.8k★ |
-| [![trufflehog](https://img.shields.io/badge/trufflehog-1F2937?style=flat-square&logo=go&logoColor=white)](https://github.com/trufflesecurity/trufflehog) | [#5677](https://github.com/trufflesecurity/trufflehog/pull/5677) — Discord webhook detection now covers `discordapp.com`, canary/ptb hosts, versioned API paths and underscore tokens. | `waiting on CLA` | 30k★ |
-| [![PrivateBin](https://img.shields.io/badge/PrivateBin-000000?style=flat-square&logo=php&logoColor=white)](https://github.com/PrivateBin/PrivateBin) | [#2169](https://github.com/PrivateBin/PrivateBin/pull/2169) — URLs containing colons (ports, userinfo, magnet URNs) are now linked correctly. | `in review` | 8.8k★ |
-| [![icalendar](https://img.shields.io/badge/icalendar-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/PyCalendar/icalendar) | [#2237](https://github.com/PyCalendar/icalendar/pull/2237) — typing added to `vRecur` values. | `in review` | 1.2k★ |
-| [![UNICEF](https://img.shields.io/badge/UNICEF-adt--studio-1CABE2?style=flat-square&logo=unicef&logoColor=white)](https://github.com/unicef/adt-studio) | [#1320](https://github.com/unicef/adt-studio/pull/1320) — the CI staging sweep now runs hourly over closed PRs instead of on every `pull_request` event. | `in review` | 87★ |
-
+<ul>
+  <li><b><a href="https://github.com/Daronely/FJRoom" dir="ltr">FJRoom</a></b> · Open a two-person voice room in the browser. The Persian interface supports right-to-left chat, even with your mic off.</li>
+  <li><b><a href="https://github.com/Daronely/JarOS" dir="ltr">JarOS</a></b> · Boot an x86-64 machine straight into a shell. I wrote the UEFI and BIOS bootloaders and the kernel in C and assembly.</li>
+  <li><b><a href="https://github.com/Daronely/JarLens" dir="ltr">JarLens</a></b> · Turn a GitHub repository into one searchable Markdown or JSON file with a single Python command.</li>
+</ul>
 
 <details>
-<summary><b>📋 All 55 merged pull requests — the full receipts</b></summary>
+<summary><b>More projects</b></summary>
 
-<br/>
+<ul>
+  <li><b><a href="https://github.com/Daronely/JarBrowser" dir="ltr">JarBrowser</a></b> · Independent browser profiles in Rust · <a href="https://browser.jx3.ir/">Website</a></li>
+  <li><b><a href="https://github.com/Daronely/resux" dir="ltr">Resux</a></b> · Persian and English résumés with vector PDF export · <a href="https://resux.jx3.ir/">Website</a></li>
+  <li><b><a href="https://github.com/Daronely/linuxora-ultimate-edition" dir="ltr">Linuxora</a></b> · A Linux command reference with worked examples</li>
+  <li><b><a href="https://github.com/Daronely/metora-tempmail" dir="ltr">Metora TempMail</a></b> · Temporary inboxes with a Persian interface</li>
+  <li><b><a href="https://github.com/Daronely/JarScan" dir="ltr">JarScan</a></b> · Offline text recognition for Android</li>
+</ul>
+
+</details>
+
+## From Iran to AWS jsii
+
+<p>A single <code>@</code> in a JSDoc comment was enough to trip up the parser. My fix in <b>aws/jsii-compiler</b> keeps the character as text when it doesn’t start a tag.</p>
+
+<ul>
+  <li><b dir="ltr">AWS jsii <a href="https://github.com/aws/jsii-compiler/pull/3454" dir="ltr">#3454</a> · <a href="https://github.com/aws/jsii-compiler/pull/3451" dir="ltr">#3451</a></b> · The JSDoc fix and a clearer compiler error for an unresolved <code>implements</code> type.</li>
+  <li><b dir="ltr">MeshLive <a href="https://github.com/MeshLive/meshlive-android/pull/18" dir="ltr">#18</a></b> · Persian translation of 555 Android strings and three plural resources.</li>
+  <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · Autosaves now run one at a time in the pixel art editor.</li>
+</ul>
+
+<p><b>56 pull requests merged across 35 projects</b> · 13 Dec 2026 · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged+-user%3ADaronely&amp;type=pullrequests">Latest merges</a></p>
+
+<a name="full-archive"></a>
+
+<details>
+<summary><b>Full list of merged pull requests</b></summary>
 
 <!-- jar-honors:start -->
-## 🏆 Merged upstream
-
-**55 pull requests merged** into **34 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
-
 | Project | Pull request | Merged |
 | --- | --- | --- |
 | `Rateur/sumi` | [docs: the seven files missing from the code layout](https://github.com/Rateur/sumi/pull/164) | 2026-12-13 |
+| `pyrite-wiki/pyrite` | [CLI extension install and uninstall error codes](https://github.com/pyrite-wiki/pyrite/pull/2384) | 2026-12-13 |
 | `MeshLive/meshlive-android` | [Persian (fa) translation: the full string set (555 strings, 3 plurals)](https://github.com/MeshLive/meshlive-android/pull/18) | 2026-12-12 |
 | `hanzoai/engine` | [fix(features): forward cutile to hanzo-server, hanzo-bench and hanzo-…](https://github.com/hanzoai/engine/pull/234) | 2026-12-12 |
 | `canblmz1/prefix-safe-json` | [docs: document the coordinator ordering diagnostics in DIAGNOSTICS.md](https://github.com/canblmz1/prefix-safe-json/pull/207) | 2026-12-12 |
@@ -98,7 +74,7 @@
 | `Podiom/Podiom` | [test(config): cover profileNodeEqual's reject paths](https://github.com/Podiom/Podiom/pull/465) | 2026-12-09 |
 | `wheelgap/wheelgap` | [docs(agents): a GitHub Copilot coding agent section](https://github.com/wheelgap/wheelgap/pull/1002) | 2026-12-08 |
 | `vshulcz/deja-vu` | [fix(completion): scope deja sync completions to each sub-action (#6402)](https://github.com/vshulcz/deja-vu/pull/6410) | 2026-12-08 |
-| `mxsm/rocketmq-rust` | [[ISSUE #13880]📝Document the RocketMQ home lookup order in ControllerC…](https://github.com/mxsm/rocketmq-rust/pull/13901) | 2026-12-08 |
+| `mxsm/rocketmq-rust` | [Document the RocketMQ home lookup order in ControllerC…](https://github.com/mxsm/rocketmq-rust/pull/13901) | 2026-12-08 |
 | `vshulcz/deja-vu` | [fix(completion): offer --json and --seed on bare deja bench (#6400)](https://github.com/vshulcz/deja-vu/pull/6408) | 2026-12-08 |
 | `vshulcz/deja-vu` | [fix(cli): name a mistyped repo subcommand as a subcommand (#6395)](https://github.com/vshulcz/deja-vu/pull/6407) | 2026-12-08 |
 | `rcgiri-physics/physverify` | [Benchmark: an insulated-wall seeded bug for the 1D heat solver (#159)](https://github.com/rcgiri-physics/physverify/pull/204) | 2026-12-08 |
@@ -139,79 +115,20 @@
 | `reillywalter/win-dev-doctor` | [feat(check): add xh availability check (#262)](https://github.com/reillywalter/win-dev-doctor/pull/268) | 2026-12-06 |
 | `Rateur/sumi` | [fix: the volume's percentage follows the island's language](https://github.com/Rateur/sumi/pull/131) | 2026-12-06 |
 
-<sub>Generated by [jar-bug-hunter](https://github.com/Daronely/jar-bug-hunter).</sub>
+<sub>Original list generated by [jar-bug-hunter](https://github.com/Daronely/jar-bug-hunter).</sub>
 <!-- jar-honors:end -->
 
 </details>
 
-<br/>
+## My toolbox
 
-<img src="./assets/title-projects.svg" width="100%" alt="Section — Projects" />
+<ul>
+  <li><b>Backend</b> · <span dir="ltr">Python, Django, Flask, PHP, Laravel</span></li>
+  <li><b>Systems</b> · <span dir="ltr">Linux, Bash, C, NASM</span></li>
+  <li><b>Web &amp; data</b> · <span dir="ltr">JavaScript, TypeScript, SQLite, MySQL</span></li>
+  <li><b>Learning</b> · <span dir="ltr">Rust, Go</span></li>
+</ul>
 
-| Project | What it is | Stack | Source |
-| --- | --- | --- | --- |
-| **[JarBrowser](https://browser.jx3.ir/)** | One exe that clones itself into infinite isolated browsers — own cookies, passwords and history, plus a userspace VPN docked like an extension. | `Rust` | [JarBrowser](https://github.com/Daronely/JarBrowser) · 8★ |
-| **[JarOS](https://os.jx3.ir/)** | A tiny x86-64 operating system written from scratch: custom UEFI + BIOS bootloader, bare-metal kernel, live shell. No GRUB, no Linux, no libc. | `C · NASM` | [JarOS](https://github.com/Daronely/JarOS) · 2★ |
-| **[Jar Bug Hunter](https://hunter.jx3.ir/)** | An agent skill that hunts real bugs in other people's projects and gets the pull requests merged. It is what produced every merge above. | `Python` | [jar-bug-hunter](https://github.com/Daronely/jar-bug-hunter) · 1★ |
-| **[Metora TempMail](https://temp.metora.ir/)** | Disposable email with real send and receive, attachments and auto-reset — Persian-first, runs on plain cPanel hosting. | `PHP` | [metora-tempmail](https://github.com/Daronely/metora-tempmail) · 53★ |
-| **[Resux](https://resux.jx3.ir/)** | Free Persian/English resume builder: vector PDF export, online portfolio, ATS-friendly templates. | `JS · PHP` | [resux](https://github.com/Daronely/resux) · 1★ |
-| **[Linuxora](https://metora.ir/linux/)** | Linux command encyclopedia — 212 commands, 377 real examples, 21 concept guides, zero dependencies. | `PHP` | [linuxora-ultimate-edition](https://github.com/Daronely/linuxora-ultimate-edition) · 2★ |
+<p align="center"><img src="./assets/snake.svg" alt="A mint-green snake winds across my GitHub contribution graph." width="100%" /></p>
 
-<br/>
-
-<img src="./assets/title-stack.svg" width="100%" alt="Section — Stack" />
-
-<p align="center">
-  <img src="./assets/radar.svg" width="100%" alt="Stack radar — core: Python, PHP, Django, Flask, Laravel, C, MySQL, SQLite, Bash, Linux. Exploring: Rust, Go, OSDev" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,php,js,ts,c,html,css" alt="Python, PHP, JavaScript, TypeScript, C, HTML, CSS" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=django,flask,laravel,dotnet,bootstrap" alt="Django, Flask, Laravel, .NET, Bootstrap" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=linux,bash,apache,mysql,sqlite" alt="Linux, Bash, Apache, MySQL, SQLite" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,visualstudio" alt="Git, GitHub, GitLab, VS Code, Visual Studio" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=rust,go" alt="Currently exploring: Rust and Go" />
-</p>
-
-<br/>
-
-<img src="./assets/title-signal.svg" width="100%" alt="Section — Signal" />
-
-<p align="center">
-  <img src="./assets/signal.svg" width="100%" alt="Live signal — contribution heat grid and stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Daronely&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=14B8A6&text_color=E6EDF3&icon_color=14B8A6&border_color=30363D" width="49%" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daronely&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=14B8A6&text_color=E6EDF3&icon_color=14B8A6&border_color=30363D" width="49%" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Daronely&hide_border=true&background=0D1117&border=30363D&stroke=30363D&ring=14B8A6&fire=14B8A6&currStreakNum=E6EDF3&sideNums=8B949E&currStreakLabel=14B8A6&sideLabels=8B949E&dates=8B949E" width="68%" alt="Streak stats" />
-</p>
-
-<p align="center">
-  <img src="./assets/activity.svg" width="100%" alt="Contribution activity — weekly bars over the last year" />
-</p>
-
-<p align="center">
-  <img src="./assets/snake.svg" width="100%" alt="A teal snake sweeping the whole contribution year and eating every dot — animated, jar theme" />
-</p>
-
-<br/>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Daronely&label=PROFILE+VIEWS&color=14B8A6&style=for-the-badge" alt="Profile views" />
-
-</div>
-
-<br/>
-
-<img src="./assets/footer.svg" width="100%" alt="Stay curious, build in public. See you in the commit history" />
-
-<!-- assets/signal.svg and assets/activity.svg are regenerated by tools/build_assets.py · assets/snake.svg by tools/build_snake.py -->
+<p align="center"><b>Want to build something together?</b><br /><a href="mailto:daronelysupport@gmail.com">daronelysupport@gmail.com</a> &nbsp; · &nbsp; <a href="https://instagram.com/daronelydev">Instagram</a> &nbsp; · &nbsp; <a href="https://orcid.org/0009-0009-0533-6666">ORCID</a> &nbsp; · &nbsp; <a href="https://github.com/Daronely?tab=repositories">All repositories</a></p>
