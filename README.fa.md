@@ -48,7 +48,7 @@
   <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · ذخیره‌های خودکار در ویرایشگر پیکسل‌آرت حالا یکی‌یکی اجرا می‌شوند.</li>
 </ul>
 
-<p dir="rtl" align="right"><b>۵۶ درخواست ادغام پذیرفته‌شده در ۳۵ پروژه</b> · ۱۳ دسامبر ۲۰۲۶ · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged+-user%3ADaronely&amp;type=pullrequests">آخرین ادغام‌ها</a></p>
+<p dir="rtl" align="right"><b>۵۷ درخواست ادغام پذیرفته‌شده در ۳۶ پروژه</b> · ۱۴ دسامبر ۲۰۲۶ · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged+-user%3ADaronely&amp;type=pullrequests">آخرین ادغام‌ها</a></p>
 
 <p dir="rtl" align="right"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">فهرست کامل با عنوان اصلی درخواست‌ها</a></p>
 
