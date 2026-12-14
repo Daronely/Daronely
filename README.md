@@ -48,7 +48,7 @@
   <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · Autosaves now run one at a time in the pixel art editor.</li>
 </ul>
 
-<p><b>56 pull requests merged across 35 projects</b> · 13 Dec 2026 · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged+-user%3ADaronely&amp;type=pullrequests">Latest merges</a></p>
+<p><b>57 pull requests merged across 36 projects</b> · 14 Dec 2026 · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged+-user%3ADaronely&amp;type=pullrequests">Latest merges</a></p>
 
 <a name="full-archive"></a>
 
@@ -58,6 +58,7 @@
 <!-- jar-honors:start -->
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `netbirdio/ansible-netbird` | [Handle unsupported PQ mode and explain configure preflight failures](https://github.com/netbirdio/ansible-netbird/pull/137) | 2026-12-14 |
 | `Rateur/sumi` | [docs: the seven files missing from the code layout](https://github.com/Rateur/sumi/pull/164) | 2026-12-13 |
 | `pyrite-wiki/pyrite` | [CLI extension install and uninstall error codes](https://github.com/pyrite-wiki/pyrite/pull/2384) | 2026-12-13 |
 | `MeshLive/meshlive-android` | [Persian (fa) translation: the full string set (555 strings, 3 plurals)](https://github.com/MeshLive/meshlive-android/pull/18) | 2026-12-12 |
