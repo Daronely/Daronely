@@ -11,6 +11,22 @@
 
 <p align="center"><a href="https://jx3.ir">Jarvix</a> &nbsp; · &nbsp; <a href="https://daronely.jx3.ir/">Резюме</a> &nbsp; · &nbsp; <a href="mailto:daronelysupport@gmail.com">Написать мне</a> &nbsp; · &nbsp; <a href="https://t.me/daronelydev">Telegram</a></p>
 
+## Из Ирана в компилятор AWS
+
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="62 принятых пул-реквеста в 39 репозиториях к 14 декабря 2026 года" /></a></p>
+
+<p>Бывало, что один символ <code>@</code> в комментарии JSDoc сбивал парсер с толку. Я поправил <b>aws/jsii-compiler</b>, и теперь символ остаётся в тексте, если за ним нет тега. Вот несколько моих правок с разбором кода.</p>
+
+<ul>
+  <li><b dir="ltr">AWS jsii <a href="https://github.com/aws/jsii-compiler/pull/3454" dir="ltr">#3454</a> · <a href="https://github.com/aws/jsii-compiler/pull/3451" dir="ltr">#3451</a></b> · Исправление JSDoc и понятное сообщение об ошибке для неизвестного типа в <code>implements</code>.</li>
+  <li><b dir="ltr">MeshLive <a href="https://github.com/MeshLive/meshlive-android/pull/18" dir="ltr">#18</a></b> · Перевод на персидский 555 строк и трёх ресурсов для форм множественного числа в Android.</li>
+  <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · В редакторе пиксельной графики автосохранения теперь выполняются по очереди.</li>
+</ul>
+
+<p><b>62 принятых пул-реквеста в 39 репозиториях · 57 в чужих проектах и 5 в своих</b> · 14 декабря 2026 г. · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">Последние изменения</a></p>
+
+<p><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">Все 62 работы по масштабу и влиянию, начиная с AWS</a></p>
+
 ## Избранные проекты
 
 <p align="center" dir="ltr">
@@ -37,20 +53,6 @@
 </ul>
 
 </details>
-
-## Из Ирана в компилятор AWS
-
-<p>Бывало, что один символ <code>@</code> в комментарии JSDoc сбивал парсер с толку. Я поправил <b>aws/jsii-compiler</b>, и теперь символ остаётся в тексте, если за ним нет тега. Вот несколько моих правок с разбором кода.</p>
-
-<ul>
-  <li><b dir="ltr">AWS jsii <a href="https://github.com/aws/jsii-compiler/pull/3454" dir="ltr">#3454</a> · <a href="https://github.com/aws/jsii-compiler/pull/3451" dir="ltr">#3451</a></b> · Исправление JSDoc и понятное сообщение об ошибке для неизвестного типа в <code>implements</code>.</li>
-  <li><b dir="ltr">MeshLive <a href="https://github.com/MeshLive/meshlive-android/pull/18" dir="ltr">#18</a></b> · Перевод на персидский 555 строк и трёх ресурсов для форм множественного числа в Android.</li>
-  <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · В редакторе пиксельной графики автосохранения теперь выполняются по очереди.</li>
-</ul>
-
-<p><b>57 принятых пул-реквестов в 36 проектах</b> · 14 декабря 2026 г. · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged+-user%3ADaronely&amp;type=pullrequests">Последние изменения</a></p>
-
-<p><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">Архив с оригинальными заголовками</a></p>
 
 ## Мои инструменты
 

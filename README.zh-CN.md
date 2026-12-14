@@ -11,6 +11,22 @@
 
 <p align="center"><a href="https://jx3.ir">Jarvix</a> &nbsp; · &nbsp; <a href="https://daronely.jx3.ir/">简历</a> &nbsp; · &nbsp; <a href="mailto:daronelysupport@gmail.com">邮件联系</a> &nbsp; · &nbsp; <a href="https://t.me/daronelydev">Telegram</a></p>
 
+## 从伊朗到 AWS 编译器
+
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="截至 2026 年 12 月 14 日，39 个仓库共合并了 62 个拉取请求" /></a></p>
+
+<p>JSDoc 注释里一个孤零零的 <code>@</code> 就能让解析器误判。我在 <b>aws/jsii-compiler</b> 里修复了这个问题。现在，如果它没有引出标签，解析器就会把它保留在原文里。下面是几份可以直接查看的改动。</p>
+
+<ul>
+  <li><b dir="ltr">AWS jsii <a href="https://github.com/aws/jsii-compiler/pull/3454" dir="ltr">#3454</a> · <a href="https://github.com/aws/jsii-compiler/pull/3451" dir="ltr">#3451</a></b> · 修复 JSDoc 解析问题，并改进 <code>implements</code> 类型无法解析时的错误提示。</li>
+  <li><b dir="ltr">MeshLive <a href="https://github.com/MeshLive/meshlive-android/pull/18" dir="ltr">#18</a></b> · 为安卓应用翻译了 555 条波斯语字符串和 3 组复数资源。</li>
+  <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · 让像素画编辑器按顺序执行自动保存，避免同时写入。</li>
+</ul>
+
+<p><b>39 个仓库合并了我的 62 个拉取请求，其中 57 个来自外部项目，5 个来自我自己的项目</b> · 2026 年 12 月 14 日 · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">最新合并记录</a></p>
+
+<p><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">按影响和技术范围排列的完整列表，从 AWS 开始</a></p>
+
 ## 精选项目
 
 <p align="center" dir="ltr">
@@ -37,20 +53,6 @@
 </ul>
 
 </details>
-
-## 从伊朗到 AWS 编译器
-
-<p>JSDoc 注释里一个孤零零的 <code>@</code> 就能让解析器误判。我在 <b>aws/jsii-compiler</b> 里修复了这个问题。现在，如果它没有引出标签，解析器就会把它保留在原文里。下面是几份可以直接查看的改动。</p>
-
-<ul>
-  <li><b dir="ltr">AWS jsii <a href="https://github.com/aws/jsii-compiler/pull/3454" dir="ltr">#3454</a> · <a href="https://github.com/aws/jsii-compiler/pull/3451" dir="ltr">#3451</a></b> · 修复 JSDoc 解析问题，并改进 <code>implements</code> 类型无法解析时的错误提示。</li>
-  <li><b dir="ltr">MeshLive <a href="https://github.com/MeshLive/meshlive-android/pull/18" dir="ltr">#18</a></b> · 为安卓应用翻译了 555 条波斯语字符串和 3 组复数资源。</li>
-  <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · 让像素画编辑器按顺序执行自动保存，避免同时写入。</li>
-</ul>
-
-<p><b>36 个项目合并了我的 57 个拉取请求</b> · 2026 年 12 月 14 日 · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged+-user%3ADaronely&amp;type=pullrequests">最新合并记录</a></p>
-
-<p><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">查看收录原始标题的完整列表</a></p>
 
 ## 常用工具
 

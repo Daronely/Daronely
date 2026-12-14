@@ -11,6 +11,22 @@
 
 <p align="center"><a href="https://jx3.ir">Jarvix</a> &nbsp; · &nbsp; <a href="https://daronely.jx3.ir/">رزومه</a> &nbsp; · &nbsp; <a href="mailto:daronelysupport@gmail.com">ایمیل</a> &nbsp; · &nbsp; <a href="https://t.me/daronelydev">تلگرام</a></p>
 
+<h2 dir="rtl" align="right">از ایران تا کامپایلر AWS</h2>
+
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="۶۲ درخواست ادغام در ۳۹ مخزن تا ۱۴ دسامبر ۲۰۲۶" /></a></p>
+
+<p dir="rtl" align="right">گاهی فقط یک علامت <code>@</code> در توضیحات JSDoc کافی بود تا تجزیه‌گر به اشتباه بیفتد. در <b dir="ltr">aws/jsii-compiler</b> این رفتار را اصلاح کردم. حالا اگر بعد از این علامت برچسبی نیاید، خود علامت در متن می‌ماند.</p>
+
+<ul dir="rtl" align="right">
+  <li><b dir="ltr">AWS jsii <a href="https://github.com/aws/jsii-compiler/pull/3454" dir="ltr">#3454</a> · <a href="https://github.com/aws/jsii-compiler/pull/3451" dir="ltr">#3451</a></b> · اصلاح JSDoc و نمایش خطای دقیق‌تر برای نوع ناشناخته در <code>implements</code>.</li>
+  <li><b dir="ltr">MeshLive <a href="https://github.com/MeshLive/meshlive-android/pull/18" dir="ltr">#18</a></b> · ترجمهٔ ۵۵۵ رشته و سه مجموعهٔ مربوط به حالت جمع در نسخهٔ اندروید به فارسی.</li>
+  <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · ذخیره‌های خودکار در ویرایشگر پیکسل‌آرت حالا یکی‌یکی اجرا می‌شوند.</li>
+</ul>
+
+<p dir="rtl" align="right"><b>۶۲ درخواست ادغام پذیرفته‌شده در ۳۹ مخزن، شامل ۵۷ مشارکت در پروژه‌های دیگران و ۵ مورد در پروژه‌های خودم</b> · ۱۴ دسامبر ۲۰۲۶ · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">آخرین ادغام‌ها</a></p>
+
+<p dir="rtl" align="right"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">فهرست کامل به‌ترتیب اثرگذاری و گستردگی فنی، از AWS تا تغییرهای کوچک</a></p>
+
 <h2 dir="rtl" align="right">پروژه‌های منتخب</h2>
 
 <p align="center" dir="ltr">
@@ -37,20 +53,6 @@
 </ul>
 
 </details>
-
-<h2 dir="rtl" align="right">از ایران تا کامپایلر AWS</h2>
-
-<p dir="rtl" align="right">گاهی فقط یک علامت <code>@</code> در توضیحات JSDoc کافی بود تا تجزیه‌گر به اشتباه بیفتد. در <b dir="ltr">aws/jsii-compiler</b> این رفتار را اصلاح کردم. حالا اگر بعد از این علامت برچسبی نیاید، خود علامت در متن می‌ماند.</p>
-
-<ul dir="rtl" align="right">
-  <li><b dir="ltr">AWS jsii <a href="https://github.com/aws/jsii-compiler/pull/3454" dir="ltr">#3454</a> · <a href="https://github.com/aws/jsii-compiler/pull/3451" dir="ltr">#3451</a></b> · اصلاح JSDoc و نمایش خطای دقیق‌تر برای نوع ناشناخته در <code>implements</code>.</li>
-  <li><b dir="ltr">MeshLive <a href="https://github.com/MeshLive/meshlive-android/pull/18" dir="ltr">#18</a></b> · ترجمهٔ ۵۵۵ رشته و سه مجموعهٔ مربوط به حالت جمع در نسخهٔ اندروید به فارسی.</li>
-  <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · ذخیره‌های خودکار در ویرایشگر پیکسل‌آرت حالا یکی‌یکی اجرا می‌شوند.</li>
-</ul>
-
-<p dir="rtl" align="right"><b>۵۷ درخواست ادغام پذیرفته‌شده در ۳۶ پروژه</b> · ۱۴ دسامبر ۲۰۲۶ · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged+-user%3ADaronely&amp;type=pullrequests">آخرین ادغام‌ها</a></p>
-
-<p dir="rtl" align="right"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">فهرست کامل با عنوان اصلی درخواست‌ها</a></p>
 
 <h2 dir="rtl" align="right">ابزارهای من</h2>
 
