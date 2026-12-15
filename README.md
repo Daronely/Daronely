@@ -218,8 +218,8 @@ Ranked by impact and technical scope · 15 December 2026 · [View recent merges 
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
-| `newoxanamerym/GoVex` | [Add a one-command benchmark runner and guide](https://github.com/newoxanamerym/GoVex/pull/243) | 2026-12-15 |
-| `newoxanamerym/GoVex` | [Stress-test shared-flow write isolation and queue overflow](https://github.com/newoxanamerym/GoVex/pull/242) | 2026-12-15 |
+| `newoxanamerym/GoVex` | [chore(bench): one-command microbenchmark run and its docs](https://github.com/newoxanamerym/GoVex/pull/243) | 2026-12-15 |
+| `newoxanamerym/GoVex` | [test(server): stress the shared-flow write isolation and its queue-ov…](https://github.com/newoxanamerym/GoVex/pull/242) | 2026-12-15 |
 | `baipix/baipix` | [feat(i18n): add German (de) translation](https://github.com/baipix/baipix/pull/984) | 2026-12-14 |
 | `netbirdio/ansible-netbird` | [fix: pq_mlkem_mode off is a no-op on servers older than 0.85.0, and t…](https://github.com/netbirdio/ansible-netbird/pull/137) | 2026-12-14 |
 | `pyrite-wiki/pyrite` | [fix(cli): extension install and uninstall refuse with codes exception…](https://github.com/pyrite-wiki/pyrite/pull/2384) | 2026-12-13 |
