@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/glass/tehran.webp" alt="Daronely · Amirali Ghoddousi (iTz-AmiR) · A sleeping cat on a terminal at sunset in Tehran" width="100%" /></p>
+<p align="center"><a href="https://jx3.ir/en.html"><img src="./assets/dusk/tehran.webp" alt="Daronely · Amirali Ghoddousi (iTz-AmiR) · A sleeping cat on a terminal at sunset in Tehran" width="100%" /></a></p>
 
 <p align="center" dir="ltr">
   <strong>English</strong> &nbsp; · &nbsp;
@@ -7,20 +7,22 @@
   <a href="https://github.com/Daronely/Daronely/blob/main/README.zh-CN.md" dir="ltr">简体中文</a>
 </p>
 
-I’m **Amirali Ghoddousi** (iTz-AmiR), a self-taught developer from Iran. I build backend services and tools for Persian speakers. I wanted to know what happens between pressing the power button and seeing a shell prompt, so I wrote [JarOS](https://github.com/Daronely/JarOS).
+I’m **Amirali Ghoddousi** (iTz-AmiR), a self-taught developer from Iran. I write backend services and build tools for Persian speakers. I kept wondering what happens between pressing the power button and seeing a shell prompt, so I wrote [JarOS](https://github.com/Daronely/JarOS).
 
-<p align="center"><a href="https://jx3.ir">Jarvix</a> &nbsp; · &nbsp; <a href="https://daronely.jx3.ir/">Résumé</a> &nbsp; · &nbsp; <a href="mailto:daronelysupport@gmail.com">Email me</a> &nbsp; · &nbsp; <a href="https://t.me/daronelydev">Telegram</a></p>
+<p align="center"><a href="https://jx3.ir/en.html"><strong>jx3.ir</strong></a> &nbsp; · &nbsp; <a href="https://daronely.jx3.ir/">Résumé</a> &nbsp; · &nbsp; <a href="mailto:daronelysupport@gmail.com">Email me</a> &nbsp; · &nbsp; <a href="https://t.me/daronelydev">Telegram</a></p>
 
 ## Selected projects
 
 <p align="center" dir="ltr">
-  <a href="https://github.com/Daronely/JarOS"><img src="./assets/glass/jaros.webp" width="380" alt="JarOS · An x86-64 OS in C and NASM" /></a>
-  <a href="https://github.com/Daronely/FJRoom"><img src="./assets/glass/fjroom.webp" width="380" alt="FJRoom · Group calls and shared notes" /></a>
-  <a href="https://github.com/Daronely/JarBrowser"><img src="./assets/glass/jarbrowser.webp" width="380" alt="JarBrowser · Separate browser profiles" /></a>
-  <a href="https://github.com/Daronely/ToolJar"><img src="./assets/glass/tooljar.webp" width="380" alt="ToolJar · Portable Windows utilities" /></a>
-  <a href="https://github.com/Daronely/resux"><img src="./assets/glass/resux.webp" width="380" alt="Resux · Persian and English résumés" /></a>
-  <a href="https://github.com/Daronely/JarLens"><img src="./assets/glass/jarlens.webp" width="380" alt="JarLens · GitHub repos to Markdown" /></a>
+  <a href="https://github.com/Daronely/JarOS"><img src="./assets/dusk/jaros.webp" width="384" alt="JarOS · An x86-64 OS in C and NASM" /></a>
+  <a href="https://github.com/Daronely/FJRoom"><img src="./assets/dusk/fjroom.webp" width="384" alt="FJRoom · Group calls and shared notes" /></a>
+  <a href="https://github.com/Daronely/JarBrowser"><img src="./assets/dusk/jarbrowser.webp" width="384" alt="JarBrowser · Separate browser profiles" /></a>
+  <a href="https://github.com/Daronely/ToolJar"><img src="./assets/dusk/tooljar.webp" width="384" alt="ToolJar · Portable Windows utilities" /></a>
+  <a href="https://github.com/Daronely/resux"><img src="./assets/dusk/resux.webp" width="384" alt="Resux · Persian and English résumés" /></a>
+  <a href="https://github.com/Daronely/JarLens"><img src="./assets/dusk/jarlens.webp" width="384" alt="JarLens · GitHub repos to Markdown" /></a>
 </p>
+
+<p align="center"><a href="https://jx3.ir/projects.html">Browse all 15 projects</a> &nbsp; · &nbsp; <a href="https://jx3.ir/en.html#terminal">Open the terminal on my desk</a></p>
 
 <details>
 <summary><b>See the apps and try JarOS</b></summary>
@@ -71,14 +73,9 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 ## Merged contributions
 
-<p align="center" dir="ltr">
-  <a href="https://github.com/aws/jsii-compiler/pull/3451"><img src="./assets/glass/jsii.webp" width="380" alt="AWS jsii · Type errors and JSDoc parsing" /></a>
-  <a href="https://github.com/newoxanamerym/GoVex/pull/89"><img src="./assets/glass/govex.webp" width="380" alt="GoVex · Focus and selection in the DOM" /></a>
-</p>
+**AWS jsii** · When TypeScript can’t resolve an interface in `implements`, the compiler now [names the missing type](https://github.com/aws/jsii-compiler/pull/3451). I also fixed a JSDoc parsing bug where [a lone `@` hid the rest of a comment](https://github.com/aws/jsii-compiler/pull/3454).
 
-**AWS jsii** · When TypeScript can’t resolve an interface in `implements`, the compiler now [names the missing type](https://github.com/aws/jsii-compiler/pull/3451). I also fixed a JSDoc bug where [a lone `@` hid the rest of a comment](https://github.com/aws/jsii-compiler/pull/3454).
-
-**GoVex** · [My DOM update fix](https://github.com/newoxanamerym/GoVex/pull/89) keeps the cursor and selected text in place when a field is replaced. It also tracks list items by key when they change order.
+**GoVex** · When a page update replaced an input, people lost their place while typing. [My fix](https://github.com/newoxanamerym/GoVex/pull/89) preserves the cursor and selected text, and tracks list items by key when they move.
 
 <p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="68 merged pull requests in 40 repositories through 15 December 2026" /></a></p>
 
@@ -211,6 +208,9 @@ Ranked by impact and technical scope · 15 December 2026 · [View recent merges 
 
 <p align="center"><b>Want to build something together?</b><br /><a href="mailto:daronelysupport@gmail.com">daronelysupport@gmail.com</a> &nbsp; · &nbsp; <a href="https://instagram.com/daronelydev">Instagram</a> &nbsp; · &nbsp; <a href="https://orcid.org/0009-0009-0533-6666">ORCID</a> &nbsp; · &nbsp; <a href="https://github.com/Daronely?tab=repositories">All repositories</a></p>
 
+<details>
+<summary><b>Upstream pull requests by merge date</b></summary>
+
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
@@ -281,3 +281,5 @@ Ranked by impact and technical scope · 15 December 2026 · [View recent merges 
 
 <sub>Generated by [jar-bug-hunter](https://github.com/Daronely/jar-bug-hunter).</sub>
 <!-- jar-honors:end -->
+
+</details>

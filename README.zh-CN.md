@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/glass/tehran.webp" alt="Daronely · Amirali Ghoddousi · 德黑兰的落日下，一只猫趴在显示器上睡觉" width="100%" /></p>
+<p align="center"><a href="https://jx3.ir/en.html"><img src="./assets/dusk/tehran.webp" alt="Daronely · Amirali Ghoddousi · 德黑兰的落日下，一只猫趴在显示器上睡觉" width="100%" /></a></p>
 
 <p align="center" dir="ltr">
   <a href="https://github.com/Daronely" dir="ltr">English</a> &nbsp; · &nbsp;
@@ -7,20 +7,22 @@
   <strong>简体中文</strong>
 </p>
 
-<p>我是 <b>Amirali Ghoddousi</b>，一名来自伊朗的自学编程者。我做后端开发，也为波斯语用户开发工具。按下电源键到出现命令提示符之间，计算机做了什么？为了弄懂这个过程，我写了 JarOS。</p>
+<p>我是 <b>Amirali Ghoddousi</b>，一名来自伊朗的自学编程者。我做后端开发，也为波斯语用户开发工具。从按下电源键到命令行提示符出现，计算机都做了些什么？为了弄懂这个过程，我写了 <a href="https://github.com/Daronely/JarOS">JarOS</a>。</p>
 
-<p align="center"><a href="https://jx3.ir">Jarvix</a> &nbsp; · &nbsp; <a href="https://daronely.jx3.ir/">简历</a> &nbsp; · &nbsp; <a href="mailto:daronelysupport@gmail.com">邮件联系</a> &nbsp; · &nbsp; <a href="https://t.me/daronelydev">Telegram</a></p>
+<p align="center"><a href="https://jx3.ir/en.html"><strong>jx3.ir</strong></a> &nbsp; · &nbsp; <a href="https://daronely.jx3.ir/">简历</a> &nbsp; · &nbsp; <a href="mailto:daronelysupport@gmail.com">邮件联系</a> &nbsp; · &nbsp; <a href="https://t.me/daronelydev">Telegram</a></p>
 
 ## 精选项目
 
 <p align="center" dir="ltr">
-  <a href="https://github.com/Daronely/JarOS"><img src="./assets/glass/jaros-zh.webp" width="380" alt="JarOS · 用 C 和 NASM 编写的 x86-64 系统" /></a>
-  <a href="https://github.com/Daronely/FJRoom"><img src="./assets/glass/fjroom-zh.webp" width="380" alt="FJRoom · 群组通话与共享笔记" /></a>
-  <a href="https://github.com/Daronely/JarBrowser"><img src="./assets/glass/jarbrowser-zh.webp" width="380" alt="JarBrowser · 独立的浏览器配置文件" /></a>
-  <a href="https://github.com/Daronely/ToolJar"><img src="./assets/glass/tooljar-zh.webp" width="380" alt="ToolJar · 便携式 Windows 工具集" /></a>
-  <a href="https://github.com/Daronely/resux"><img src="./assets/glass/resux-zh.webp" width="380" alt="Resux · 波斯语和英语简历制作" /></a>
-  <a href="https://github.com/Daronely/JarLens"><img src="./assets/glass/jarlens-zh.webp" width="380" alt="JarLens · 将 GitHub 仓库导出为 Markdown" /></a>
+  <a href="https://github.com/Daronely/JarOS"><img src="./assets/dusk/jaros-zh.webp" width="384" alt="JarOS · 用 C 和 NASM 编写的 x86-64 系统" /></a>
+  <a href="https://github.com/Daronely/FJRoom"><img src="./assets/dusk/fjroom-zh.webp" width="384" alt="FJRoom · 群组通话与共享笔记" /></a>
+  <a href="https://github.com/Daronely/JarBrowser"><img src="./assets/dusk/jarbrowser-zh.webp" width="384" alt="JarBrowser · 独立的浏览器配置文件" /></a>
+  <a href="https://github.com/Daronely/ToolJar"><img src="./assets/dusk/tooljar-zh.webp" width="384" alt="ToolJar · 便携式 Windows 工具集" /></a>
+  <a href="https://github.com/Daronely/resux"><img src="./assets/dusk/resux-zh.webp" width="384" alt="Resux · 波斯语和英语简历制作" /></a>
+  <a href="https://github.com/Daronely/JarLens"><img src="./assets/dusk/jarlens-zh.webp" width="384" alt="JarLens · 将 GitHub 仓库导出为 Markdown" /></a>
 </p>
+
+<p align="center"><a href="https://jx3.ir/projects.html">查看全部 15 个项目</a> &nbsp; · &nbsp; <a href="https://jx3.ir/en.html#terminal">打开桌上的终端</a></p>
 
 <details>
 <summary><b>项目介绍与更多链接</b></summary>
@@ -40,11 +42,6 @@
 </details>
 
 ## 已合并的贡献
-
-<p align="center" dir="ltr">
-  <a href="https://github.com/aws/jsii-compiler/pull/3451"><img src="./assets/glass/jsii-zh.webp" width="380" alt="AWS jsii · 类型诊断与 JSDoc 解析" /></a>
-  <a href="https://github.com/newoxanamerym/GoVex/pull/89"><img src="./assets/glass/govex-zh.webp" width="380" alt="GoVex · 保留焦点和选区" /></a>
-</p>
 
 <ul>
   <li><b dir="ltr">AWS jsii <a href="https://github.com/aws/jsii-compiler/pull/3454" dir="ltr">#3454</a> · <a href="https://github.com/aws/jsii-compiler/pull/3451" dir="ltr">#3451</a></b> · 修复 JSDoc 解析问题，并改进 <code>implements</code> 类型无法解析时的错误提示。</li>

@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/glass/tehran.webp" alt="Daronely · Amirali Ghoddousi · Кот спит на мониторе на фоне заката в Тегеране" width="100%" /></p>
+<p align="center"><a href="https://jx3.ir/en.html"><img src="./assets/dusk/tehran.webp" alt="Daronely · Amirali Ghoddousi · Кот спит на мониторе на фоне заката в Тегеране" width="100%" /></a></p>
 
 <p align="center" dir="ltr">
   <a href="https://github.com/Daronely" dir="ltr">English</a> &nbsp; · &nbsp;
@@ -7,20 +7,22 @@
   <a href="https://github.com/Daronely/Daronely/blob/main/README.zh-CN.md" dir="ltr">简体中文</a>
 </p>
 
-<p>Меня зовут <b>Amirali Ghoddousi</b>. Я разработчик-самоучка из Ирана. Пишу серверный код и делаю приложения для тех, кто говорит на персидском. Мне хотелось понять, что происходит между нажатием кнопки питания и появлением командной строки. Так я написал JarOS.</p>
+<p>Я <b>Amirali Ghoddousi</b>, разработчик-самоучка из Ирана. Пишу серверный код и создаю приложения для тех, кто говорит на персидском. Мне хотелось понять, что происходит между нажатием кнопки питания и появлением командной строки. Чтобы разобраться, я написал <a href="https://github.com/Daronely/JarOS">JarOS</a>.</p>
 
-<p align="center"><a href="https://jx3.ir">Jarvix</a> &nbsp; · &nbsp; <a href="https://daronely.jx3.ir/">Резюме</a> &nbsp; · &nbsp; <a href="mailto:daronelysupport@gmail.com">Написать мне</a> &nbsp; · &nbsp; <a href="https://t.me/daronelydev">Telegram</a></p>
+<p align="center"><a href="https://jx3.ir/en.html"><strong>jx3.ir</strong></a> &nbsp; · &nbsp; <a href="https://daronely.jx3.ir/">Резюме</a> &nbsp; · &nbsp; <a href="mailto:daronelysupport@gmail.com">Написать мне</a> &nbsp; · &nbsp; <a href="https://t.me/daronelydev">Telegram</a></p>
 
 ## Избранные проекты
 
 <p align="center" dir="ltr">
-  <a href="https://github.com/Daronely/JarOS"><img src="./assets/glass/jaros-ru.webp" width="380" alt="JarOS · ОС для x86-64 на C и NASM" /></a>
-  <a href="https://github.com/Daronely/FJRoom"><img src="./assets/glass/fjroom-ru.webp" width="380" alt="FJRoom · Звонки и общие заметки" /></a>
-  <a href="https://github.com/Daronely/JarBrowser"><img src="./assets/glass/jarbrowser-ru.webp" width="380" alt="JarBrowser · Отдельные профили браузера" /></a>
-  <a href="https://github.com/Daronely/ToolJar"><img src="./assets/glass/tooljar-ru.webp" width="380" alt="ToolJar · Набор утилит для Windows" /></a>
-  <a href="https://github.com/Daronely/resux"><img src="./assets/glass/resux-ru.webp" width="380" alt="Resux · Резюме на фарси и английском" /></a>
-  <a href="https://github.com/Daronely/JarLens"><img src="./assets/glass/jarlens-ru.webp" width="380" alt="JarLens · Из GitHub в Markdown" /></a>
+  <a href="https://github.com/Daronely/JarOS"><img src="./assets/dusk/jaros-ru.webp" width="384" alt="JarOS · ОС для x86-64 на C и NASM" /></a>
+  <a href="https://github.com/Daronely/FJRoom"><img src="./assets/dusk/fjroom-ru.webp" width="384" alt="FJRoom · Звонки и общие заметки" /></a>
+  <a href="https://github.com/Daronely/JarBrowser"><img src="./assets/dusk/jarbrowser-ru.webp" width="384" alt="JarBrowser · Отдельные профили браузера" /></a>
+  <a href="https://github.com/Daronely/ToolJar"><img src="./assets/dusk/tooljar-ru.webp" width="384" alt="ToolJar · Набор утилит для Windows" /></a>
+  <a href="https://github.com/Daronely/resux"><img src="./assets/dusk/resux-ru.webp" width="384" alt="Resux · Резюме на фарси и английском" /></a>
+  <a href="https://github.com/Daronely/JarLens"><img src="./assets/dusk/jarlens-ru.webp" width="384" alt="JarLens · Из GitHub в Markdown" /></a>
 </p>
+
+<p align="center"><a href="https://jx3.ir/projects.html">Все 15 проектов</a> &nbsp; · &nbsp; <a href="https://jx3.ir/en.html#terminal">Открыть терминал на моём столе</a></p>
 
 <details>
 <summary><b>Описание проектов и полезные ссылки</b></summary>
@@ -40,11 +42,6 @@
 </details>
 
 ## Принятые изменения
-
-<p align="center" dir="ltr">
-  <a href="https://github.com/aws/jsii-compiler/pull/3451"><img src="./assets/glass/jsii-ru.webp" width="380" alt="AWS jsii · Ошибки типов и разбор JSDoc" /></a>
-  <a href="https://github.com/newoxanamerym/GoVex/pull/89"><img src="./assets/glass/govex-ru.webp" width="380" alt="GoVex · Фокус и выделение в DOM" /></a>
-</p>
 
 <ul>
   <li><b dir="ltr">AWS jsii <a href="https://github.com/aws/jsii-compiler/pull/3454" dir="ltr">#3454</a> · <a href="https://github.com/aws/jsii-compiler/pull/3451" dir="ltr">#3451</a></b> · Исправление JSDoc и понятное сообщение об ошибке для неизвестного типа в <code>implements</code>.</li>

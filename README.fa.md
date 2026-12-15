@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/glass/tehran.webp" alt="دارونلی، امیرعلی قدوسی · گربه‌ای روی مانیتور در غروب تهران" width="100%" /></p>
+<p align="center"><a href="https://jx3.ir/"><img src="./assets/dusk/tehran.webp" alt="دارونلی، امیرعلی قدوسی · گربه‌ای روی مانیتور در غروب تهران" width="100%" /></a></p>
 
 <p align="center" dir="ltr">
   <a href="https://github.com/Daronely" dir="ltr">English</a> &nbsp; · &nbsp;
@@ -7,20 +7,22 @@
   <a href="https://github.com/Daronely/Daronely/blob/main/README.zh-CN.md" dir="ltr">简体中文</a>
 </p>
 
-<p dir="rtl" align="right">من <b>امیرعلی قدوسی</b> هستم، برنامه‌نویس خودآموخته از ایران. بک‌اند می‌نویسم و برای فارسی‌زبان‌ها ابزار می‌سازم. همیشه برایم سؤال بود از لحظه‌ای که دکمهٔ روشن کردن کامپیوتر را می‌زنم تا وقتی خط فرمان ظاهر می‌شود، چه اتفاقی می‌افتد؟ برای پیدا کردن جوابش <b dir="ltr">JarOS</b> را نوشتم.</p>
+<p dir="rtl" align="right">من <b>امیرعلی قدوسی</b> هستم، برنامه‌نویس خودآموخته از ایران. بک‌اند می‌نویسم و برای فارسی‌زبان‌ها ابزار می‌سازم. همیشه برایم سؤال بود از وقتی دکمهٔ روشن کردن کامپیوتر را می‌زنم تا وقتی خط فرمان ظاهر می‌شود چه اتفاقی می‌افتد. برای پیدا کردن جوابش <a href="https://github.com/Daronely/JarOS" dir="ltr"><b>JarOS</b></a> را نوشتم.</p>
 
-<p align="center" dir="ltr"><a href="https://jx3.ir">Jarvix</a> &nbsp; · &nbsp; <a href="https://daronely.jx3.ir/">رزومه</a> &nbsp; · &nbsp; <a href="mailto:daronelysupport@gmail.com">ایمیل</a> &nbsp; · &nbsp; <a href="https://t.me/daronelydev">تلگرام</a></p>
+<p align="center" dir="ltr"><a href="https://jx3.ir/"><strong>jx3.ir</strong></a> &nbsp; · &nbsp; <a href="https://daronely.jx3.ir/">رزومه</a> &nbsp; · &nbsp; <a href="mailto:daronelysupport@gmail.com">ایمیل</a> &nbsp; · &nbsp; <a href="https://t.me/daronelydev">تلگرام</a></p>
 
 <h2 dir="rtl" align="right">پروژه‌های منتخب</h2>
 
 <p align="center" dir="ltr">
-  <a href="https://github.com/Daronely/JarOS"><img src="./assets/glass/jaros-fa.webp" width="380" alt="JarOS · سیستم‌عامل ۶۴ بیتی با C و اسمبلی" /></a>
-  <a href="https://github.com/Daronely/FJRoom"><img src="./assets/glass/fjroom-fa.webp" width="380" alt="FJRoom · تماس گروهی و یادداشت مشترک" /></a>
-  <a href="https://github.com/Daronely/JarBrowser"><img src="./assets/glass/jarbrowser-fa.webp" width="380" alt="JarBrowser · پروفایل‌های مستقل مرورگر" /></a>
-  <a href="https://github.com/Daronely/ToolJar"><img src="./assets/glass/tooljar-fa.webp" width="380" alt="ToolJar · ابزارهای قابل حمل ویندوز" /></a>
-  <a href="https://github.com/Daronely/resux"><img src="./assets/glass/resux-fa.webp" width="380" alt="Resux · رزومه‌ساز فارسی و انگلیسی" /></a>
-  <a href="https://github.com/Daronely/JarLens"><img src="./assets/glass/jarlens-fa.webp" width="380" alt="JarLens · تبدیل مخزن گیت‌هاب به مارک‌داون" /></a>
+  <a href="https://github.com/Daronely/JarOS"><img src="./assets/dusk/jaros-fa.webp" width="384" alt="JarOS · سیستم‌عامل ۶۴ بیتی با C و اسمبلی" /></a>
+  <a href="https://github.com/Daronely/FJRoom"><img src="./assets/dusk/fjroom-fa.webp" width="384" alt="FJRoom · تماس گروهی و یادداشت مشترک" /></a>
+  <a href="https://github.com/Daronely/JarBrowser"><img src="./assets/dusk/jarbrowser-fa.webp" width="384" alt="JarBrowser · پروفایل‌های مستقل مرورگر" /></a>
+  <a href="https://github.com/Daronely/ToolJar"><img src="./assets/dusk/tooljar-fa.webp" width="384" alt="ToolJar · ابزارهای قابل حمل ویندوز" /></a>
+  <a href="https://github.com/Daronely/resux"><img src="./assets/dusk/resux-fa.webp" width="384" alt="Resux · رزومه‌ساز فارسی و انگلیسی" /></a>
+  <a href="https://github.com/Daronely/JarLens"><img src="./assets/dusk/jarlens-fa.webp" width="384" alt="JarLens · تبدیل مخزن گیت‌هاب به مارک‌داون" /></a>
 </p>
+
+<p align="center" dir="rtl"><a href="https://jx3.ir/projects-fa.html">هر ۱۵ پروژه را ببین</a> &nbsp; · &nbsp; <a href="https://jx3.ir/#terminal">ترمینال روی میز کارم را باز کن</a></p>
 
 <details dir="rtl" align="right">
 <summary><b>معرفی پروژه‌ها و پیوندهای بیشتر</b></summary>
@@ -40,11 +42,6 @@
 </details>
 
 <h2 dir="rtl" align="right">مشارکت‌های پذیرفته‌شده</h2>
-
-<p align="center" dir="ltr">
-  <a href="https://github.com/aws/jsii-compiler/pull/3451"><img src="./assets/glass/jsii-fa.webp" width="380" alt="AWS jsii · تشخیص خطای نوع و پردازش JSDoc" /></a>
-  <a href="https://github.com/newoxanamerym/GoVex/pull/89"><img src="./assets/glass/govex-fa.webp" width="380" alt="GoVex · حفظ فوکوس و متن انتخاب‌شده" /></a>
-</p>
 
 <ul dir="rtl" align="right">
   <li><b dir="ltr">AWS jsii <a href="https://github.com/aws/jsii-compiler/pull/3454" dir="ltr">#3454</a> · <a href="https://github.com/aws/jsii-compiler/pull/3451" dir="ltr">#3451</a></b> · اصلاح JSDoc و نمایش خطای دقیق‌تر برای نوع ناشناخته در <code>implements</code>.</li>
