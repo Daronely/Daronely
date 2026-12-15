@@ -214,10 +214,13 @@ Ranked by impact and technical scope · 15 December 2026 · [View recent merges 
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**60 pull requests merged** into **36 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**63 pull requests merged** into **37 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `baipix/baipix` | [A layer can be a Guide: on the canvas, out of every export (#940)](https://github.com/baipix/baipix/pull/964) | 2026-12-15 |
+| `boostctrl/ctrlcenter` | [Keep a Portainer container's name whole on a phone](https://github.com/boostctrl/ctrlcenter/pull/1088) | 2026-12-15 |
+| `baipix/baipix` | [Onion skin: an active-layer-only option and a tint toggle (#660)](https://github.com/baipix/baipix/pull/986) | 2026-12-15 |
 | `newoxanamerym/GoVex` | [chore(bench): one-command microbenchmark run and its docs](https://github.com/newoxanamerym/GoVex/pull/243) | 2026-12-15 |
 | `newoxanamerym/GoVex` | [test(server): stress the shared-flow write isolation and its queue-ov…](https://github.com/newoxanamerym/GoVex/pull/242) | 2026-12-15 |
 | `baipix/baipix` | [feat(i18n): add German (de) translation](https://github.com/baipix/baipix/pull/984) | 2026-12-14 |
