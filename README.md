@@ -80,15 +80,15 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 **GoVex** · [My DOM update fix](https://github.com/newoxanamerym/GoVex/pull/89) keeps the cursor and selected text in place when a field is replaced. It also tracks list items by key when they change order.
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="66 merged pull requests in 40 repositories through 14 December 2026" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="68 merged pull requests in 40 repositories through 15 December 2026" /></a></p>
 
-[58 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
+[60 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
 
 <a name="full-archive"></a>
 
 ### Full archive
 
-Ranked by impact and technical scope · 14 December 2026 · [View recent merges on GitHub →](https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&type=pullrequests)
+Ranked by impact and technical scope · 15 December 2026 · [View recent merges on GitHub →](https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&type=pullrequests)
 
 <details>
 <summary><b>01–06 · Selected contributions</b></summary>
@@ -129,7 +129,7 @@ Ranked by impact and technical scope · 14 December 2026 · [View recent merges 
 </details>
 
 <details>
-<summary><b>23–42 · Features, correctness and regression tests</b></summary>
+<summary><b>23–43 · Features, correctness and regression tests</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
@@ -153,46 +153,48 @@ Ranked by impact and technical scope · 14 December 2026 · [View recent merges 
 | 40 | [deja-vu #6412](https://github.com/vshulcz/deja-vu/pull/6412) | Reject blank session paths when deleting | 8 Dec |
 | 41 | [Simple Invoicing #1526](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1526) | Validate an all-zero tax code before saving | 7 Dec |
 | 42 | [Simple Invoicing #1529](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1529) | Reuse the customer’s last place of supply on new invoices | 7 Dec |
+| 43 | [GoVex #242](https://github.com/newoxanamerym/GoVex/pull/242) | Stress-test shared-flow write isolation and queue overflow | 15 Dec |
 
 </details>
 
 <details>
-<summary><b>43–55 · Focused fixes and interface details</b></summary>
+<summary><b>44–56 · Focused fixes and interface details</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
-| 43 | [tcpcat #162](https://github.com/NycolazSec/tcpcat/pull/162) | Add a Japanese translation | 7 Dec |
-| 44 | [win-dev-doctor #269](https://github.com/reillywalter/win-dev-doctor/pull/269) | Check whether the bottom system monitor is available | 6 Dec |
-| 45 | [win-dev-doctor #268](https://github.com/reillywalter/win-dev-doctor/pull/268) | Add an availability check for the xh HTTP client | 6 Dec |
-| 46 | [Pi Spectrum Analyzer #24](https://github.com/omen-mali/RPI4-Wi-Fi-Spectrum-Analyzer/pull/24) | Clear two C compiler warnings on Raspberry Pi | 7 Dec |
-| 47 | [deja-vu #6409](https://github.com/vshulcz/deja-vu/pull/6409) | Complete output paths for HTML and card exports | 8 Dec |
-| 48 | [deja-vu #6408](https://github.com/vshulcz/deja-vu/pull/6408) | Suggest JSON and seed options for benchmarks | 8 Dec |
-| 49 | [Musical-Match-Saga #436](https://github.com/hannahro15/Musical-Match-Saga/pull/436) | Release pressed buttons after a touch ends | 10 Dec |
-| 50 | [sumi #131](https://github.com/Rateur/sumi/pull/131) | Localize the volume percentage in the dynamic island | 6 Dec |
-| 51 | [hiddify-app #2814](https://github.com/hiddify/hiddify-app/pull/2814) | Align the icon and label in Hiddify settings | 7 Dec |
-| 52 | [noetrel #30](https://github.com/farena-ai/noetrel/pull/30) | Keep two long tags visible on gallery cards | 8 Dec |
-| 53 | [Academic Commercialization #809](https://github.com/shuxiachai/academic-commercialization-agent/pull/809) | Close the mobile menu when starting an analysis | 7 Dec |
-| 54 | [deja-vu #6407](https://github.com/vshulcz/deja-vu/pull/6407) | Identify invalid repository subcommands in CLI errors | 8 Dec |
-| 55 | [deja-vu #6406](https://github.com/vshulcz/deja-vu/pull/6406) | Identify invalid rules subcommands in CLI errors | 8 Dec |
+| 44 | [tcpcat #162](https://github.com/NycolazSec/tcpcat/pull/162) | Add a Japanese translation | 7 Dec |
+| 45 | [win-dev-doctor #269](https://github.com/reillywalter/win-dev-doctor/pull/269) | Check whether the bottom system monitor is available | 6 Dec |
+| 46 | [win-dev-doctor #268](https://github.com/reillywalter/win-dev-doctor/pull/268) | Add an availability check for the xh HTTP client | 6 Dec |
+| 47 | [Pi Spectrum Analyzer #24](https://github.com/omen-mali/RPI4-Wi-Fi-Spectrum-Analyzer/pull/24) | Clear two C compiler warnings on Raspberry Pi | 7 Dec |
+| 48 | [deja-vu #6409](https://github.com/vshulcz/deja-vu/pull/6409) | Complete output paths for HTML and card exports | 8 Dec |
+| 49 | [deja-vu #6408](https://github.com/vshulcz/deja-vu/pull/6408) | Suggest JSON and seed options for benchmarks | 8 Dec |
+| 50 | [Musical-Match-Saga #436](https://github.com/hannahro15/Musical-Match-Saga/pull/436) | Release pressed buttons after a touch ends | 10 Dec |
+| 51 | [sumi #131](https://github.com/Rateur/sumi/pull/131) | Localize the volume percentage in the dynamic island | 6 Dec |
+| 52 | [hiddify-app #2814](https://github.com/hiddify/hiddify-app/pull/2814) | Align the icon and label in Hiddify settings | 7 Dec |
+| 53 | [noetrel #30](https://github.com/farena-ai/noetrel/pull/30) | Keep two long tags visible on gallery cards | 8 Dec |
+| 54 | [Academic Commercialization #809](https://github.com/shuxiachai/academic-commercialization-agent/pull/809) | Close the mobile menu when starting an analysis | 7 Dec |
+| 55 | [deja-vu #6407](https://github.com/vshulcz/deja-vu/pull/6407) | Identify invalid repository subcommands in CLI errors | 8 Dec |
+| 56 | [deja-vu #6406](https://github.com/vshulcz/deja-vu/pull/6406) | Identify invalid rules subcommands in CLI errors | 8 Dec |
 
 </details>
 
 <details>
-<summary><b>56–66 · Documentation, design and small updates</b></summary>
+<summary><b>57–68 · Documentation, design and small updates</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
-| 56 | [Daronely/JarOS #1](https://github.com/Daronely/JarOS/pull/1) | Refresh the logo, RTL layout, paper links and installation guide | 2 Dec |
-| 57 | [prefix-safe-json #207](https://github.com/canblmz1/prefix-safe-json/pull/207) | Explain ordering diagnostics for the coordinator | 12 Dec |
-| 58 | [prefix-safe-json #171](https://github.com/canblmz1/prefix-safe-json/pull/171) | Document four stream diagnostics | 7 Dec |
-| 59 | [sumi #164](https://github.com/Rateur/sumi/pull/164) | Document seven missing entries in the source layout | 13 Dec |
-| 60 | [rocketmq-rust #13901](https://github.com/mxsm/rocketmq-rust/pull/13901) | Document how the controller locates RocketMQ home | 8 Dec |
-| 61 | [wheelgap #1002](https://github.com/wheelgap/wheelgap/pull/1002) | Add a guide for the GitHub Copilot coding agent | 8 Dec |
-| 62 | [wheelgap/tracker #337](https://github.com/wheelgap/tracker/pull/337) | Connect waiting packages to their Python 3.15 issues | 7 Dec |
-| 63 | [free-llm-api-hub #1359](https://github.com/pacocartones/free-llm-api-hub/pull/1359) | Link to Upstage’s official model catalogue | 11 Dec |
-| 64 | [Daronely/yolo-achievement #1](https://github.com/Daronely/yolo-achievement/pull/1) | Exercise GitHub’s YOLO achievement workflow | 6 Dec |
-| 65 | [baipix #984](https://github.com/baipix/baipix/pull/984) | Add a German translation | 14 Dec |
-| 66 | [Daronely/artcraft #1](https://github.com/Daronely/artcraft/pull/1) | Refresh the README and add translations | 14 Dec |
+| 57 | [Daronely/JarOS #1](https://github.com/Daronely/JarOS/pull/1) | Refresh the logo, RTL layout, paper links and installation guide | 2 Dec |
+| 58 | [prefix-safe-json #207](https://github.com/canblmz1/prefix-safe-json/pull/207) | Explain ordering diagnostics for the coordinator | 12 Dec |
+| 59 | [prefix-safe-json #171](https://github.com/canblmz1/prefix-safe-json/pull/171) | Document four stream diagnostics | 7 Dec |
+| 60 | [sumi #164](https://github.com/Rateur/sumi/pull/164) | Document seven missing entries in the source layout | 13 Dec |
+| 61 | [rocketmq-rust #13901](https://github.com/mxsm/rocketmq-rust/pull/13901) | Document how the controller locates RocketMQ home | 8 Dec |
+| 62 | [wheelgap #1002](https://github.com/wheelgap/wheelgap/pull/1002) | Add a guide for the GitHub Copilot coding agent | 8 Dec |
+| 63 | [wheelgap/tracker #337](https://github.com/wheelgap/tracker/pull/337) | Connect waiting packages to their Python 3.15 issues | 7 Dec |
+| 64 | [free-llm-api-hub #1359](https://github.com/pacocartones/free-llm-api-hub/pull/1359) | Link to Upstage’s official model catalogue | 11 Dec |
+| 65 | [Daronely/yolo-achievement #1](https://github.com/Daronely/yolo-achievement/pull/1) | Exercise GitHub’s YOLO achievement workflow | 6 Dec |
+| 66 | [baipix #984](https://github.com/baipix/baipix/pull/984) | Add a German translation | 14 Dec |
+| 67 | [Daronely/artcraft #1](https://github.com/Daronely/artcraft/pull/1) | Refresh the README and add translations | 14 Dec |
+| 68 | [GoVex #243](https://github.com/newoxanamerym/GoVex/pull/243) | Add a one-command benchmark runner and guide | 15 Dec |
 
 </details>
 
@@ -212,10 +214,12 @@ Ranked by impact and technical scope · 14 December 2026 · [View recent merges 
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**58 pull requests merged** into **36 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**60 pull requests merged** into **36 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `newoxanamerym/GoVex` | [Add a one-command benchmark runner and guide](https://github.com/newoxanamerym/GoVex/pull/243) | 2026-12-15 |
+| `newoxanamerym/GoVex` | [Stress-test shared-flow write isolation and queue overflow](https://github.com/newoxanamerym/GoVex/pull/242) | 2026-12-15 |
 | `baipix/baipix` | [feat(i18n): add German (de) translation](https://github.com/baipix/baipix/pull/984) | 2026-12-14 |
 | `netbirdio/ansible-netbird` | [fix: pq_mlkem_mode off is a no-op on servers older than 0.85.0, and t…](https://github.com/netbirdio/ansible-netbird/pull/137) | 2026-12-14 |
 | `pyrite-wiki/pyrite` | [fix(cli): extension install and uninstall refuse with codes exception…](https://github.com/pyrite-wiki/pyrite/pull/2384) | 2026-12-13 |
