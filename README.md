@@ -77,9 +77,9 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 **GoVex** · When a page update replaced an input, people lost their place while typing. [My fix](https://github.com/newoxanamerym/GoVex/pull/89) preserves the cursor and selected text, and tracks list items by key when they move.
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="68 merged pull requests in 40 repositories through 15 December 2026" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="71 merged pull requests in 41 repositories through 15 December 2026" /></a></p>
 
-[60 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
+[63 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
 
 <a name="full-archive"></a>
 
@@ -126,72 +126,75 @@ Ranked by impact and technical scope · 15 December 2026 · [View recent merges 
 </details>
 
 <details>
-<summary><b>23–43 · Features, correctness and regression tests</b></summary>
+<summary><b>23–45 · Features, correctness and regression tests</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
 | 23 | [sitewatcher #41](https://github.com/NikKurkov/sitewatcher/pull/41) | Read certificate expiry dates across system locales | 7 Dec |
 | 24 | [baipix #963](https://github.com/baipix/baipix/pull/963) | Count distinct tiles in a drawing when the grid is visible | 11 Dec |
-| 25 | [matrixpy #147](https://github.com/Code-Society-Lab/matrixpy/pull/147) | Add Matrix room name and topic setters | 8 Dec |
-| 26 | [metagraphed #13753](https://github.com/JSONbored/metagraphed/pull/13753) | Register the SN132 Kitani subnet API | 10 Dec |
-| 27 | [patina-iptv #835](https://github.com/teng-lin/patina-iptv/pull/835) | Open a movie trailer from the details page | 11 Dec |
-| 28 | [mcp-trace #5](https://github.com/monchorox/mcp-trace/pull/5) | Add a timeout option to trace replay | 6 Dec |
-| 29 | [parkinson-disease #296](https://github.com/VirusHacks/parkinson-disease/pull/296) | Defer inference configuration until the program starts | 7 Dec |
-| 30 | [loophalt #804](https://github.com/loophalt/loophalt/pull/804) | Escape control characters in HTML report excerpts | 8 Dec |
-| 31 | [baipix #961](https://github.com/baipix/baipix/pull/961) | Run the editor’s local CI checks with one command | 8 Dec |
-| 32 | [physverify #204](https://github.com/rcgiri-physics/physverify/pull/204) | Add an insulated-wall test case for the 1D heat solver | 8 Dec |
-| 33 | [physverify #202](https://github.com/rcgiri-physics/physverify/pull/202) | Model a missing pressure term in the Sod benchmark | 8 Dec |
-| 34 | [physverify #205](https://github.com/rcgiri-physics/physverify/pull/205) | Model a missing length in the pendulum mass matrix | 8 Dec |
-| 35 | [physverify #208](https://github.com/rcgiri-physics/physverify/pull/208) | Test swapped force components in the Kepler benchmark | 9 Dec |
-| 36 | [Podiom #465](https://github.com/Podiom/Podiom/pull/465) | Test invalid profile configurations | 9 Dec |
-| 37 | [CaseLinker #151](https://github.com/mrinaalr/CaseLinker/pull/151) | Keep sentencing statistics assertions on one database connection | 6 Dec |
-| 38 | [deja-vu #6410](https://github.com/vshulcz/deja-vu/pull/6410) | Scope shell completions to the active sync command | 8 Dec |
-| 39 | [deja-vu #6413](https://github.com/vshulcz/deja-vu/pull/6413) | Reject unknown flags in two sync commands | 9 Dec |
-| 40 | [deja-vu #6412](https://github.com/vshulcz/deja-vu/pull/6412) | Reject blank session paths when deleting | 8 Dec |
-| 41 | [Simple Invoicing #1526](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1526) | Validate an all-zero tax code before saving | 7 Dec |
-| 42 | [Simple Invoicing #1529](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1529) | Reuse the customer’s last place of supply on new invoices | 7 Dec |
-| 43 | [GoVex #242](https://github.com/newoxanamerym/GoVex/pull/242) | Stress-test shared-flow write isolation and queue overflow | 15 Dec |
+| 25 | [baipix #964](https://github.com/baipix/baipix/pull/964) | Let a layer be a guide that shows on the canvas but never in exports | 15 Dec |
+| 26 | [baipix #986](https://github.com/baipix/baipix/pull/986) | Show onion skin for the active layer only, with a tint toggle | 15 Dec |
+| 27 | [matrixpy #147](https://github.com/Code-Society-Lab/matrixpy/pull/147) | Add Matrix room name and topic setters | 8 Dec |
+| 28 | [metagraphed #13753](https://github.com/JSONbored/metagraphed/pull/13753) | Register the SN132 Kitani subnet API | 10 Dec |
+| 29 | [patina-iptv #835](https://github.com/teng-lin/patina-iptv/pull/835) | Open a movie trailer from the details page | 11 Dec |
+| 30 | [mcp-trace #5](https://github.com/monchorox/mcp-trace/pull/5) | Add a timeout option to trace replay | 6 Dec |
+| 31 | [parkinson-disease #296](https://github.com/VirusHacks/parkinson-disease/pull/296) | Defer inference configuration until the program starts | 7 Dec |
+| 32 | [loophalt #804](https://github.com/loophalt/loophalt/pull/804) | Escape control characters in HTML report excerpts | 8 Dec |
+| 33 | [baipix #961](https://github.com/baipix/baipix/pull/961) | Run the editor’s local CI checks with one command | 8 Dec |
+| 34 | [physverify #204](https://github.com/rcgiri-physics/physverify/pull/204) | Add an insulated-wall test case for the 1D heat solver | 8 Dec |
+| 35 | [physverify #202](https://github.com/rcgiri-physics/physverify/pull/202) | Model a missing pressure term in the Sod benchmark | 8 Dec |
+| 36 | [physverify #205](https://github.com/rcgiri-physics/physverify/pull/205) | Model a missing length in the pendulum mass matrix | 8 Dec |
+| 37 | [physverify #208](https://github.com/rcgiri-physics/physverify/pull/208) | Test swapped force components in the Kepler benchmark | 9 Dec |
+| 38 | [Podiom #465](https://github.com/Podiom/Podiom/pull/465) | Test invalid profile configurations | 9 Dec |
+| 39 | [CaseLinker #151](https://github.com/mrinaalr/CaseLinker/pull/151) | Keep sentencing statistics assertions on one database connection | 6 Dec |
+| 40 | [deja-vu #6410](https://github.com/vshulcz/deja-vu/pull/6410) | Scope shell completions to the active sync command | 8 Dec |
+| 41 | [deja-vu #6413](https://github.com/vshulcz/deja-vu/pull/6413) | Reject unknown flags in two sync commands | 9 Dec |
+| 42 | [deja-vu #6412](https://github.com/vshulcz/deja-vu/pull/6412) | Reject blank session paths when deleting | 8 Dec |
+| 43 | [Simple Invoicing #1526](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1526) | Validate an all-zero tax code before saving | 7 Dec |
+| 44 | [Simple Invoicing #1529](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1529) | Reuse the customer’s last place of supply on new invoices | 7 Dec |
+| 45 | [GoVex #242](https://github.com/newoxanamerym/GoVex/pull/242) | Stress-test shared-flow write isolation and queue overflow | 15 Dec |
 
 </details>
 
 <details>
-<summary><b>44–56 · Focused fixes and interface details</b></summary>
+<summary><b>46–59 · Focused fixes and interface details</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
-| 44 | [tcpcat #162](https://github.com/NycolazSec/tcpcat/pull/162) | Add a Japanese translation | 7 Dec |
-| 45 | [win-dev-doctor #269](https://github.com/reillywalter/win-dev-doctor/pull/269) | Check whether the bottom system monitor is available | 6 Dec |
-| 46 | [win-dev-doctor #268](https://github.com/reillywalter/win-dev-doctor/pull/268) | Add an availability check for the xh HTTP client | 6 Dec |
-| 47 | [Pi Spectrum Analyzer #24](https://github.com/omen-mali/RPI4-Wi-Fi-Spectrum-Analyzer/pull/24) | Clear two C compiler warnings on Raspberry Pi | 7 Dec |
-| 48 | [deja-vu #6409](https://github.com/vshulcz/deja-vu/pull/6409) | Complete output paths for HTML and card exports | 8 Dec |
-| 49 | [deja-vu #6408](https://github.com/vshulcz/deja-vu/pull/6408) | Suggest JSON and seed options for benchmarks | 8 Dec |
-| 50 | [Musical-Match-Saga #436](https://github.com/hannahro15/Musical-Match-Saga/pull/436) | Release pressed buttons after a touch ends | 10 Dec |
-| 51 | [sumi #131](https://github.com/Rateur/sumi/pull/131) | Localize the volume percentage in the dynamic island | 6 Dec |
-| 52 | [hiddify-app #2814](https://github.com/hiddify/hiddify-app/pull/2814) | Align the icon and label in Hiddify settings | 7 Dec |
-| 53 | [noetrel #30](https://github.com/farena-ai/noetrel/pull/30) | Keep two long tags visible on gallery cards | 8 Dec |
-| 54 | [Academic Commercialization #809](https://github.com/shuxiachai/academic-commercialization-agent/pull/809) | Close the mobile menu when starting an analysis | 7 Dec |
-| 55 | [deja-vu #6407](https://github.com/vshulcz/deja-vu/pull/6407) | Identify invalid repository subcommands in CLI errors | 8 Dec |
-| 56 | [deja-vu #6406](https://github.com/vshulcz/deja-vu/pull/6406) | Identify invalid rules subcommands in CLI errors | 8 Dec |
+| 46 | [tcpcat #162](https://github.com/NycolazSec/tcpcat/pull/162) | Add a Japanese translation | 7 Dec |
+| 47 | [win-dev-doctor #269](https://github.com/reillywalter/win-dev-doctor/pull/269) | Check whether the bottom system monitor is available | 6 Dec |
+| 48 | [win-dev-doctor #268](https://github.com/reillywalter/win-dev-doctor/pull/268) | Add an availability check for the xh HTTP client | 6 Dec |
+| 49 | [Pi Spectrum Analyzer #24](https://github.com/omen-mali/RPI4-Wi-Fi-Spectrum-Analyzer/pull/24) | Clear two C compiler warnings on Raspberry Pi | 7 Dec |
+| 50 | [deja-vu #6409](https://github.com/vshulcz/deja-vu/pull/6409) | Complete output paths for HTML and card exports | 8 Dec |
+| 51 | [deja-vu #6408](https://github.com/vshulcz/deja-vu/pull/6408) | Suggest JSON and seed options for benchmarks | 8 Dec |
+| 52 | [Musical-Match-Saga #436](https://github.com/hannahro15/Musical-Match-Saga/pull/436) | Release pressed buttons after a touch ends | 10 Dec |
+| 53 | [ctrlcenter #1088](https://github.com/boostctrl/ctrlcenter/pull/1088) | Keep a Portainer container's name whole on a phone | 15 Dec |
+| 54 | [sumi #131](https://github.com/Rateur/sumi/pull/131) | Localize the volume percentage in the dynamic island | 6 Dec |
+| 55 | [hiddify-app #2814](https://github.com/hiddify/hiddify-app/pull/2814) | Align the icon and label in Hiddify settings | 7 Dec |
+| 56 | [noetrel #30](https://github.com/farena-ai/noetrel/pull/30) | Keep two long tags visible on gallery cards | 8 Dec |
+| 57 | [Academic Commercialization #809](https://github.com/shuxiachai/academic-commercialization-agent/pull/809) | Close the mobile menu when starting an analysis | 7 Dec |
+| 58 | [deja-vu #6407](https://github.com/vshulcz/deja-vu/pull/6407) | Identify invalid repository subcommands in CLI errors | 8 Dec |
+| 59 | [deja-vu #6406](https://github.com/vshulcz/deja-vu/pull/6406) | Identify invalid rules subcommands in CLI errors | 8 Dec |
 
 </details>
 
 <details>
-<summary><b>57–68 · Documentation, design and small updates</b></summary>
+<summary><b>60–71 · Documentation, design and small updates</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
-| 57 | [Daronely/JarOS #1](https://github.com/Daronely/JarOS/pull/1) | Refresh the logo, RTL layout, paper links and installation guide | 2 Dec |
-| 58 | [prefix-safe-json #207](https://github.com/canblmz1/prefix-safe-json/pull/207) | Explain ordering diagnostics for the coordinator | 12 Dec |
-| 59 | [prefix-safe-json #171](https://github.com/canblmz1/prefix-safe-json/pull/171) | Document four stream diagnostics | 7 Dec |
-| 60 | [sumi #164](https://github.com/Rateur/sumi/pull/164) | Document seven missing entries in the source layout | 13 Dec |
-| 61 | [rocketmq-rust #13901](https://github.com/mxsm/rocketmq-rust/pull/13901) | Document how the controller locates RocketMQ home | 8 Dec |
-| 62 | [wheelgap #1002](https://github.com/wheelgap/wheelgap/pull/1002) | Add a guide for the GitHub Copilot coding agent | 8 Dec |
-| 63 | [wheelgap/tracker #337](https://github.com/wheelgap/tracker/pull/337) | Connect waiting packages to their Python 3.15 issues | 7 Dec |
-| 64 | [free-llm-api-hub #1359](https://github.com/pacocartones/free-llm-api-hub/pull/1359) | Link to Upstage’s official model catalogue | 11 Dec |
-| 65 | [Daronely/yolo-achievement #1](https://github.com/Daronely/yolo-achievement/pull/1) | Exercise GitHub’s YOLO achievement workflow | 6 Dec |
-| 66 | [baipix #984](https://github.com/baipix/baipix/pull/984) | Add a German translation | 14 Dec |
-| 67 | [Daronely/artcraft #1](https://github.com/Daronely/artcraft/pull/1) | Refresh the README and add translations | 14 Dec |
-| 68 | [GoVex #243](https://github.com/newoxanamerym/GoVex/pull/243) | Add a one-command benchmark runner and guide | 15 Dec |
+| 60 | [Daronely/JarOS #1](https://github.com/Daronely/JarOS/pull/1) | Refresh the logo, RTL layout, paper links and installation guide | 2 Dec |
+| 61 | [prefix-safe-json #207](https://github.com/canblmz1/prefix-safe-json/pull/207) | Explain ordering diagnostics for the coordinator | 12 Dec |
+| 62 | [prefix-safe-json #171](https://github.com/canblmz1/prefix-safe-json/pull/171) | Document four stream diagnostics | 7 Dec |
+| 63 | [sumi #164](https://github.com/Rateur/sumi/pull/164) | Document seven missing entries in the source layout | 13 Dec |
+| 64 | [rocketmq-rust #13901](https://github.com/mxsm/rocketmq-rust/pull/13901) | Document how the controller locates RocketMQ home | 8 Dec |
+| 65 | [wheelgap #1002](https://github.com/wheelgap/wheelgap/pull/1002) | Add a guide for the GitHub Copilot coding agent | 8 Dec |
+| 66 | [wheelgap/tracker #337](https://github.com/wheelgap/tracker/pull/337) | Connect waiting packages to their Python 3.15 issues | 7 Dec |
+| 67 | [free-llm-api-hub #1359](https://github.com/pacocartones/free-llm-api-hub/pull/1359) | Link to Upstage’s official model catalogue | 11 Dec |
+| 68 | [Daronely/yolo-achievement #1](https://github.com/Daronely/yolo-achievement/pull/1) | Exercise GitHub’s YOLO achievement workflow | 6 Dec |
+| 69 | [baipix #984](https://github.com/baipix/baipix/pull/984) | Add a German translation | 14 Dec |
+| 70 | [Daronely/artcraft #1](https://github.com/Daronely/artcraft/pull/1) | Refresh the README and add translations | 14 Dec |
+| 71 | [GoVex #243](https://github.com/newoxanamerym/GoVex/pull/243) | Add a one-command benchmark runner and guide | 15 Dec |
 
 </details>
 
