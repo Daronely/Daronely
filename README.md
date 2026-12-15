@@ -80,9 +80,9 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 **GoVex** · [My DOM update fix](https://github.com/newoxanamerym/GoVex/pull/89) keeps the cursor and selected text in place when a field is replaced. It also tracks list items by key when they change order.
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="64 merged pull requests in 39 repositories through 14 December 2026" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="66 merged pull requests in 40 repositories through 14 December 2026" /></a></p>
 
-[57 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [7 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
+[58 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
 
 <a name="full-archive"></a>
 
@@ -178,7 +178,7 @@ Ranked by impact and technical scope · 14 December 2026 · [View recent merges 
 </details>
 
 <details>
-<summary><b>56–64 · Documentation, design and small updates</b></summary>
+<summary><b>56–66 · Documentation, design and small updates</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
@@ -191,6 +191,8 @@ Ranked by impact and technical scope · 14 December 2026 · [View recent merges 
 | 62 | [wheelgap/tracker #337](https://github.com/wheelgap/tracker/pull/337) | Connect waiting packages to their Python 3.15 issues | 7 Dec |
 | 63 | [free-llm-api-hub #1359](https://github.com/pacocartones/free-llm-api-hub/pull/1359) | Link to Upstage’s official model catalogue | 11 Dec |
 | 64 | [Daronely/yolo-achievement #1](https://github.com/Daronely/yolo-achievement/pull/1) | Exercise GitHub’s YOLO achievement workflow | 6 Dec |
+| 65 | [baipix #984](https://github.com/baipix/baipix/pull/984) | Add a German translation | 14 Dec |
+| 66 | [Daronely/artcraft #1](https://github.com/Daronely/artcraft/pull/1) | Refresh the README and add translations | 14 Dec |
 
 </details>
 
