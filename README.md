@@ -77,15 +77,15 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 **GoVex** · When a page update replaced an input, people lost their place while typing. [My fix](https://github.com/newoxanamerym/GoVex/pull/89) preserves the cursor and selected text, and tracks list items by key when they move.
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="71 merged pull requests in 41 repositories through 15 December 2026" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="73 merged pull requests in 42 repositories through 17 December 2026" /></a></p>
 
-[63 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
+[65 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
 
 <a name="full-archive"></a>
 
 ### Full archive
 
-Ranked by impact and technical scope · 15 December 2026 · [View recent merges on GitHub →](https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&type=pullrequests)
+Ranked by impact and technical scope · 17 December 2026 · [View recent merges on GitHub →](https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&type=pullrequests)
 
 <details>
 <summary><b>01–06 · Selected contributions</b></summary>
@@ -179,7 +179,7 @@ Ranked by impact and technical scope · 15 December 2026 · [View recent merges 
 </details>
 
 <details>
-<summary><b>60–71 · Documentation, design and small updates</b></summary>
+<summary><b>60–73 · Documentation, design and small updates</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
@@ -195,6 +195,8 @@ Ranked by impact and technical scope · 15 December 2026 · [View recent merges 
 | 69 | [baipix #984](https://github.com/baipix/baipix/pull/984) | Add a German translation | 14 Dec |
 | 70 | [Daronely/artcraft #1](https://github.com/Daronely/artcraft/pull/1) | Refresh the README and add translations | 14 Dec |
 | 71 | [GoVex #243](https://github.com/newoxanamerym/GoVex/pull/243) | Add a one-command benchmark runner and guide | 15 Dec |
+| 72 | [meshlive-android #24](https://github.com/MeshLive/meshlive-android/pull/24) | Translate the remaining 659 strings into Persian | 16 Dec |
+| 73 | [Ratchet #11](https://github.com/manobhisriram/Ratchet/pull/11) | Expand the ITDesk benchmark to 61 tasks | 17 Dec |
 
 </details>
 
@@ -217,10 +219,11 @@ Ranked by impact and technical scope · 15 December 2026 · [View recent merges 
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**64 pull requests merged** into **37 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**65 pull requests merged** into **38 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `manobhisriram/Ratchet` | [Grow the ITDesk task suite to 20 tasks per split](https://github.com/manobhisriram/Ratchet/pull/11) | 2026-12-17 |
 | `MeshLive/meshlive-android` | [Persian (fa) translation: the 17 strings_* files (659 strings)](https://github.com/MeshLive/meshlive-android/pull/24) | 2026-12-16 |
 | `baipix/baipix` | [A layer can be a Guide: on the canvas, out of every export (#940)](https://github.com/baipix/baipix/pull/964) | 2026-12-15 |
 | `boostctrl/ctrlcenter` | [Keep a Portainer container's name whole on a phone](https://github.com/boostctrl/ctrlcenter/pull/1088) | 2026-12-15 |
