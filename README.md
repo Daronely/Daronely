@@ -219,10 +219,11 @@ Ranked by impact and technical scope · 17 December 2026 · [View recent merges 
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**65 pull requests merged** into **38 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**66 pull requests merged** into **39 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `Szotasz/marveen` | [fix(kanban): abort comments and events written for a card that does n…](https://github.com/Szotasz/marveen/pull/3354) | 2026-12-17 |
 | `manobhisriram/Ratchet` | [Grow the ITDesk task suite to 20 tasks per split](https://github.com/manobhisriram/Ratchet/pull/11) | 2026-12-17 |
 | `MeshLive/meshlive-android` | [Persian (fa) translation: the 17 strings_* files (659 strings)](https://github.com/MeshLive/meshlive-android/pull/24) | 2026-12-16 |
 | `baipix/baipix` | [A layer can be a Guide: on the canvas, out of every export (#940)](https://github.com/baipix/baipix/pull/964) | 2026-12-15 |
