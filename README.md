@@ -77,9 +77,9 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 **GoVex** · When a page update replaced an input, people lost their place while typing. [My fix](https://github.com/newoxanamerym/GoVex/pull/89) preserves the cursor and selected text, and tracks list items by key when they move.
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="73 merged pull requests in 42 repositories through 17 December 2026" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="74 merged pull requests in 43 repositories through 17 December 2026" /></a></p>
 
-[65 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
+[66 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
 
 <a name="full-archive"></a>
 
@@ -179,7 +179,7 @@ Ranked by impact and technical scope · 17 December 2026 · [View recent merges 
 </details>
 
 <details>
-<summary><b>60–73 · Documentation, design and small updates</b></summary>
+<summary><b>60–74 · Documentation, design and small updates</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
@@ -197,6 +197,7 @@ Ranked by impact and technical scope · 17 December 2026 · [View recent merges 
 | 71 | [GoVex #243](https://github.com/newoxanamerym/GoVex/pull/243) | Add a one-command benchmark runner and guide | 15 Dec |
 | 72 | [meshlive-android #24](https://github.com/MeshLive/meshlive-android/pull/24) | Translate the remaining 659 strings into Persian | 16 Dec |
 | 73 | [Ratchet #11](https://github.com/manobhisriram/Ratchet/pull/11) | Expand the ITDesk benchmark to 61 tasks | 17 Dec |
+| 74 | [Marveen #3354](https://github.com/Szotasz/marveen/pull/3354) | Prevent orphaned Kanban writes without aborting a restore | 17 Dec |
 
 </details>
 
