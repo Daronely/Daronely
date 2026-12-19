@@ -77,15 +77,15 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 **GoVex** · When a page update replaced an input, people lost their place while typing. [My fix](https://github.com/newoxanamerym/GoVex/pull/89) preserves the cursor and selected text, and tracks list items by key when they move.
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="74 merged pull requests in 43 repositories through 17 December 2026" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="77 merged pull requests in 46 repositories through 19 December 2026" /></a></p>
 
-[66 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
+[69 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
 
 <a name="full-archive"></a>
 
 ### Full archive
 
-Ranked by impact and technical scope · 17 December 2026 · [View recent merges on GitHub →](https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&type=pullrequests)
+Ranked by impact and technical scope · 19 December 2026 · [View recent merges on GitHub →](https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&type=pullrequests)
 
 <details>
 <summary><b>01–06 · Selected contributions</b></summary>
@@ -201,6 +201,17 @@ Ranked by impact and technical scope · 17 December 2026 · [View recent merges 
 
 </details>
 
+<details>
+<summary><b>75–77 · Recent contributions</b></summary>
+
+| Rank | Pull request | What changed | Merged |
+| ---: | --- | --- | --- |
+| 75 | [FreshData #560](https://github.com/FreshCode-Org/freshdata/pull/560) | Keep column references consistent after renames | 18 Dec |
+| 76 | [sing-mux #11](https://github.com/SagerNet/sing-mux/pull/11) | Preserve the destination of UDP packet streams | 18 Dec |
+| 77 | [TheoremOS #118](https://github.com/HuggingMath/theorem-os-harness/pull/118) | Smoke-check offline replay outputs | 19 Dec |
+
+</details>
+
 ## My toolbox
 
 <ul>
@@ -220,10 +231,12 @@ Ranked by impact and technical scope · 17 December 2026 · [View recent merges 
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**67 pull requests merged** into **40 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**69 pull requests merged** into **42 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `HuggingMath/theorem-os-harness` | [docs: smoke-check the offline example replay outputs](https://github.com/HuggingMath/theorem-os-harness/pull/118) | 2026-12-19 |
+| `SagerNet/sing-mux` | [Report the stream destination from packet stream ReadFrom](https://github.com/SagerNet/sing-mux/pull/11) | 2026-12-18 |
 | `FreshCode-Org/freshdata` | [Track column-name identity deterministically across CleanPlan stages](https://github.com/FreshCode-Org/freshdata/pull/560) | 2026-12-18 |
 | `Szotasz/marveen` | [fix(kanban): abort comments and events written for a card that does n…](https://github.com/Szotasz/marveen/pull/3354) | 2026-12-17 |
 | `manobhisriram/Ratchet` | [Grow the ITDesk task suite to 20 tasks per split](https://github.com/manobhisriram/Ratchet/pull/11) | 2026-12-17 |

@@ -50,11 +50,11 @@
   <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · В редакторе пиксельной графики автосохранения теперь выполняются по очереди.</li>
 </ul>
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="74 принятых пул-реквеста в 43 репозиториях к 17 декабря 2026 года" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="77 принятых пул-реквестов в 46 репозиториях к 19 декабря 2026 года" /></a></p>
 
-<p><b>74 принятых пул-реквеста в 43 репозиториях · 66 в чужих проектах и 8 в своих</b> · 17 декабря 2026 г. · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">Последние изменения</a></p>
+<p><b>77 принятых пул-реквестов в 46 репозиториях · 69 в чужих проектах и 8 в своих</b> · 19 декабря 2026 г. · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">Последние изменения</a></p>
 
-<p><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">Все 74 работы по масштабу и влиянию, начиная с AWS</a></p>
+<p><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">Все 77 работ по масштабу и влиянию, начиная с AWS</a></p>
 
 ## Мои инструменты
 
