@@ -231,10 +231,11 @@ Ranked by impact and technical scope · 19 December 2026 · [View recent merges 
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**69 pull requests merged** into **42 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**70 pull requests merged** into **43 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `study8677/repobrain` | [feat: read user-level runner defaults from ~/.config/repobrain/.env](https://github.com/study8677/repobrain/pull/143) | 2026-12-19 |
 | `HuggingMath/theorem-os-harness` | [docs: smoke-check the offline example replay outputs](https://github.com/HuggingMath/theorem-os-harness/pull/118) | 2026-12-19 |
 | `SagerNet/sing-mux` | [Report the stream destination from packet stream ReadFrom](https://github.com/SagerNet/sing-mux/pull/11) | 2026-12-18 |
 | `FreshCode-Org/freshdata` | [Track column-name identity deterministically across CleanPlan stages](https://github.com/FreshCode-Org/freshdata/pull/560) | 2026-12-18 |
