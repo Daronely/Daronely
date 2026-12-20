@@ -77,9 +77,9 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 **GoVex** · When a page update replaced an input, people lost their place while typing. [My fix](https://github.com/newoxanamerym/GoVex/pull/89) preserves the cursor and selected text, and tracks list items by key when they move.
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="77 merged pull requests in 46 repositories through 19 December 2026" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="80 merged pull requests in 47 repositories through 19 December 2026" /></a></p>
 
-[69 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
+[72 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
 
 <a name="full-archive"></a>
 
@@ -202,13 +202,16 @@ Ranked by impact and technical scope · 19 December 2026 · [View recent merges 
 </details>
 
 <details>
-<summary><b>75–77 · Recent contributions</b></summary>
+<summary><b>75–80 · Recent contributions</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
 | 75 | [FreshData #560](https://github.com/FreshCode-Org/freshdata/pull/560) | Keep column references consistent after renames | 18 Dec |
 | 76 | [sing-mux #11](https://github.com/SagerNet/sing-mux/pull/11) | Preserve the destination of UDP packet streams | 18 Dec |
 | 77 | [TheoremOS #118](https://github.com/HuggingMath/theorem-os-harness/pull/118) | Smoke-check offline replay outputs | 19 Dec |
+| 78 | [RepoBrain #143](https://github.com/study8677/repobrain/pull/143) | Load user-level runner defaults from a shared config | 19 Dec |
+| 79 | [GoVex #314](https://github.com/newoxanamerym/GoVex/pull/314) | Ignore generated package files and validate them in govex doctor | 19 Dec |
+| 80 | [Baipix #995](https://github.com/baipix/baipix/pull/995) | Add the Persian editor translation | 19 Dec |
 
 </details>
 
@@ -231,10 +234,12 @@ Ranked by impact and technical scope · 19 December 2026 · [View recent merges 
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**70 pull requests merged** into **43 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**72 pull requests merged** into **43 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `baipix/baipix` | [feat(i18n): add Persian (fa) translation](https://github.com/baipix/baipix/pull/995) | 2026-12-19 |
+| `newoxanamerym/GoVex` | [Check .gitignore in govex add and validate package state in govex doctor](https://github.com/newoxanamerym/GoVex/pull/314) | 2026-12-19 |
 | `study8677/repobrain` | [feat: read user-level runner defaults from ~/.config/repobrain/.env](https://github.com/study8677/repobrain/pull/143) | 2026-12-19 |
 | `HuggingMath/theorem-os-harness` | [docs: smoke-check the offline example replay outputs](https://github.com/HuggingMath/theorem-os-harness/pull/118) | 2026-12-19 |
 | `SagerNet/sing-mux` | [Report the stream destination from packet stream ReadFrom](https://github.com/SagerNet/sing-mux/pull/11) | 2026-12-18 |

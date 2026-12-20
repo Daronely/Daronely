@@ -50,9 +50,9 @@
   <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · 让像素画编辑器按顺序执行自动保存，避免同时写入。</li>
 </ul>
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="截至 2026 年 12 月 19 日，46 个仓库共合并了 77 个拉取请求" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="截至 2026 年 12 月 19 日，47 个仓库共合并了 80 个拉取请求" /></a></p>
 
-<p><b>46 个仓库合并了我的 77 个拉取请求，其中 69 个来自外部项目，8 个来自我自己的项目</b> · 2026 年 12 月 19 日 · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">最新合并记录</a></p>
+<p><b>47 个仓库合并了我的 80 个拉取请求，其中 72 个来自外部项目，8 个来自我自己的项目</b> · 2026 年 12 月 19 日 · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">最新合并记录</a></p>
 
 <p><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">按影响和技术范围排列的完整列表，从 AWS 开始</a></p>
 
