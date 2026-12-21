@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="188" viewBox="0 0 1120 188" role="img" aria-labelledby="title desc">
-<title id="title">80 merged pull requests in 47 repositories</title>
-<desc id="desc">Daily merges from December 2 through 19, 2026. The busiest day was December 8 with 19 pull requests.</desc>
+<title id="title">81 merged pull requests in 47 repositories</title>
+<desc id="desc">Daily merges from December 2 through 21, 2026. The busiest day was December 8 with 19 pull requests.</desc>
 <defs>
 <linearGradient id="sky" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#060c19"/><stop offset="1" stop-color="#153447"/></linearGradient>
 <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#257f8d"/><stop offset="1" stop-color="#73f6d3"/></linearGradient>
@@ -10,7 +10,7 @@
 <g stroke="#70f4ce" stroke-width="5" fill="none" stroke-linecap="round">
 <circle cx="52" cy="52" r="7"/><circle cx="52" cy="99" r="7"/><circle cx="84" cy="99" r="7"/>
 <path d="M52 59v33M52 61q0 15 16 15t16 16"/></g>
-<text x="105" y="101" font-size="70" font-weight="700">80</text>
+<text x="105" y="101" font-size="70" font-weight="700">81</text>
 <text x="41" y="144" font-size="23" fill="#bdd7e0">Merged PRs</text>
 <path d="M246 38v110M512 38v110" stroke="#395164"/>
 <g transform="translate(291,54)" stroke="#ffb16f" stroke-width="4" fill="none" stroke-linejoin="round"><path d="M6 0h31v44H6a6 6 0 0 1-6-6V6Q0 0 6 0Zm-6 38q0-6 6-6h31"/><path d="M10 4v16l6-4 6 4V4" fill="#ffb16f"/></g>
@@ -19,55 +19,60 @@
 <text x="551" y="44" font-size="17" fill="#a5c2d1" letter-spacing="2">DEC 2026</text>
 <text x="1072" y="44" text-anchor="end" font-size="17" fill="#a5c2d1">Merges per day</text>
 <path d="M550 130h530" stroke="#456074"/>
-<rect x="554" y="126.3" width="18" height="3.7" rx="3" fill="url(#bar)"><title>Dec 2 · 1 merge</title></rect>
-<text x="563" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">2</text>
-<text x="563" y="117.3" text-anchor="middle" font-size="17" fill="#f4f9ff">1</text>
-<rect x="583" y="127.0" width="18" height="3.0" rx="3" fill="#385160"><title>Dec 3 · 0 merges</title></rect>
-<text x="592" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">3</text>
-<rect x="612" y="127.0" width="18" height="3.0" rx="3" fill="#385160"><title>Dec 4 · 0 merges</title></rect>
-<text x="621" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">4</text>
-<rect x="641" y="127.0" width="18" height="3.0" rx="3" fill="#385160"><title>Dec 5 · 0 merges</title></rect>
-<text x="650" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">5</text>
-<rect x="670" y="96.8" width="18" height="33.2" rx="3" fill="url(#bar)"><title>Dec 6 · 9 merges</title></rect>
-<text x="679" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">6</text>
-<text x="679" y="87.8" text-anchor="middle" font-size="17" fill="#f4f9ff">9</text>
-<rect x="699" y="74.7" width="18" height="55.3" rx="3" fill="url(#bar)"><title>Dec 7 · 15 merges</title></rect>
-<text x="708" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">7</text>
-<text x="708" y="65.7" text-anchor="middle" font-size="17" fill="#f4f9ff">15</text>
-<rect x="728" y="60.0" width="18" height="70.0" rx="3" fill="url(#bar)"><title>Dec 8 · 19 merges</title></rect>
-<text x="737" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">8</text>
-<text x="737" y="51.0" text-anchor="middle" font-size="17" fill="#f4f9ff">19</text>
-<rect x="757" y="118.9" width="18" height="11.1" rx="3" fill="url(#bar)"><title>Dec 9 · 3 merges</title></rect>
-<text x="766" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">9</text>
-<text x="766" y="109.9" text-anchor="middle" font-size="17" fill="#f4f9ff">3</text>
-<rect x="786" y="122.6" width="18" height="7.4" rx="3" fill="url(#bar)"><title>Dec 10 · 2 merges</title></rect>
-<text x="795" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">10</text>
-<text x="795" y="113.6" text-anchor="middle" font-size="17" fill="#f4f9ff">2</text>
-<rect x="815" y="115.3" width="18" height="14.7" rx="3" fill="url(#bar)"><title>Dec 11 · 4 merges</title></rect>
-<text x="824" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">11</text>
-<text x="824" y="106.3" text-anchor="middle" font-size="17" fill="#f4f9ff">4</text>
-<rect x="844" y="118.9" width="18" height="11.1" rx="3" fill="url(#bar)"><title>Dec 12 · 3 merges</title></rect>
-<text x="853" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">12</text>
-<text x="853" y="109.9" text-anchor="middle" font-size="17" fill="#f4f9ff">3</text>
-<rect x="873" y="111.6" width="18" height="18.4" rx="3" fill="url(#bar)"><title>Dec 13 · 5 merges</title></rect>
-<text x="882" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">13</text>
-<text x="882" y="102.6" text-anchor="middle" font-size="17" fill="#f4f9ff">5</text>
-<rect x="902" y="111.6" width="18" height="18.4" rx="3" fill="url(#bar)"><title>Dec 14 · 5 merges</title></rect>
-<text x="911" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">14</text>
-<text x="911" y="102.6" text-anchor="middle" font-size="17" fill="#f4f9ff">5</text>
-<rect x="931" y="111.6" width="18" height="18.4" rx="3" fill="url(#bar)"><title>Dec 15 · 5 merges</title></rect>
-<text x="940" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">15</text>
-<text x="940" y="102.6" text-anchor="middle" font-size="17" fill="#f4f9ff">5</text>
-<rect x="960" y="126.3" width="18" height="3.7" rx="3" fill="url(#bar)"><title>Dec 16 · 1 merge</title></rect>
-<text x="969" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">16</text>
-<text x="969" y="117.3" text-anchor="middle" font-size="17" fill="#f4f9ff">1</text>
-<rect x="989" y="122.6" width="18" height="7.4" rx="3" fill="url(#bar)"><title>Dec 17 · 2 merges</title></rect>
-<text x="998" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">17</text>
-<text x="998" y="113.6" text-anchor="middle" font-size="17" fill="#f4f9ff">2</text>
-<rect x="1018" y="122.6" width="18" height="7.4" rx="3" fill="url(#bar)"><title>Dec 18 · 2 merges</title></rect>
-<text x="1027" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">18</text>
-<text x="1027" y="113.6" text-anchor="middle" font-size="17" fill="#f4f9ff">2</text>
-<rect x="1047" y="115.3" width="18" height="14.7" rx="3" fill="url(#bar)"><title>Dec 19 · 4 merges</title></rect>
-<text x="1056" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">19</text>
-<text x="1056" y="106.3" text-anchor="middle" font-size="17" fill="#f4f9ff">4</text>
+<rect x="554" y="126.3" width="16" height="3.7" rx="3" fill="url(#bar)"><title>Dec 2 · 1 merge</title></rect>
+<text x="562" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">2</text>
+<text x="562" y="117.3" text-anchor="middle" font-size="17" fill="#f4f9ff">1</text>
+<rect x="580" y="127.0" width="16" height="3.0" rx="3" fill="#385160"><title>Dec 3 · 0 merges</title></rect>
+<text x="588" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">3</text>
+<rect x="606" y="127.0" width="16" height="3.0" rx="3" fill="#385160"><title>Dec 4 · 0 merges</title></rect>
+<text x="614" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">4</text>
+<rect x="632" y="127.0" width="16" height="3.0" rx="3" fill="#385160"><title>Dec 5 · 0 merges</title></rect>
+<text x="640" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">5</text>
+<rect x="658" y="96.8" width="16" height="33.2" rx="3" fill="url(#bar)"><title>Dec 6 · 9 merges</title></rect>
+<text x="666" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">6</text>
+<text x="666" y="87.8" text-anchor="middle" font-size="17" fill="#f4f9ff">9</text>
+<rect x="684" y="74.7" width="16" height="55.3" rx="3" fill="url(#bar)"><title>Dec 7 · 15 merges</title></rect>
+<text x="692" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">7</text>
+<text x="692" y="65.7" text-anchor="middle" font-size="17" fill="#f4f9ff">15</text>
+<rect x="710" y="60.0" width="16" height="70.0" rx="3" fill="url(#bar)"><title>Dec 8 · 19 merges</title></rect>
+<text x="718" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">8</text>
+<text x="718" y="51.0" text-anchor="middle" font-size="17" fill="#f4f9ff">19</text>
+<rect x="736" y="118.9" width="16" height="11.1" rx="3" fill="url(#bar)"><title>Dec 9 · 3 merges</title></rect>
+<text x="744" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">9</text>
+<text x="744" y="109.9" text-anchor="middle" font-size="17" fill="#f4f9ff">3</text>
+<rect x="762" y="122.6" width="16" height="7.4" rx="3" fill="url(#bar)"><title>Dec 10 · 2 merges</title></rect>
+<text x="770" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">10</text>
+<text x="770" y="113.6" text-anchor="middle" font-size="17" fill="#f4f9ff">2</text>
+<rect x="788" y="115.3" width="16" height="14.7" rx="3" fill="url(#bar)"><title>Dec 11 · 4 merges</title></rect>
+<text x="796" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">11</text>
+<text x="796" y="106.3" text-anchor="middle" font-size="17" fill="#f4f9ff">4</text>
+<rect x="814" y="118.9" width="16" height="11.1" rx="3" fill="url(#bar)"><title>Dec 12 · 3 merges</title></rect>
+<text x="822" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">12</text>
+<text x="822" y="109.9" text-anchor="middle" font-size="17" fill="#f4f9ff">3</text>
+<rect x="840" y="111.6" width="16" height="18.4" rx="3" fill="url(#bar)"><title>Dec 13 · 5 merges</title></rect>
+<text x="848" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">13</text>
+<text x="848" y="102.6" text-anchor="middle" font-size="17" fill="#f4f9ff">5</text>
+<rect x="866" y="111.6" width="16" height="18.4" rx="3" fill="url(#bar)"><title>Dec 14 · 5 merges</title></rect>
+<text x="874" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">14</text>
+<text x="874" y="102.6" text-anchor="middle" font-size="17" fill="#f4f9ff">5</text>
+<rect x="892" y="111.6" width="16" height="18.4" rx="3" fill="url(#bar)"><title>Dec 15 · 5 merges</title></rect>
+<text x="900" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">15</text>
+<text x="900" y="102.6" text-anchor="middle" font-size="17" fill="#f4f9ff">5</text>
+<rect x="918" y="126.3" width="16" height="3.7" rx="3" fill="url(#bar)"><title>Dec 16 · 1 merge</title></rect>
+<text x="926" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">16</text>
+<text x="926" y="117.3" text-anchor="middle" font-size="17" fill="#f4f9ff">1</text>
+<rect x="944" y="122.6" width="16" height="7.4" rx="3" fill="url(#bar)"><title>Dec 17 · 2 merges</title></rect>
+<text x="952" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">17</text>
+<text x="952" y="113.6" text-anchor="middle" font-size="17" fill="#f4f9ff">2</text>
+<rect x="970" y="122.6" width="16" height="7.4" rx="3" fill="url(#bar)"><title>Dec 18 · 2 merges</title></rect>
+<text x="978" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">18</text>
+<text x="978" y="113.6" text-anchor="middle" font-size="17" fill="#f4f9ff">2</text>
+<rect x="996" y="115.3" width="16" height="14.7" rx="3" fill="url(#bar)"><title>Dec 19 · 4 merges</title></rect>
+<text x="1004" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">19</text>
+<text x="1004" y="106.3" text-anchor="middle" font-size="17" fill="#f4f9ff">4</text>
+<rect x="1022" y="127.0" width="16" height="3.0" rx="3" fill="#385160"><title>Dec 20 · 0 merges</title></rect>
+<text x="1030" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">20</text>
+<rect x="1048" y="126.3" width="16" height="3.7" rx="3" fill="url(#bar)"><title>Dec 21 · 1 merge</title></rect>
+<text x="1056" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">21</text>
+<text x="1056" y="117.3" text-anchor="middle" font-size="17" fill="#f4f9ff">1</text>
 </g></svg>

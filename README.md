@@ -77,15 +77,15 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 **GoVex** · When a page update replaced an input, people lost their place while typing. [My fix](https://github.com/newoxanamerym/GoVex/pull/89) preserves the cursor and selected text, and tracks list items by key when they move.
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="80 merged pull requests in 47 repositories through 19 December 2026" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="81 merged pull requests in 47 repositories through 21 December 2026" /></a></p>
 
-[72 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
+[73 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
 
 <a name="full-archive"></a>
 
 ### Full archive
 
-Ranked by impact and technical scope · 19 December 2026 · [View recent merges on GitHub →](https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&type=pullrequests)
+Ranked by impact and technical scope · 21 December 2026 · [View recent merges on GitHub →](https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&type=pullrequests)
 
 <details>
 <summary><b>01–06 · Selected contributions</b></summary>
@@ -202,7 +202,7 @@ Ranked by impact and technical scope · 19 December 2026 · [View recent merges 
 </details>
 
 <details>
-<summary><b>75–80 · Recent contributions</b></summary>
+<summary><b>75–81 · Recent contributions</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
@@ -212,6 +212,7 @@ Ranked by impact and technical scope · 19 December 2026 · [View recent merges 
 | 78 | [RepoBrain #143](https://github.com/study8677/repobrain/pull/143) | Load user-level runner defaults from a shared config | 19 Dec |
 | 79 | [GoVex #314](https://github.com/newoxanamerym/GoVex/pull/314) | Ignore generated package files and validate them in govex doctor | 19 Dec |
 | 80 | [Baipix #995](https://github.com/baipix/baipix/pull/995) | Add the Persian editor translation | 19 Dec |
+| 81 | [wheelgap/tracker #400](https://github.com/wheelgap/tracker/pull/400) | Give checked Python 3.15 repositories shareable pages and preview cards | 21 Dec |
 
 </details>
 
@@ -234,10 +235,11 @@ Ranked by impact and technical scope · 19 December 2026 · [View recent merges 
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**72 pull requests merged** into **43 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**73 pull requests merged** into **43 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `wheelgap/tracker` | [Shareable repository pages for the Python 3.15 checker](https://github.com/wheelgap/tracker/pull/400) | 2026-12-21 |
 | `baipix/baipix` | [feat(i18n): add Persian (fa) translation](https://github.com/baipix/baipix/pull/995) | 2026-12-19 |
 | `newoxanamerym/GoVex` | [Check .gitignore in govex add and validate package state in govex doctor](https://github.com/newoxanamerym/GoVex/pull/314) | 2026-12-19 |
 | `study8677/repobrain` | [feat: read user-level runner defaults from ~/.config/repobrain/.env](https://github.com/study8677/repobrain/pull/143) | 2026-12-19 |
