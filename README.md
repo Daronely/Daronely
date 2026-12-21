@@ -239,9 +239,9 @@ Ranked by impact and technical scope · 21 December 2026 · [View recent merges 
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
-| `wheelgap/tracker` | [Shareable repository pages for the Python 3.15 checker](https://github.com/wheelgap/tracker/pull/400) | 2026-12-21 |
+| `wheelgap/tracker` | [A page of its own for each repo the 3.15 snapshot checked, so a share…](https://github.com/wheelgap/tracker/pull/400) | 2026-12-21 |
 | `baipix/baipix` | [feat(i18n): add Persian (fa) translation](https://github.com/baipix/baipix/pull/995) | 2026-12-19 |
-| `newoxanamerym/GoVex` | [Check .gitignore in govex add and validate package state in govex doctor](https://github.com/newoxanamerym/GoVex/pull/314) | 2026-12-19 |
+| `newoxanamerym/GoVex` | [feat(cli): add .gitignore check in 'govex add' and _mod.lock/.gox/pkg…](https://github.com/newoxanamerym/GoVex/pull/314) | 2026-12-19 |
 | `study8677/repobrain` | [feat: read user-level runner defaults from ~/.config/repobrain/.env](https://github.com/study8677/repobrain/pull/143) | 2026-12-19 |
 | `HuggingMath/theorem-os-harness` | [docs: smoke-check the offline example replay outputs](https://github.com/HuggingMath/theorem-os-harness/pull/118) | 2026-12-19 |
 | `SagerNet/sing-mux` | [Report the stream destination from packet stream ReadFrom](https://github.com/SagerNet/sing-mux/pull/11) | 2026-12-18 |
