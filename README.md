@@ -236,13 +236,14 @@ Ranked by impact and technical scope · 23 December 2026 · [View recent merges 
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**73 pull requests merged** into **43 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**74 pull requests merged** into **43 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `govex-go/govex` | [migration(1/4): cut over Go module path & core packages to github.com…](https://github.com/govex-go/govex/pull/396) | 2026-12-23 |
 | `wheelgap/tracker` | [A page of its own for each repo the 3.15 snapshot checked, so a share…](https://github.com/wheelgap/tracker/pull/400) | 2026-12-21 |
 | `baipix/baipix` | [feat(i18n): add Persian (fa) translation](https://github.com/baipix/baipix/pull/995) | 2026-12-19 |
-| `newoxanamerym/GoVex` | [feat(cli): add .gitignore check in 'govex add' and _mod.lock/.gox/pkg…](https://github.com/newoxanamerym/GoVex/pull/314) | 2026-12-19 |
+| `govex-go/govex` | [feat(cli): add .gitignore check in 'govex add' and _mod.lock/.gox/pkg…](https://github.com/govex-go/govex/pull/314) | 2026-12-19 |
 | `study8677/repobrain` | [feat: read user-level runner defaults from ~/.config/repobrain/.env](https://github.com/study8677/repobrain/pull/143) | 2026-12-19 |
 | `HuggingMath/theorem-os-harness` | [docs: smoke-check the offline example replay outputs](https://github.com/HuggingMath/theorem-os-harness/pull/118) | 2026-12-19 |
 | `SagerNet/sing-mux` | [Report the stream destination from packet stream ReadFrom](https://github.com/SagerNet/sing-mux/pull/11) | 2026-12-18 |
@@ -253,8 +254,8 @@ Ranked by impact and technical scope · 23 December 2026 · [View recent merges 
 | `baipix/baipix` | [A layer can be a Guide: on the canvas, out of every export (#940)](https://github.com/baipix/baipix/pull/964) | 2026-12-15 |
 | `boostctrl/ctrlcenter` | [Keep a Portainer container's name whole on a phone](https://github.com/boostctrl/ctrlcenter/pull/1088) | 2026-12-15 |
 | `baipix/baipix` | [Onion skin: an active-layer-only option and a tint toggle (#660)](https://github.com/baipix/baipix/pull/986) | 2026-12-15 |
-| `newoxanamerym/GoVex` | [chore(bench): one-command microbenchmark run and its docs](https://github.com/newoxanamerym/GoVex/pull/243) | 2026-12-15 |
-| `newoxanamerym/GoVex` | [test(server): stress the shared-flow write isolation and its queue-ov…](https://github.com/newoxanamerym/GoVex/pull/242) | 2026-12-15 |
+| `govex-go/govex` | [chore(bench): one-command microbenchmark run and its docs](https://github.com/govex-go/govex/pull/243) | 2026-12-15 |
+| `govex-go/govex` | [test(server): stress the shared-flow write isolation and its queue-ov…](https://github.com/govex-go/govex/pull/242) | 2026-12-15 |
 | `baipix/baipix` | [feat(i18n): add German (de) translation](https://github.com/baipix/baipix/pull/984) | 2026-12-14 |
 | `netbirdio/ansible-netbird` | [fix: pq_mlkem_mode off is a no-op on servers older than 0.85.0, and t…](https://github.com/netbirdio/ansible-netbird/pull/137) | 2026-12-14 |
 | `pyrite-wiki/pyrite` | [fix(cli): extension install and uninstall refuse with codes exception…](https://github.com/pyrite-wiki/pyrite/pull/2384) | 2026-12-13 |
@@ -264,7 +265,7 @@ Ranked by impact and technical scope · 23 December 2026 · [View recent merges 
 | `canblmz1/prefix-safe-json` | [docs: document the coordinator ordering diagnostics in DIAGNOSTICS.md](https://github.com/canblmz1/prefix-safe-json/pull/207) | 2026-12-12 |
 | `baipix/baipix` | [Count the drawing's unique tiles when the grid is on](https://github.com/baipix/baipix/pull/963) | 2026-12-11 |
 | `teng-lin/patina-iptv` | [Add a Trailer button to movie details pages (#733)](https://github.com/teng-lin/patina-iptv/pull/835) | 2026-12-11 |
-| `newoxanamerym/GoVex` | [fix(server): harden DOM morphing edge cases (keyed lists, focus, sele…](https://github.com/newoxanamerym/GoVex/pull/89) | 2026-12-11 |
+| `govex-go/govex` | [fix(server): harden DOM morphing edge cases (keyed lists, focus, sele…](https://github.com/govex-go/govex/pull/89) | 2026-12-11 |
 | `pacocartones/free-llm-api-hub` | [data(upstage): add the official model catalogue URL](https://github.com/pacocartones/free-llm-api-hub/pull/1359) | 2026-12-11 |
 | `hannahro15/Musical-Match-Saga` | [Stop buttons staying raised after a tap on touch screens](https://github.com/hannahro15/Musical-Match-Saga/pull/436) | 2026-12-10 |
 | `JSONbored/metagraphed` | [feat(registry): add SN132 kitani subnet-api surface](https://github.com/JSONbored/metagraphed/pull/13753) | 2026-12-10 |
