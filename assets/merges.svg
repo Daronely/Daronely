@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="188" viewBox="0 0 1120 188" role="img" aria-labelledby="title desc">
-<title id="title">81 merged pull requests in 47 repositories</title>
-<desc id="desc">Daily merges from December 2 through 21, 2026. The busiest day was December 8 with 19 pull requests.</desc>
+<title id="title">82 merged pull requests in 47 repositories</title>
+<desc id="desc">Daily merges from December 2 through 23, 2026. The busiest day was December 8 with 19 pull requests.</desc>
 <defs>
 <linearGradient id="sky" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#060c19"/><stop offset="1" stop-color="#153447"/></linearGradient>
 <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#257f8d"/><stop offset="1" stop-color="#73f6d3"/></linearGradient>
@@ -10,7 +10,7 @@
 <g stroke="#70f4ce" stroke-width="5" fill="none" stroke-linecap="round">
 <circle cx="52" cy="52" r="7"/><circle cx="52" cy="99" r="7"/><circle cx="84" cy="99" r="7"/>
 <path d="M52 59v33M52 61q0 15 16 15t16 16"/></g>
-<text x="105" y="101" font-size="70" font-weight="700">81</text>
+<text x="105" y="101" font-size="70" font-weight="700">82</text>
 <text x="41" y="144" font-size="23" fill="#bdd7e0">Merged PRs</text>
 <path d="M246 38v110M512 38v110" stroke="#395164"/>
 <g transform="translate(291,54)" stroke="#ffb16f" stroke-width="4" fill="none" stroke-linejoin="round"><path d="M6 0h31v44H6a6 6 0 0 1-6-6V6Q0 0 6 0Zm-6 38q0-6 6-6h31"/><path d="M10 4v16l6-4 6 4V4" fill="#ffb16f"/></g>
@@ -18,7 +18,7 @@
 <text x="287" y="144" font-size="23" fill="#bdd7e0">Repositories</text>
 <text x="551" y="44" font-size="17" fill="#a5c2d1" letter-spacing="2">DEC 2026</text>
 <text x="1072" y="44" text-anchor="end" font-size="17" fill="#a5c2d1">Merges per day</text>
-<path d="M550 130h530" stroke="#456074"/>
+<path d="M550 130h566" stroke="#456074"/>
 <rect x="554" y="126.3" width="16" height="3.7" rx="3" fill="url(#bar)"><title>Dec 2 · 1 merge</title></rect>
 <text x="562" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">2</text>
 <text x="562" y="117.3" text-anchor="middle" font-size="17" fill="#f4f9ff">1</text>
@@ -75,4 +75,9 @@
 <rect x="1048" y="126.3" width="16" height="3.7" rx="3" fill="url(#bar)"><title>Dec 21 · 1 merge</title></rect>
 <text x="1056" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">21</text>
 <text x="1056" y="117.3" text-anchor="middle" font-size="17" fill="#f4f9ff">1</text>
+<rect x="1074" y="127.0" width="16" height="3.0" rx="3" fill="#385160"><title>Dec 22 · 0 merges</title></rect>
+<text x="1082" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">22</text>
+<rect x="1100" y="126.3" width="16" height="3.7" rx="3" fill="url(#bar)"><title>Dec 23 · 1 merge</title></rect>
+<text x="1108" y="158" text-anchor="middle" font-size="16" fill="#bdd7e0">23</text>
+<text x="1108" y="117.3" text-anchor="middle" font-size="17" fill="#f4f9ff">1</text>
 </g></svg>
