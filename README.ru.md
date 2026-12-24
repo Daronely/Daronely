@@ -45,16 +45,16 @@
 
 <ul>
   <li><b dir="ltr">AWS jsii <a href="https://github.com/aws/jsii-compiler/pull/3454" dir="ltr">#3454</a> · <a href="https://github.com/aws/jsii-compiler/pull/3451" dir="ltr">#3451</a></b> · Исправление JSDoc и понятное сообщение об ошибке для неизвестного типа в <code>implements</code>.</li>
-  <li><b dir="ltr">GoVex <a href="https://github.com/newoxanamerym/GoVex/pull/89" dir="ltr">#89</a></b> · При замене поля ввода во время обновления страницы сохраняются фокус, положение курсора и выделение.</li>
+  <li><b dir="ltr">GoVex <a href="https://github.com/govex-go/govex/pull/89" dir="ltr">#89</a></b> · При замене поля ввода во время обновления страницы сохраняются фокус, положение курсора и выделение.</li>
   <li><b dir="ltr">MeshLive <a href="https://github.com/MeshLive/meshlive-android/pull/18" dir="ltr">#18</a></b> · Перевод на персидский 555 строк и трёх ресурсов для форм множественного числа в Android.</li>
   <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · В редакторе пиксельной графики автосохранения теперь выполняются по очереди.</li>
 </ul>
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="81 принятый пул-реквест в 47 репозиториях к 21 декабря 2026 года" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="82 принятых пул-реквеста в 47 репозиториях к 23 декабря 2026 года" /></a></p>
 
-<p><b>81 принятый пул-реквест в 47 репозиториях · 73 в чужих проектах и 8 в своих</b> · 21 декабря 2026 г. · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">Последние изменения</a></p>
+<p><b>82 принятых пул-реквеста в 47 репозиториях · 74 в чужих проектах и 8 в своих</b> · 23 декабря 2026 г. · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">Последние изменения</a></p>
 
-<p><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">Все 81 работу по масштабу и влиянию, начиная с AWS</a></p>
+<p><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">Все 82 работы по масштабу и влиянию, начиная с AWS</a></p>
 
 ## Мои инструменты
 

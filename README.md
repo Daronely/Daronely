@@ -75,7 +75,7 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 **AWS jsii** · When TypeScript can’t resolve an interface in `implements`, the compiler now [names the missing type](https://github.com/aws/jsii-compiler/pull/3451). I also fixed a JSDoc parsing bug where [a lone `@` hid the rest of a comment](https://github.com/aws/jsii-compiler/pull/3454).
 
-**GoVex** · When a page update replaced an input, people lost their place while typing. [My fix](https://github.com/newoxanamerym/GoVex/pull/89) preserves the cursor and selected text, and tracks list items by key when they move.
+**GoVex** · When a page update replaced an input, people lost their place while typing. [My fix](https://github.com/govex-go/govex/pull/89) preserves the cursor and selected text, and tracks list items by key when they move.
 
 <p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="82 merged pull requests in 47 repositories through 23 December 2026" /></a></p>
 
@@ -94,7 +94,7 @@ Ranked by impact and technical scope · 23 December 2026 · [View recent merges 
 | ---: | --- | --- | --- |
 | 01 | [AWS jsii-compiler #3451](https://github.com/aws/jsii-compiler/pull/3451) | Report JSII3004 when the compiler cannot resolve an `implements` type | 8 Dec |
 | 02 | [AWS jsii-compiler #3454](https://github.com/aws/jsii-compiler/pull/3454) | Keep a literal `@` in JSDoc when it does not start a tag | 8 Dec |
-| 03 | [GoVex #89](https://github.com/newoxanamerym/GoVex/pull/89) | Preserve keyed lists, focus and selections during DOM updates | 11 Dec |
+| 03 | [GoVex #89](https://github.com/govex-go/govex/pull/89) | Preserve keyed lists, focus and selections during DOM updates | 11 Dec |
 | 04 | [baipix #960](https://github.com/baipix/baipix/pull/960) | Serialize workspace autosaves in the pixel editor | 8 Dec |
 | 05 | [ansible-netbird #137](https://github.com/netbirdio/ansible-netbird/pull/137) | Handle older servers and explain why configuration stops | 14 Dec |
 | 06 | [meshlive-android #18](https://github.com/MeshLive/meshlive-android/pull/18) | Translate 555 Android strings and three plurals into Persian | 12 Dec |
@@ -152,7 +152,7 @@ Ranked by impact and technical scope · 23 December 2026 · [View recent merges 
 | 42 | [deja-vu #6412](https://github.com/vshulcz/deja-vu/pull/6412) | Reject blank session paths when deleting | 8 Dec |
 | 43 | [Simple Invoicing #1526](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1526) | Validate an all-zero tax code before saving | 7 Dec |
 | 44 | [Simple Invoicing #1529](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1529) | Reuse the customer’s last place of supply on new invoices | 7 Dec |
-| 45 | [GoVex #242](https://github.com/newoxanamerym/GoVex/pull/242) | Stress-test shared-flow write isolation and queue overflow | 15 Dec |
+| 45 | [GoVex #242](https://github.com/govex-go/govex/pull/242) | Stress-test shared-flow write isolation and queue overflow | 15 Dec |
 
 </details>
 
@@ -194,7 +194,7 @@ Ranked by impact and technical scope · 23 December 2026 · [View recent merges 
 | 68 | [Daronely/yolo-achievement #1](https://github.com/Daronely/yolo-achievement/pull/1) | Exercise GitHub’s YOLO achievement workflow | 6 Dec |
 | 69 | [baipix #984](https://github.com/baipix/baipix/pull/984) | Add a German translation | 14 Dec |
 | 70 | [Daronely/artcraft #1](https://github.com/Daronely/artcraft/pull/1) | Refresh the README and add translations | 14 Dec |
-| 71 | [GoVex #243](https://github.com/newoxanamerym/GoVex/pull/243) | Add a one-command benchmark runner and guide | 15 Dec |
+| 71 | [GoVex #243](https://github.com/govex-go/govex/pull/243) | Add a one-command benchmark runner and guide | 15 Dec |
 | 72 | [meshlive-android #24](https://github.com/MeshLive/meshlive-android/pull/24) | Translate the remaining 659 strings into Persian | 16 Dec |
 | 73 | [Ratchet #11](https://github.com/manobhisriram/Ratchet/pull/11) | Expand the ITDesk benchmark to 61 tasks | 17 Dec |
 | 74 | [Marveen #3354](https://github.com/Szotasz/marveen/pull/3354) | Prevent orphaned Kanban writes without aborting a restore | 17 Dec |
@@ -210,7 +210,7 @@ Ranked by impact and technical scope · 23 December 2026 · [View recent merges 
 | 76 | [sing-mux #11](https://github.com/SagerNet/sing-mux/pull/11) | Preserve the destination of UDP packet streams | 18 Dec |
 | 77 | [TheoremOS #118](https://github.com/HuggingMath/theorem-os-harness/pull/118) | Smoke-check offline replay outputs | 19 Dec |
 | 78 | [RepoBrain #143](https://github.com/study8677/repobrain/pull/143) | Load user-level runner defaults from a shared config | 19 Dec |
-| 79 | [GoVex #314](https://github.com/newoxanamerym/GoVex/pull/314) | Ignore generated package files and validate them in govex doctor | 19 Dec |
+| 79 | [GoVex #314](https://github.com/govex-go/govex/pull/314) | Ignore generated package files and validate them in govex doctor | 19 Dec |
 | 80 | [Baipix #995](https://github.com/baipix/baipix/pull/995) | Add the Persian editor translation | 19 Dec |
 | 81 | [wheelgap/tracker #400](https://github.com/wheelgap/tracker/pull/400) | Give checked Python 3.15 repositories shareable pages and preview cards | 21 Dec |
 | 82 | [govex-go/govex #396](https://github.com/govex-go/govex/pull/396) | Cut the Go module path and core packages over to the govex-go organization | 23 Dec |

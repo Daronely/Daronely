@@ -45,14 +45,14 @@
 
 <ul>
   <li><b dir="ltr">AWS jsii <a href="https://github.com/aws/jsii-compiler/pull/3454" dir="ltr">#3454</a> · <a href="https://github.com/aws/jsii-compiler/pull/3451" dir="ltr">#3451</a></b> · 修复 JSDoc 解析问题，并改进 <code>implements</code> 类型无法解析时的错误提示。</li>
-  <li><b dir="ltr">GoVex <a href="https://github.com/newoxanamerym/GoVex/pull/89" dir="ltr">#89</a></b> · 页面更新时，即使输入框被替换，也会保留焦点、光标位置和选中的文本。</li>
+  <li><b dir="ltr">GoVex <a href="https://github.com/govex-go/govex/pull/89" dir="ltr">#89</a></b> · 页面更新时，即使输入框被替换，也会保留焦点、光标位置和选中的文本。</li>
   <li><b dir="ltr">MeshLive <a href="https://github.com/MeshLive/meshlive-android/pull/18" dir="ltr">#18</a></b> · 为安卓应用翻译了 555 条波斯语字符串和 3 组复数资源。</li>
   <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · 让像素画编辑器按顺序执行自动保存，避免同时写入。</li>
 </ul>
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="截至 2026 年 12 月 21 日，47 个仓库共合并了 81 个拉取请求" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="截至 2026 年 12 月 23 日，47 个仓库共合并了 82 个拉取请求" /></a></p>
 
-<p><b>47 个仓库合并了我的 81 个拉取请求，其中 73 个来自外部项目，8 个来自我自己的项目</b> · 2026 年 12 月 21 日 · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">最新合并记录</a></p>
+<p><b>47 个仓库合并了我的 82 个拉取请求，其中 74 个来自外部项目，8 个来自我自己的项目</b> · 2026 年 12 月 23 日 · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">最新合并记录</a></p>
 
 <p><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">按影响和技术范围排列的完整列表，从 AWS 开始</a></p>
 
