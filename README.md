@@ -77,15 +77,15 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 **GoVex** · When a page update replaced an input, people lost their place while typing. [My fix](https://github.com/govex-go/govex/pull/89) preserves the cursor and selected text, and tracks list items by key when they move.
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="82 merged pull requests in 47 repositories through 23 December 2026" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="83 merged pull requests in 48 repositories through 26 December 2026" /></a></p>
 
-[74 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
+[75 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
 
 <a name="full-archive"></a>
 
 ### Full archive
 
-Ranked by impact and technical scope · 23 December 2026 · [View recent merges on GitHub →](https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&type=pullrequests)
+Ranked by impact and technical scope · 26 December 2026 · [View recent merges on GitHub →](https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&type=pullrequests)
 
 <details>
 <summary><b>01–06 · Selected contributions</b></summary>
@@ -202,7 +202,7 @@ Ranked by impact and technical scope · 23 December 2026 · [View recent merges 
 </details>
 
 <details>
-<summary><b>75–82 · Recent contributions</b></summary>
+<summary><b>75–83 · Recent contributions</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
@@ -214,6 +214,7 @@ Ranked by impact and technical scope · 23 December 2026 · [View recent merges 
 | 80 | [Baipix #995](https://github.com/baipix/baipix/pull/995) | Add the Persian editor translation | 19 Dec |
 | 81 | [wheelgap/tracker #400](https://github.com/wheelgap/tracker/pull/400) | Give checked Python 3.15 repositories shareable pages and preview cards | 21 Dec |
 | 82 | [govex-go/govex #396](https://github.com/govex-go/govex/pull/396) | Cut the Go module path and core packages over to the govex-go organization | 23 Dec |
+| 83 | [PrivateBin #2169](https://github.com/PrivateBin/PrivateBin/pull/2169) | Link complete URLs containing ports, userinfo and magnet URNs | 26 Dec |
 
 </details>
 
@@ -236,10 +237,11 @@ Ranked by impact and technical scope · 23 December 2026 · [View recent merges 
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**74 pull requests merged** into **43 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**75 pull requests merged** into **44 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `PrivateBin/PrivateBin` | [fix: link URLs containing colons (ports, userinfo, magnet URNs)](https://github.com/PrivateBin/PrivateBin/pull/2169) | 2026-12-26 |
 | `govex-go/govex` | [migration(1/4): cut over Go module path & core packages to github.com…](https://github.com/govex-go/govex/pull/396) | 2026-12-23 |
 | `wheelgap/tracker` | [A page of its own for each repo the 3.15 snapshot checked, so a share…](https://github.com/wheelgap/tracker/pull/400) | 2026-12-21 |
 | `baipix/baipix` | [feat(i18n): add Persian (fa) translation](https://github.com/baipix/baipix/pull/995) | 2026-12-19 |
