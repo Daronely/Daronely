@@ -77,15 +77,15 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 **GoVex** · When a page update replaced an input, people lost their place while typing. [My fix](https://github.com/govex-go/govex/pull/89) preserves the cursor and selected text, and tracks list items by key when they move.
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="84 merged pull requests in 48 repositories through 28 December 2026" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="85 merged pull requests in 49 repositories through 29 December 2026" /></a></p>
 
-[76 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
+[77 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
 
 <a name="full-archive"></a>
 
 ### Full archive
 
-Ranked by impact and technical scope · 28 December 2026 · [View recent merges on GitHub →](https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&type=pullrequests)
+Ranked by impact and technical scope · 29 December 2026 · [View recent merges on GitHub →](https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&type=pullrequests)
 
 <details>
 <summary><b>01–06 · Selected contributions</b></summary>
@@ -202,7 +202,7 @@ Ranked by impact and technical scope · 28 December 2026 · [View recent merges 
 </details>
 
 <details>
-<summary><b>75–84 · Recent contributions</b></summary>
+<summary><b>75–85 · Recent contributions</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
@@ -216,6 +216,7 @@ Ranked by impact and technical scope · 28 December 2026 · [View recent merges 
 | 82 | [govex-go/govex #396](https://github.com/govex-go/govex/pull/396) | Cut the Go module path and core packages over to the govex-go organization | 23 Dec |
 | 83 | [PrivateBin #2169](https://github.com/PrivateBin/PrivateBin/pull/2169) | Link complete URLs containing ports, userinfo and magnet URNs | 26 Dec |
 | 84 | [Baipix #1015](https://github.com/baipix/baipix/pull/1015) | Keep mixed Persian filenames, numbers and durations in reading order | 28 Dec |
+| 85 | [Selvedge #101](https://github.com/masondelan/selvedge/pull/101) | Add a reusable reporting template for Decision Lab runs | 29 Dec |
 
 </details>
 
@@ -238,10 +239,11 @@ Ranked by impact and technical scope · 28 December 2026 · [View recent merges 
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**76 pull requests merged** into **44 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**77 pull requests merged** into **45 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
+| `masondelan/selvedge` | [Add a copy/paste reporting template for Decision Lab runs](https://github.com/masondelan/selvedge/pull/101) | 2026-12-29 |
 | `baipix/baipix` | [feat(i18n): isolate interpolated values with FSI/PDI in RTL locales](https://github.com/baipix/baipix/pull/1015) | 2026-12-28 |
 | `PrivateBin/PrivateBin` | [fix: link URLs containing colons (ports, userinfo, magnet URNs)](https://github.com/PrivateBin/PrivateBin/pull/2169) | 2026-12-26 |
 | `govex-go/govex` | [migration(1/4): cut over Go module path & core packages to github.com…](https://github.com/govex-go/govex/pull/396) | 2026-12-23 |
