@@ -77,9 +77,9 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 **GoVex** · When a page update replaced an input, people lost their place while typing. [My fix](https://github.com/govex-go/govex/pull/89) preserves the cursor and selected text, and tracks list items by key when they move.
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="85 merged pull requests in 49 repositories through 29 December 2026" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="87 merged pull requests in 50 repositories through 29 December 2026" /></a></p>
 
-[77 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [8 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
+[77 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [10 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
 
 <a name="full-archive"></a>
 
@@ -202,7 +202,7 @@ Ranked by impact and technical scope · 29 December 2026 · [View recent merges 
 </details>
 
 <details>
-<summary><b>75–85 · Recent contributions</b></summary>
+<summary><b>75–87 · Recent contributions</b></summary>
 
 | Rank | Pull request | What changed | Merged |
 | ---: | --- | --- | --- |
@@ -217,6 +217,8 @@ Ranked by impact and technical scope · 29 December 2026 · [View recent merges 
 | 83 | [PrivateBin #2169](https://github.com/PrivateBin/PrivateBin/pull/2169) | Link complete URLs containing ports, userinfo and magnet URNs | 26 Dec |
 | 84 | [Baipix #1015](https://github.com/baipix/baipix/pull/1015) | Keep mixed Persian filenames, numbers and durations in reading order | 28 Dec |
 | 85 | [Selvedge #101](https://github.com/masondelan/selvedge/pull/101) | Add a reusable reporting template for Decision Lab runs | 29 Dec |
+| 86 | [Project Outrun #1](https://github.com/Daronely/Project-Outrun/pull/1) | Add the Meridian Godot project alongside Unity (own project) | 29 Dec |
+| 87 | [Project Outrun #2](https://github.com/Daronely/Project-Outrun/pull/2) | Include the Windows x64 download and Persian quick start (own project) | 29 Dec |
 
 </details>
 

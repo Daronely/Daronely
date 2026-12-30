@@ -50,9 +50,9 @@
   <li><b dir="ltr">baipix <a href="https://github.com/baipix/baipix/pull/960" dir="ltr">#960</a></b> · ذخیره‌های خودکار در ویرایشگر پیکسل‌آرت حالا یکی‌یکی اجرا می‌شوند.</li>
 </ul>
 
-<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="۸۵ درخواست ادغام در ۴۹ مخزن تا ۲۹ دسامبر ۲۰۲۶" /></a></p>
+<p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="۸۷ درخواست ادغام در ۵۰ مخزن تا ۲۹ دسامبر ۲۰۲۶" /></a></p>
 
-<p dir="rtl" align="right"><b>۸۵ درخواست ادغام پذیرفته‌شده در ۴۹ مخزن، شامل ۷۷ مشارکت در پروژه‌های دیگران و ۸ مورد در پروژه‌های خودم</b> · ۲۹ دسامبر ۲۰۲۶ · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">آخرین ادغام‌ها</a></p>
+<p dir="rtl" align="right"><b>۸۷ درخواست ادغام پذیرفته‌شده در ۵۰ مخزن، شامل ۷۷ مشارکت در پروژه‌های دیگران و ۱۰ مورد در پروژه‌های خودم</b> · ۲۹ دسامبر ۲۰۲۶ · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">آخرین ادغام‌ها</a></p>
 
 <p dir="rtl" align="right"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">فهرست کامل به‌ترتیب اثرگذاری و گستردگی فنی، از AWS تا تغییرهای کوچک</a></p>
 
