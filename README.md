@@ -241,7 +241,7 @@ Ranked by impact and technical scope · 29 December 2026 · [View recent merges 
 <!-- jar-honors:start -->
 ## 🏆 Merged upstream
 
-**77 pull requests merged** into **45 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
+**76 pull requests merged** into **44 open-source projects** by [@Daronely](https://github.com/Daronely) — every one of them a real bug fix or a small, reviewed feature.
 
 | Project | Pull request | Merged |
 | --- | --- | --- |
@@ -276,7 +276,6 @@ Ranked by impact and technical scope · 29 December 2026 · [View recent merges 
 | `govex-go/govex` | [fix(server): harden DOM morphing edge cases (keyed lists, focus, sele…](https://github.com/govex-go/govex/pull/89) | 2026-12-11 |
 | `pacocartones/free-llm-api-hub` | [data(upstage): add the official model catalogue URL](https://github.com/pacocartones/free-llm-api-hub/pull/1359) | 2026-12-11 |
 | `hannahro15/Musical-Match-Saga` | [Stop buttons staying raised after a tap on touch screens](https://github.com/hannahro15/Musical-Match-Saga/pull/436) | 2026-12-10 |
-| `JSONbored/metagraphed` | [feat(registry): add SN132 kitani subnet-api surface](https://github.com/JSONbored/metagraphed/pull/13753) | 2026-12-10 |
 | `vshulcz/deja-vu` | [fix(sync): refuse unknown flags in sync ack and sync forget (#6399)](https://github.com/vshulcz/deja-vu/pull/6413) | 2026-12-09 |
 | `rcgiri-physics/physverify` | [Kepler seeded bug: swapped force components](https://github.com/rcgiri-physics/physverify/pull/208) | 2026-12-09 |
 | `Podiom/Podiom` | [test(config): cover profileNodeEqual's reject paths](https://github.com/Podiom/Podiom/pull/465) | 2026-12-09 |
