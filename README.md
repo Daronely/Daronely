@@ -79,7 +79,9 @@ In [**JarOS**](https://github.com/Daronely/JarOS), the bootloader hands a memory
 
 <p align="center"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive"><img src="./assets/merges.svg" width="100%" alt="87 merged pull requests in 50 repositories through 29 December 2026" /></a></p>
 
-[77 upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) · [10 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
+[76 currently public upstream contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+-user%3ADaronely&type=pullrequests) + 1 previously verified upstream merge · [10 in my own repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADaronely+user%3ADaronely&type=pullrequests)
+
+*The historical archive and chart retain all 87 verified merges. GitHub currently exposes 86 merges across 49 repositories; metagraphed #13753 was previously verified but is no longer publicly accessible (checked 1 January 2027).*
 
 <a name="full-archive"></a>
 
@@ -135,7 +137,7 @@ Ranked by impact and technical scope · 29 December 2026 · [View recent merges 
 | 25 | [baipix #964](https://github.com/baipix/baipix/pull/964) | Let a layer be a guide that shows on the canvas but never in exports | 15 Dec |
 | 26 | [baipix #986](https://github.com/baipix/baipix/pull/986) | Show onion skin for the active layer only, with a tint toggle | 15 Dec |
 | 27 | [matrixpy #147](https://github.com/Code-Society-Lab/matrixpy/pull/147) | Add Matrix room name and topic setters | 8 Dec |
-| 28 | [metagraphed #13753](https://github.com/JSONbored/metagraphed/pull/13753) | Register the SN132 Kitani subnet API | 10 Dec |
+| 28 | [metagraphed #13753](https://github.com/JSONbored/metagraphed/pull/13753) | Register the SN132 Kitani subnet API (previously verified; currently unavailable) | 10 Dec |
 | 29 | [patina-iptv #835](https://github.com/teng-lin/patina-iptv/pull/835) | Open a movie trailer from the details page | 11 Dec |
 | 30 | [mcp-trace #5](https://github.com/monchorox/mcp-trace/pull/5) | Add a timeout option to trace replay | 6 Dec |
 | 31 | [parkinson-disease #296](https://github.com/VirusHacks/parkinson-disease/pull/296) | Defer inference configuration until the program starts | 7 Dec |

@@ -54,6 +54,8 @@
 
 <p dir="rtl" align="right"><b>۸۷ درخواست ادغام پذیرفته‌شده در ۵۰ مخزن، شامل ۷۷ مشارکت در پروژه‌های دیگران و ۱۰ مورد در پروژه‌های خودم</b> · ۲۹ دسامبر ۲۰۲۶ · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">آخرین ادغام‌ها</a></p>
 
+<p dir="rtl" align="right"><i>آرشیو تاریخی و نمودار هر ۸۷ ادغام تأییدشده را حفظ می‌کنند. در حال حاضر جست‌وجوی GitHub تعداد ۸۶ ادغام در ۴۹ مخزن را نشان می‌دهد؛ PR شمارهٔ ۱۳۷۵۳ پروژهٔ metagraphed قبلاً تأیید شده بود، اما اکنون عمومی نیست یا در دسترس نیست (بررسی ۱ ژانویهٔ ۲۰۲۷).</i></p>
+
 <p dir="rtl" align="right"><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">فهرست کامل به‌ترتیب اثرگذاری و گستردگی فنی، از AWS تا تغییرهای کوچک</a></p>
 
 <h2 dir="rtl" align="right">ابزارهای من</h2>

@@ -54,6 +54,8 @@
 
 <p><b>50 个仓库合并了我的 87 个拉取请求，其中 77 个来自外部项目，10 个来自我自己的项目</b> · 2026 年 12 月 29 日 · <a href="https://github.com/search?q=author%3ADaronely+is%3Apr+is%3Amerged&amp;type=pullrequests">最新合并记录</a></p>
 
+<p><i>历史归档和图表保留全部 87 个已核实的合并记录。目前 GitHub 搜索显示 49 个仓库中的 86 个合并记录；此前已核实的 metagraphed #13753 现已无法公开访问（于 2027 年 1 月 1 日核查）。</i></p>
+
 <p><a href="https://github.com/Daronely/Daronely/blob/main/README.md#full-archive">按影响和技术范围排列的完整列表，从 AWS 开始</a></p>
 
 ## 常用工具
